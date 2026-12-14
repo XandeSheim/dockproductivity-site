@@ -41,29 +41,42 @@
 </ul>
 
 <h2 id="google">3. Conta Google: Drive, Agenda e Tarefas</h2>
-<p><strong>Este recurso está em desenvolvimento e ainda não está disponível.</strong> Esta seção descreve como ele vai funcionar.</p>
-<p>Entrar com o Google será opcional. O login acontece na página do próprio Google, no seu navegador, e o app nunca vê sua senha.</p>
-<p>Você escolherá o que ligar. O app só pedirá a permissão de cada parte quando você a ligar.</p>
-<h3>O que o app vai acessar e para quê</h3>
+<p>Esta seção vale para as versões do app que têm a seção "Conta Google" nas configurações. Entrar com o Google é opcional, e o app funciona sem isso. O login acontece na página do próprio Google, no seu navegador, e o app nunca vê sua senha.</p>
+<p>No login, o Google mostra cada permissão e você marca só as que quiser dar. Depois, pode ligar ou desligar cada parte nas configurações do app.</p>
+<h3>O que o app lê, cria, edita e apaga, e para quê</h3>
 <ul>
-<li><strong>Google Drive</strong> (<code>drive.appdata</code>): apenas a área reservada do DockProductivity, para salvar, listar, restaurar e apagar os backups do próprio app. O app não poderá ver, alterar nem apagar seus outros arquivos. O backup terá configurações, apps fixados, tarefas, anotações, quadro e eventos criados no app. O histórico da área de transferência, as notificações, o link da sua agenda e os dados da Agenda e das Tarefas do Google não entram.</li>
-<li><strong>Google Agenda</strong> (<code>calendar.events</code> e <code>calendar.calendarlist.readonly</code>): a lista das suas agendas e os eventos delas (título, data, horário, local, descrição e convidados), para mostrar no calendário do app e avisar dos compromissos. O app só criará, mudará ou apagará um evento quando você fizer isso nele.</li>
-<li><strong>Google Tarefas</strong> (<code>tasks</code>): suas listas e tarefas (título, detalhes, prazo e situação), para mostrar no app. O app só criará, mudará, concluirá ou apagará uma tarefa quando você fizer isso nele.</li>
+<li><strong>Google Drive</strong> (<code>drive.appdata</code>): apenas a área reservada do DockProductivity.
+<ul>
+<li><strong>Lê:</strong> a lista dos backups do app, o backup que você escolher restaurar e o e-mail da conta, para mostrar nas configurações qual conta está conectada.</li>
+<li><strong>Cria e edita:</strong> um arquivo de backup por dia, quando algo muda ou quando você pede. O backup tem configurações, apps fixados, anotações, quadro, eventos criados só no app, tarefas (se o Google Tarefas estiver desligado), a versão do app e o nome do PC.</li>
+<li><strong>Apaga:</strong> os backups mais antigos do app. Ficam os 5 mais novos de cada PC.</li>
+</ul>
+O app não pode ver, alterar nem apagar seus outros arquivos. O histórico da área de transferência, as notificações, o link da sua agenda e os dados da Agenda do Google não entram no backup.</li>
+<li><strong>Google Agenda</strong> (<code>calendar.events</code> e <code>calendar.calendarlist.readonly</code>):
+<ul>
+<li><strong>Lê:</strong> a lista das suas agendas e os eventos das agendas visíveis (título, data, horário, se você pode editar e se recusou o convite), para mostrar no calendário do app.</li>
+<li><strong>Cria, edita e apaga:</strong> um evento só quando você faz isso no app. Os eventos novos vão para a sua agenda principal.</li>
+</ul></li>
+<li><strong>Google Tarefas</strong> (<code>tasks</code>):
+<ul>
+<li><strong>Lê:</strong> suas listas e tarefas (título e situação), para mostrar na lista de tarefas do app.</li>
+<li><strong>Cria, edita, conclui e apaga:</strong> o que você fizer com as tarefas no app é feito também no Google. Ao ligar esta parte, as tarefas em aberto que já estavam no app são criadas na sua lista principal do Google.</li>
+</ul></li>
 </ul>
 <h3>Onde os dados ficam</h3>
-<p>Os dados irão direto entre o seu computador e a sua conta Google, por conexão segura (HTTPS). Não passam por nós, e nós não temos acesso a eles. Uma cópia dos eventos e das tarefas poderá ficar guardada no seu computador, para aparecerem sem internet. A autorização dada pelo Google ficará guardada só no seu computador, protegida pelo Windows.</p>
+<p>Os dados vão direto entre o seu computador e a sua conta Google, por conexão segura (HTTPS). Não passam por nós, e nós não temos acesso a eles. Uma cópia dos eventos e das tarefas fica no seu computador, para aparecerem sem internet. A autorização dada pelo Google fica só no seu computador, cifrada pelo Windows.</p>
 <h3>Com quem é compartilhado</h3>
-<p>Com ninguém. Os dados obtidos das APIs do Google não serão vendidos, usados em anúncios, transferidos a terceiros nem usados para treinar inteligência artificial.</p>
+<p>Com ninguém. Os dados obtidos das APIs do Google não são vendidos, usados em anúncios, transferidos a terceiros nem usados para treinar inteligência artificial.</p>
 <h3>Como sair e apagar</h3>
 <ul>
-<li>Nas configurações do app, você poderá desconectar a conta e apagar os backups. Ao desconectar, o app apagará do computador a autorização e as cópias dos eventos e das tarefas do Google. O que está na sua conta Google continua lá.</li>
+<li>Em Configurações, "Conta Google", "Sair da conta": o app cancela a autorização no Google e apaga do computador a autorização e a cópia da agenda. As tarefas continuam na lista do app, e você pode apagá-las ali depois de sair. O que está na sua conta Google continua lá.</li>
 <li>A qualquer momento, você pode remover o acesso em <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
-<li>Você também pode apagar os dados do app no Google Drive, em Configurações, "Gerenciar apps".</li>
+<li>Para apagar os backups, abra o Google Drive na web, vá em Configurações, "Gerenciar apps", e apague os dados do DockProductivity.</li>
 </ul>
-<div class="box"><p>O uso e a transferência, pelo DockProductivity, de informações recebidas das APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p></div>
+<div class="box"><p>O uso e a transferência, pelo DockProductivity, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p></div>
 
 <h2>4. Por quanto tempo os dados ficam</h2>
-<p>Os dados ficam no seu computador até você apagá-los. Para apagar tudo, escolha remover as configurações ao desinstalar ou apague a pasta <code>%APPDATA%\DockProductivity</code>. Os backups no Google Drive ficarão na sua conta até você apagá-los.</p>
+<p>Os dados ficam no seu computador até você apagá-los. Para apagar tudo, escolha remover as configurações ao desinstalar ou apague a pasta <code>%APPDATA%\DockProductivity</code>. Os backups no Google Drive ficam na sua conta: os 5 mais novos de cada PC, até você apagá-los.</p>
 
 <h2>5. Este site</h2>
 <p>Este site não usa cookies nem rastreadores nossos. Ele é hospedado no GitHub Pages, e o GitHub pode registrar o endereço IP dos visitantes por segurança, conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">política dele</a>.</p>

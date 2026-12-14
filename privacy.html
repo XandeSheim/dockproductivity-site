@@ -41,29 +41,42 @@
 </ul>
 
 <h2 id="google">3. Google account: Drive, Calendar and Tasks</h2>
-<p><strong>This feature is in development and is not available yet.</strong> This section describes how it will work.</p>
-<p>Signing in with Google will be optional. Sign-in happens on Google's own page, in your browser, and the app never sees your password.</p>
-<p>You will choose what to turn on. The app will ask for each part's permission only when you turn it on.</p>
-<h3>What the app will access and why</h3>
+<p>This section applies to app versions that have the "Google Account" section in settings. Signing in with Google is optional, and the app works without it. Sign-in happens on Google's own page, in your browser, and the app never sees your password.</p>
+<p>During sign-in, Google shows each permission and you check only the ones you want to give. Later, you can turn each part on or off in the app's settings.</p>
+<h3>What the app reads, creates, edits and deletes, and why</h3>
 <ul>
-<li><strong>Google Drive</strong> (<code>drive.appdata</code>): only DockProductivity's reserved area, to save, list, restore and delete the app's own backups. The app will not be able to see, change or delete your other files. The backup will contain settings, pinned apps, tasks, notes, board cards and events created in the app. Clipboard history, notifications, your calendar link and your Google Calendar and Google Tasks data are not included.</li>
-<li><strong>Google Calendar</strong> (<code>calendar.events</code> and <code>calendar.calendarlist.readonly</code>): the list of your calendars and their events (title, date, time, location, description and guests), to show them in the app's calendar and remind you of appointments. The app will create, change or delete an event only when you do so in it.</li>
-<li><strong>Google Tasks</strong> (<code>tasks</code>): your lists and tasks (title, details, due date and status), to show them in the app. The app will create, change, complete or delete a task only when you do so in it.</li>
+<li><strong>Google Drive</strong> (<code>drive.appdata</code>): only DockProductivity's reserved area.
+<ul>
+<li><strong>Reads:</strong> the list of the app's backups, the backup you choose to restore and the account's email address, to show in settings which account is connected.</li>
+<li><strong>Creates and edits:</strong> one backup file per day, when something changes or when you ask. The backup has settings, pinned apps, notes, board cards, events created only in the app, tasks (if Google Tasks is off), the app version and the PC name.</li>
+<li><strong>Deletes:</strong> the app's oldest backups. The 5 newest of each PC are kept.</li>
+</ul>
+The app cannot see, change or delete your other files. Clipboard history, notifications, your calendar link and your Google Calendar data are not included in the backup.</li>
+<li><strong>Google Calendar</strong> (<code>calendar.events</code> and <code>calendar.calendarlist.readonly</code>):
+<ul>
+<li><strong>Reads:</strong> the list of your calendars and the events of the visible ones (title, date, time, whether you can edit it and whether you declined the invitation), to show them in the app's calendar.</li>
+<li><strong>Creates, edits and deletes:</strong> an event only when you do so in the app. New events go to your primary calendar.</li>
+</ul></li>
+<li><strong>Google Tasks</strong> (<code>tasks</code>):
+<ul>
+<li><strong>Reads:</strong> your lists and tasks (title and status), to show them in the app's task list.</li>
+<li><strong>Creates, edits, completes and deletes:</strong> what you do with tasks in the app is also done in Google. When you turn this part on, open tasks already in the app are created in your default Google list.</li>
+</ul></li>
 </ul>
 <h3>Where the data goes</h3>
-<p>Data will travel directly between your computer and your Google account over a secure connection (HTTPS). It does not pass through us, and we have no access to it. A copy of events and tasks may be kept on your computer so they show without internet. The authorization given by Google will be stored only on your computer, protected by Windows.</p>
+<p>Data travels directly between your computer and your Google account over a secure connection (HTTPS). It does not pass through us, and we have no access to it. A copy of events and tasks is kept on your computer so they show without internet. The authorization given by Google is stored only on your computer, encrypted by Windows.</p>
 <h3>Who it is shared with</h3>
-<p>No one. Data obtained from Google APIs will not be sold, used for advertising, transferred to third parties or used to train artificial intelligence.</p>
+<p>No one. Data obtained from Google APIs is not sold, used for advertising, transferred to third parties or used to train artificial intelligence.</p>
 <h3>How to disconnect and delete</h3>
 <ul>
-<li>In the app's settings, you will be able to disconnect the account and delete the backups. When you disconnect, the app will delete the authorization and the copies of Google events and tasks from the computer. What is in your Google account stays there.</li>
+<li>In Settings, "Google Account", "Sign out": the app revokes the authorization at Google and deletes the authorization and the calendar copy from the computer. Tasks stay in the app's list, and you can delete them there after signing out. What is in your Google account stays there.</li>
 <li>At any time, you can remove access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
-<li>You can also delete the app's data in Google Drive, under Settings, "Manage apps".</li>
+<li>To delete the backups, open Google Drive on the web, go to Settings, "Manage apps", and delete DockProductivity's data.</li>
 </ul>
-<div class="box"><p>DockProductivity's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></div>
+<div class="box"><p>DockProductivity's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></div>
 
 <h2>4. How long data is kept</h2>
-<p>Data stays on your computer until you delete it. To delete everything, choose to remove settings when uninstalling or delete the <code>%APPDATA%\DockProductivity</code> folder. Backups in Google Drive will stay in your account until you delete them.</p>
+<p>Data stays on your computer until you delete it. To delete everything, choose to remove settings when uninstalling or delete the <code>%APPDATA%\DockProductivity</code> folder. Backups in Google Drive stay in your account: the 5 newest of each PC, until you delete them.</p>
 
 <h2>5. This website</h2>
 <p>This website uses no cookies or trackers of ours. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses for security, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">its own policy</a>.</p>
