@@ -39,20 +39,23 @@
 <li><strong>Updates:</strong> the app checks the Microsoft Store or GitHub for a new version. The program updates module uses Windows winget.</li>
 </ul>
 
-<h2 id="google">3. Google account and Google Drive</h2>
+<h2 id="google">3. Google account: Drive, Calendar and Tasks</h2>
 <p><strong>This feature is in development and is not available yet.</strong> This section describes how it will work.</p>
 <p>Signing in with Google will be optional. Sign-in happens on Google's own page, in your browser, and the app never sees your password.</p>
-<h3>What the app will access</h3>
-<p>Only DockProductivity's reserved area in your Google Drive (the <code>drive.appdata</code> permission). The app will not be able to see, change or delete your other Drive files.</p>
-<h3>What it will be used for</h3>
-<p>Only to save, list, restore and delete the app's own backups. The backup will contain settings, pinned apps, tasks, notes, board cards and events created in the app. Clipboard history, notifications and your calendar link are not included.</p>
+<p>You will choose what to turn on. The app will ask for each part's permission only when you turn it on.</p>
+<h3>What the app will access and why</h3>
+<ul>
+<li><strong>Google Drive</strong> (<code>drive.appdata</code>): only DockProductivity's reserved area, to save, list, restore and delete the app's own backups. The app will not be able to see, change or delete your other files. The backup will contain settings, pinned apps, tasks, notes, board cards and events created in the app. Clipboard history, notifications, your calendar link and your Google Calendar and Google Tasks data are not included.</li>
+<li><strong>Google Calendar</strong> (<code>calendar.events</code> and <code>calendar.calendarlist.readonly</code>): the list of your calendars and their events (title, date, time, location, description and guests), to show them in the app's calendar and remind you of appointments. The app will create, change or delete an event only when you do so in it.</li>
+<li><strong>Google Tasks</strong> (<code>tasks</code>): your lists and tasks (title, details, due date and status), to show them in the app. The app will create, change, complete or delete a task only when you do so in it.</li>
+</ul>
 <h3>Where the data goes</h3>
-<p>The backup will go from your computer straight to your Google account over a secure connection (HTTPS). It does not pass through us, and we have no access to it. The authorization given by Google will be stored only on your computer, protected by Windows.</p>
+<p>Data will travel directly between your computer and your Google account over a secure connection (HTTPS). It does not pass through us, and we have no access to it. A copy of events and tasks may be kept on your computer so they show without internet. The authorization given by Google will be stored only on your computer, protected by Windows.</p>
 <h3>Who it is shared with</h3>
 <p>No one. Data obtained from Google APIs will not be sold, used for advertising, transferred to third parties or used to train artificial intelligence.</p>
 <h3>How to disconnect and delete</h3>
 <ul>
-<li>In the app's settings, you will be able to disconnect the account and delete the backups.</li>
+<li>In the app's settings, you will be able to disconnect the account and delete the backups. When you disconnect, the app will delete the authorization and the copies of Google events and tasks from the computer. What is in your Google account stays there.</li>
 <li>At any time, you can remove access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
 <li>You can also delete the app's data in Google Drive, under Settings, "Manage apps".</li>
 </ul>
