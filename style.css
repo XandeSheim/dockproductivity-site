@@ -223,3 +223,19 @@ code{background:var(--card2);border:1px solid var(--line);border-radius:6px;padd
   .acoes .btn{width:100%}
   .rodape{padding-bottom:96px}
 }
+
+/* Idioma */
+.topo-dir{display:flex;align-items:center;gap:10px}
+.idioma{display:none;appearance:none;-webkit-appearance:none;font:inherit;font-size:.86rem;color:var(--ink);background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23a2abba' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--line2);border-radius:999px;padding:7px 30px 7px 14px;cursor:pointer}
+.js .idioma{display:block}
+.idioma:hover{border-color:rgba(255,255,255,.28)}
+.idioma option{background:#141821;color:var(--ink)}
+:lang(zh){--fonte:"Segoe UI Variable Text","Segoe UI","Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Noto Sans TC","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;--titulo:"Segoe UI Variable Display","Segoe UI","Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Noto Sans TC","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+:lang(zh) h1,:lang(zh) h2,:lang(zh) h3{letter-spacing:0;line-height:1.2}
+.doc-topo nav{flex-wrap:wrap}
+@media (max-width:640px){
+  .topo-dir{gap:8px}
+  .idioma{padding:7px 26px 7px 11px;background-position:right 10px center}
+  .doc-topo nav{gap:0}
+  .doc-topo nav a{padding:5px 8px;font-size:.84rem}
+}

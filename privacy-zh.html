@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dockelo 隱私權政策</title>
+<meta name="description" content="Dockelo 會使用什麼資料、哪些資料留在你的電腦上，以及哪些資料會傳出。">
+<meta name="google-site-verification" content="w3uLVk2udpVOyFNZZYmYXRU3hF07qgusF0IUGKMtlbg">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header class="doc-topo"><a class="marca" href="index.html?lang=zh"><img src="icone.png" alt="" width="30" height="30">Dockelo</a><nav aria-label="語言"><a href="index.html?lang=zh">首頁</a><a href="privacidade.html" lang="pt-BR">Português</a><a href="privacy.html" lang="en">English</a><a href="privacidad.html" lang="es">Español</a><a href="privacy-zh.html" aria-current="page">中文</a></nav></header>
+<main class="doc">
+<h1>隱私權政策</h1>
+<p class="dim">最後更新：2026 年 12 月 14 日</p>
+<div class="box"><p><strong>摘要：</strong>Dockelo 沒有自己的伺服器，不收集使用統計，不顯示廣告，也不販售你的資料。你的資料保存在你的電腦上。應用程式只會為了下列功能使用網路，並直接與各項服務連線。</p></div>
+<p>Dockelo 由 Alexandre Bett Solutions（以下稱「我們」）發行。本政策適用於 Windows 應用程式和本網站。</p>
+
+<h2>1. 留在你電腦上的資料</h2>
+<p>應用程式會把下列資料儲存在 <code>%APPDATA%\DockProductivity</code>，不會傳送給我們：</p>
+<ul>
+<li>設定、釘選的應用程式、資料夾和自訂圖示；</li>
+<li>工作、筆記、看板卡片、在應用程式中建立的活動，以及番茄鐘時間；</li>
+<li>剪貼簿記錄（複製的文字、檔案和圖片），前提是你開啟了這項功能。密碼管理工具標示為「不要儲存」的內容不會被記錄；</li>
+<li>應用程式使用時間，前提是你加入了「螢幕使用時間」小工具（最多 30 天）。</li>
+</ul>
+<p>為了在畫面上顯示，應用程式也會從 Windows 讀取你的通知、正在播放的媒體、行事曆約會、「圖片」資料夾中的照片、系統匣圖示和電腦狀態（電池、處理器、記憶體、網路）。「遊戲」小工具會從電腦上安裝的 Steam 讀取你最近玩過的遊戲。</p>
+
+<h2>2. 會使用網路的功能</h2>
+<p>每項服務都會收到請求，並且和任何網路存取一樣，收到你電腦的 IP 位址。</p>
+<ul>
+<li><strong>天氣：</strong>你輸入的城市，或在沒有輸入時使用 Windows 的位置（如果你允許），會傳送到 <a href="https://open-meteo.com/en/terms">Open-Meteo</a>，由它傳回天氣預報。</li>
+<li><strong>網頁搜尋建議：</strong>你在啟動器的網頁搜尋中輸入的內容會傳送到 Google 或 DuckDuckGo，用來建議搜尋字詞。你可以在設定中關閉這項功能。搜尋時，字詞會在你選擇的搜尋引擎中開啟。</li>
+<li><strong>Claude 和 Codex 用量：</strong>應用程式會使用這些程式已儲存在電腦上的登入資訊，從 <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> 或 <a href="https://openai.com/policies/privacy-policy">OpenAI</a> 讀取你方案的使用上限。你的對話和檔案不會被傳送。</li>
+<li><strong>行事曆連結（ICS）：</strong>如果你貼上行事曆連結，應用程式會從該網址下載活動。連結儲存在你的電腦上。</li>
+<li><strong>「股市」小工具：</strong>你追蹤或搜尋的股票代號和名稱會傳送到 Yahoo Finance。</li>
+<li><strong>「音樂、Podcast 與 TV」小工具：</strong>Windows 中設定的國家或地區會傳送到 Apple，由它傳回熱門排行榜。</li>
+<li><strong>動態島中的歌詞：</strong>播放 Spotify 或 YouTube Music 時，歌曲名稱、演出者和長度會傳送到 <a href="https://lrclib.net">LRCLIB</a>，由它傳回歌詞。你可以在「設定」、「動態島」、「顯示歌詞」中關閉這項功能。</li>
+<li><strong>「遊戲」小工具：</strong>顯示的遊戲 ID 會傳送到 Steam 商店，由它傳回圖片、價格和說明。</li>
+<li><strong>更新：</strong>應用程式會向 Microsoft Store 或 GitHub 查詢是否有新版本。程式更新模組使用 Windows 的 winget。</li>
+</ul>
+
+<h2 id="google">3. Google 帳戶：雲端硬碟、日曆和工作</h2>
+<p>本節適用於設定中有「Google 帳戶」區段的應用程式版本。使用 Google 登入是選用的，不登入也能使用應用程式。登入是在 Google 自己的網頁上、在你的瀏覽器中進行，應用程式永遠看不到你的密碼。</p>
+<p>登入時，Google 會顯示每一項權限，你只需勾選願意提供的權限。之後，你可以在應用程式的設定中分別開啟或關閉每個部分。</p>
+<h3>應用程式會讀取、建立、編輯和刪除什麼，以及原因</h3>
+<ul>
+<li><strong>Google 雲端硬碟</strong>（<code>drive.appdata</code>）：僅限 Dockelo 的專屬區域。
+<ul>
+<li><strong>讀取：</strong>應用程式的備份清單、你選擇還原的備份，以及帳戶的電子郵件地址，以便在設定中顯示目前連結的帳戶。</li>
+<li><strong>建立和編輯：</strong>每天一個備份檔，在有變更或你要求時建立。備份包含設定、釘選的應用程式、筆記、看板卡片、只在應用程式中建立的活動、工作（如果 Google 工作已關閉）、應用程式版本和電腦名稱。</li>
+<li><strong>刪除：</strong>應用程式最舊的備份。每台電腦保留最新的 5 個。</li>
+</ul>
+應用程式無法查看、變更或刪除你的其他檔案。剪貼簿記錄、通知、你的行事曆連結和 Google 日曆資料都不會包含在備份中。</li>
+<li><strong>Google 日曆</strong>（<code>calendar.events</code> 和 <code>calendar.calendarlist.readonly</code>）：
+<ul>
+<li><strong>讀取：</strong>你的日曆清單，以及可見日曆中的活動（標題、日期、時間、你是否可以編輯，以及你是否已拒絕邀請），以便在應用程式的行事曆中顯示。</li>
+<li><strong>建立、編輯和刪除：</strong>只有在你於應用程式中這樣做時，才會處理活動。新活動會加入你的主要日曆。</li>
+</ul></li>
+<li><strong>Google 工作</strong>（<code>tasks</code>）：
+<ul>
+<li><strong>讀取：</strong>你的清單和工作（標題和狀態），以便在應用程式的工作清單中顯示。</li>
+<li><strong>建立、編輯、完成和刪除：</strong>你在應用程式中對工作所做的操作，也會同步到 Google。開啟這個部分時，應用程式中尚未完成的工作會建立到你的 Google 預設清單中。</li>
+</ul></li>
+</ul>
+<h3>資料傳送到哪裡</h3>
+<p>資料透過安全連線（HTTPS）直接在你的電腦和你的 Google 帳戶之間傳輸，不會經過我們，我們也無法存取。活動和工作的副本會保存在你的電腦上，以便在沒有網路時也能顯示。Google 提供的授權只儲存在你的電腦上，並由 Windows 加密。</p>
+<h3>與誰分享</h3>
+<p>不與任何人分享。從 Google API 取得的資料不會被販售、用於廣告、轉移給第三方，也不會用來訓練人工智慧。</p>
+<h3>如何中斷連結和刪除</h3>
+<ul>
+<li>在「設定」、「Google 帳戶」、「登出」：應用程式會在 Google 撤銷授權，並從電腦刪除授權和日曆副本。工作會保留在應用程式的清單中，登出後你可以在那裡刪除。你 Google 帳戶中的內容會保留在帳戶中。</li>
+<li>你隨時可以在 <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> 移除存取權。</li>
+<li>如要刪除備份，請在網頁版 Google 雲端硬碟中前往「設定」、「管理應用程式」，然後刪除 Dockelo 的資料（可能仍顯示舊名稱 DockProductivity）。</li>
+</ul>
+<div class="box"><p>Dockelo 對於從 Google API 取得之資訊的使用，以及將其轉移至任何其他應用程式的行為，均遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括「有限使用」規定。</p></div>
+
+<h2>4. 資料保留多久</h2>
+<p>資料會保留在你的電腦上，直到你刪除為止。如要刪除所有資料，請在解除安裝時選擇移除設定，或刪除 <code>%APPDATA%\DockProductivity</code> 資料夾。Google 雲端硬碟中的備份會保留在你的帳戶中：每台電腦最新的 5 個，直到你刪除為止。</p>
+
+<h2>5. 本網站</h2>
+<p>本網站不使用我們自己的 Cookie 或追蹤工具，只會在你的瀏覽器中記住你選擇的語言，這項資訊不會離開你的裝置。本網站由 GitHub Pages 託管，GitHub 可能會基於安全考量記錄訪客的 IP 位址，相關規範請見<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">其隱私權政策</a>。</p>
+
+<h2>6. 兒童</h2>
+<p>Dockelo 並非針對兒童設計，我們也不會收集兒童的資訊。</p>
+
+<h2>7. 本政策的變更</h2>
+<p>如果本政策有所變更，新版本會發布在此網址，並在頂端標示日期。</p>
+
+<h2>8. 聯絡方式</h2>
+<p>隱私權相關問題：請在 Threads 上私訊 <a href="https://www.threads.com/@alexandrebett">@alexandrebett</a>。</p>
+</main>
+<footer class="doc-rodape">Dockelo，由 Alexandre Bett Solutions 製作。<a href="index.html?lang=zh">dockelo.app</a></footer>
+</body>
+</html>

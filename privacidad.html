@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Dockelo</title>
+<meta name="description" content="Qué usa Dockelo, qué se queda en tu PC y qué sale de él.">
+<meta name="google-site-verification" content="w3uLVk2udpVOyFNZZYmYXRU3hF07qgusF0IUGKMtlbg">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header class="doc-topo"><a class="marca" href="index.html?lang=es"><img src="icone.png" alt="" width="30" height="30">Dockelo</a><nav aria-label="Idioma"><a href="index.html?lang=es">Inicio</a><a href="privacidade.html" lang="pt-BR">Português</a><a href="privacy.html" lang="en">English</a><a href="privacidad.html" aria-current="page">Español</a><a href="privacy-zh.html" lang="zh-TW">中文</a></nav></header>
+<main class="doc">
+<h1>Política de privacidad</h1>
+<p class="dim">Última actualización: 14 de diciembre de 2026</p>
+<div class="box"><p><strong>Resumen:</strong> Dockelo no tiene servidores propios, no recoge estadísticas de uso, no muestra anuncios y no vende tus datos. Tus datos se quedan en tu ordenador. La app usa internet solo para las funciones descritas abajo, hablando directamente con cada servicio.</p></div>
+<p>Dockelo es publicado por Alexandre Bett Solutions ("nosotros"). Esta política cubre la app para Windows y este sitio web.</p>
+
+<h2>1. Qué se queda en tu ordenador</h2>
+<p>La app guarda estos datos en <code>%APPDATA%\DockProductivity</code> y no nos los envía:</p>
+<ul>
+<li>configuración, apps fijadas, carpetas e iconos personalizados;</li>
+<li>tareas, notas, tarjetas del tablero, eventos creados en la app y tiempos del Pomodoro;</li>
+<li>historial del portapapeles (textos, archivos e imágenes copiados), si esa función está activada. Lo que los administradores de contraseñas marcan como "no guardar" se deja fuera;</li>
+<li>tiempo de uso de las apps, si añades el widget Tiempo de uso (hasta 30 días).</li>
+</ul>
+<p>Solo para mostrarlo en pantalla, la app también lee de Windows tus notificaciones, el contenido multimedia que se está reproduciendo, las citas del calendario, las fotos de tu carpeta Imágenes, los iconos de la bandeja y el estado del PC (batería, procesador, memoria, red). El widget Juegos lee tus juegos recientes de Steam instalado en el PC.</p>
+
+<h2>2. Qué usa internet</h2>
+<p>Cada servicio recibe la solicitud y, como en cualquier acceso a internet, la dirección IP de tu ordenador.</p>
+<ul>
+<li><strong>Clima:</strong> la ciudad que escribes o, si no escribes ninguna, la ubicación de Windows (si la permitiste) va a <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, que devuelve el pronóstico.</li>
+<li><strong>Sugerencias de búsqueda web:</strong> lo que escribes en la búsqueda web del lanzador va a Google o DuckDuckGo para sugerir términos. Puedes desactivarlo en la configuración. Al buscar, el término se abre en el buscador que elegiste.</li>
+<li><strong>Uso de Claude y Codex:</strong> la app usa el inicio de sesión que esos programas ya guardaron en el PC para leer los límites de tu plan en <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> o en <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. Tus conversaciones y archivos no se envían.</li>
+<li><strong>Enlace de calendario (ICS):</strong> si pegas el enlace de tu calendario, la app descarga los eventos de esa dirección. El enlace se guarda en tu PC.</li>
+<li><strong>Widget Bolsa:</strong> los símbolos y nombres de los valores que sigues o buscas van a Yahoo Finance.</li>
+<li><strong>Widget Música, podcasts y TV:</strong> el país configurado en Windows va a Apple, que devuelve las listas de lo más popular.</li>
+<li><strong>Letra de la canción en la isla dinámica:</strong> mientras suena Spotify o YouTube Music, el título de la canción, el artista y la duración van a <a href="https://lrclib.net">LRCLIB</a>, que devuelve la letra. Puedes desactivarlo en Configuración, "Isla dinámica", "Con letra de la canción".</li>
+<li><strong>Widget Juegos:</strong> los identificadores de los juegos que se muestran van a la tienda de Steam, que devuelve imagen, precio y descripción.</li>
+<li><strong>Actualizaciones:</strong> la app consulta Microsoft Store o GitHub para saber si hay una versión nueva. El módulo de actualizaciones de programas usa winget, de Windows.</li>
+</ul>
+
+<h2 id="google">3. Cuenta de Google: Drive, Calendar y Tasks</h2>
+<p>Esta sección se aplica a las versiones de la app que tienen la sección "Cuenta de Google" en la configuración. Iniciar sesión con Google es opcional, y la app funciona sin ello. El inicio de sesión se hace en la propia página de Google, en tu navegador, y la app nunca ve tu contraseña.</p>
+<p>Durante el inicio de sesión, Google muestra cada permiso y tú marcas solo los que quieres dar. Después, puedes activar o desactivar cada parte en la configuración de la app.</p>
+<h3>Qué lee, crea, edita y borra la app, y por qué</h3>
+<ul>
+<li><strong>Google Drive</strong> (<code>drive.appdata</code>): solo el área reservada de Dockelo.
+<ul>
+<li><strong>Lee:</strong> la lista de copias de seguridad de la app, la copia que eliges restaurar y la dirección de correo de la cuenta, para mostrar en la configuración qué cuenta está conectada.</li>
+<li><strong>Crea y edita:</strong> un archivo de copia de seguridad por día, cuando algo cambia o cuando lo pides. La copia incluye la configuración, las apps fijadas, las notas, las tarjetas del tablero, los eventos creados solo en la app, las tareas (si Google Tasks está desactivado), la versión de la app y el nombre del PC.</li>
+<li><strong>Borra:</strong> las copias más antiguas de la app. Se conservan las 5 más recientes de cada PC.</li>
+</ul>
+La app no puede ver, cambiar ni borrar tus otros archivos. El historial del portapapeles, las notificaciones, el enlace de tu calendario y los datos de Google Calendar no se incluyen en la copia.</li>
+<li><strong>Google Calendar</strong> (<code>calendar.events</code> y <code>calendar.calendarlist.readonly</code>):
+<ul>
+<li><strong>Lee:</strong> la lista de tus calendarios y los eventos de los que están visibles (título, fecha, hora, si puedes editarlo y si rechazaste la invitación), para mostrarlos en el calendario de la app.</li>
+<li><strong>Crea, edita y borra:</strong> un evento solo cuando tú lo haces en la app. Los eventos nuevos van a tu calendario principal.</li>
+</ul></li>
+<li><strong>Google Tasks</strong> (<code>tasks</code>):
+<ul>
+<li><strong>Lee:</strong> tus listas y tareas (título y estado), para mostrarlas en la lista de tareas de la app.</li>
+<li><strong>Crea, edita, completa y borra:</strong> lo que haces con las tareas en la app también se hace en Google. Al activar esta parte, las tareas pendientes que ya están en la app se crean en tu lista predeterminada de Google.</li>
+</ul></li>
+</ul>
+<h3>Adónde van los datos</h3>
+<p>Los datos viajan directamente entre tu ordenador y tu cuenta de Google por una conexión segura (HTTPS). No pasan por nosotros y no tenemos acceso a ellos. Se guarda una copia de los eventos y las tareas en tu ordenador para que se muestren sin internet. La autorización que da Google se guarda solo en tu ordenador, cifrada por Windows.</p>
+<h3>Con quién se comparten</h3>
+<p>Con nadie. Los datos obtenidos de las API de Google no se venden, no se usan para publicidad, no se transfieren a terceros ni se usan para entrenar inteligencia artificial.</p>
+<h3>Cómo desconectar y borrar</h3>
+<ul>
+<li>En Configuración, "Cuenta de Google", "Cerrar sesión": la app revoca la autorización en Google y borra del ordenador la autorización y la copia del calendario. Las tareas se quedan en la lista de la app, y puedes borrarlas ahí después de cerrar sesión. Lo que está en tu cuenta de Google se queda allí.</li>
+<li>En cualquier momento, puedes quitar el acceso en <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+<li>Para borrar las copias de seguridad, abre Google Drive en la web, ve a Configuración, "Administrar aplicaciones", y borra los datos de Dockelo (puede que todavía aparezca con el nombre antiguo, DockProductivity).</li>
+</ul>
+<div class="box"><p>El uso que hace Dockelo de la información recibida de las API de Google, y su transferencia a cualquier otra app, cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p></div>
+
+<h2>4. Cuánto tiempo se guardan los datos</h2>
+<p>Los datos se quedan en tu ordenador hasta que los borres. Para borrarlo todo, elige quitar la configuración al desinstalar o borra la carpeta <code>%APPDATA%\DockProductivity</code>. Las copias de seguridad en Google Drive se quedan en tu cuenta: las 5 más recientes de cada PC, hasta que las borres.</p>
+
+<h2>5. Este sitio web</h2>
+<p>Este sitio no usa cookies ni rastreadores propios. Solo recuerda en tu navegador el idioma que elegiste, y eso no sale de tu dispositivo. Está alojado en GitHub Pages, y GitHub puede registrar la dirección IP de los visitantes por seguridad, según <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">su propia política</a>.</p>
+
+<h2>6. Niños</h2>
+<p>Dockelo no está dirigido a niños, y no recogemos información de ellos.</p>
+
+<h2>7. Cambios en esta política</h2>
+<p>Si esta política cambia, la nueva versión se publicará en esta dirección, con la fecha arriba.</p>
+
+<h2>8. Contacto</h2>
+<p>Dudas sobre privacidad: envía un mensaje directo a <a href="https://www.threads.com/@alexandrebett">@alexandrebett en Threads</a>.</p>
+</main>
+<footer class="doc-rodape">Dockelo, de Alexandre Bett Solutions. <a href="index.html?lang=es">dockelo.app</a></footer>
+</body>
+</html>
