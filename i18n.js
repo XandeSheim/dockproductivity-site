@@ -101,9 +101,9 @@
       q6: 'Did DockProductivity become Dockelo?',
       a6: 'Yes. It is the same app, now called Dockelo.',
       q7: 'I found a problem. How do I reach you?',
-      a7: 'Send a direct message to <a href="https://www.threads.com/@alexandrebett" rel="noopener">@alexandrebett on Threads</a>. That is where I answer questions, problems and suggestions.',
+      a7: 'Join the <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Dockelo group on Telegram</a>. That is where I answer questions, problems and suggestions.',
       f_priv: 'Privacy',
-      f_contato: 'Contact on Threads',
+      f_contato: 'Telegram group',
       assina: 'Dockelo, by Alexandre Bett Solutions.'
     },
 
@@ -206,9 +206,9 @@
       q6: '¿DockProductivity se convirtió en Dockelo?',
       a6: 'Sí. Es la misma app, ahora con el nombre Dockelo.',
       q7: 'Encontré un problema. ¿Cómo hablo contigo?',
-      a7: 'Envía un mensaje directo a <a href="https://www.threads.com/@alexandrebett" rel="noopener">@alexandrebett en Threads</a>. Ahí respondo dudas, problemas y sugerencias.',
+      a7: 'Únete al <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">grupo de Dockelo en Telegram</a>. Ahí respondo dudas, problemas y sugerencias.',
       f_priv: 'Privacidad',
-      f_contato: 'Contacto en Threads',
+      f_contato: 'Grupo en Telegram',
       assina: 'Dockelo, de Alexandre Bett Solutions.'
     },
 
@@ -311,9 +311,9 @@
       q6: 'DockProductivity 改名為 Dockelo 了嗎？',
       a6: '是的。還是同一款應用程式，現在叫 Dockelo。',
       q7: '發現問題了，要怎麼聯絡你？',
-      a7: '請在 Threads 上私訊 <a href="https://www.threads.com/@alexandrebett" rel="noopener">@alexandrebett</a>。我會在那裡回覆疑問、問題回報和建議。',
+      a7: '請加入 <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Dockelo 的 Telegram 群組</a>。我會在那裡回覆疑問、問題回報和建議。',
       f_priv: '隱私權',
-      f_contato: '在 Threads 上聯絡',
+      f_contato: 'Telegram 群組',
       assina: 'Dockelo，由 Alexandre Bett Solutions 製作。'
     }
   };
