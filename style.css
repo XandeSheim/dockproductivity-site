@@ -239,3 +239,7 @@ code{background:var(--card2);border:1px solid var(--line);border-radius:6px;padd
   .doc-topo nav{gap:0}
   .doc-topo nav a{padding:5px 8px;font-size:.84rem}
 }
+
+/* Ilha no formato notch: presa ao topo do cartão, como no alto da tela */
+.card-img.notch,.card.largo .card-img.notch{align-items:flex-start;padding-top:0}
+.card-img.notch img{border:0;border-radius:0;box-shadow:none;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
