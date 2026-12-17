@@ -3,35 +3,299 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dockelo</title>
-<meta name="description" content="Dock, barra de menus e widgets de produtividade para o Windows 11.">
+<title>Dockelo: dock, barra no topo e widgets para o Windows 11</title>
+<meta name="description" content="O Dockelo troca a barra de tarefas por um dock com vidro, põe uma barra de menus no topo e traz widgets de produtividade para o Windows 11. Teste grátis de 7 dias na Microsoft Store.">
 <meta name="google-site-verification" content="w3uLVk2udpVOyFNZZYmYXRU3hF07qgusF0IUGKMtlbg">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dockelo: dock, barra no topo e widgets para o Windows 11">
+<meta property="og:description" content="Um dock com vidro, uma barra de menus no topo, uma ilha para música e avisos e widgets úteis. Teste grátis de 7 dias na Microsoft Store.">
+<meta property="og:url" content="https://dockelo.app/">
+<meta property="og:image" content="https://dockelo.app/img/widgets-1200.webp">
+<link rel="canonical" href="https://dockelo.app/">
 <link rel="icon" href="icone.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
+<script>document.documentElement.className="js"</script>
+<script src="site.js?v=2" defer></script>
 </head>
-<body>
-<header><a class="home" href="index.html"><img src="icone.png" alt="">Dockelo</a><nav><a href="privacidade.html">Privacidade</a><a href="privacy.html" lang="en">English</a></nav></header>
+<body class="home">
+
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="icone.png" alt="" width="30" height="30">Dockelo</a>
+  <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Testar grátis</a>
+</header>
+
+<nav class="abas" aria-label="Seções">
+  <a href="#inicio">Início</a>
+  <a href="#recursos">Recursos</a>
+  <a href="#ilha">Ilha</a>
+  <a href="#widgets">Widgets</a>
+  <a href="#perguntas">Perguntas</a>
+</nav>
+
 <main>
-<h1>Dockelo</h1>
-<p class="novo">O DockProductivity agora é Dockelo. Mesmo app, nome novo.</p>
-<p>Dock, barra de menus e widgets de produtividade para o Windows 11.</p>
-<ul>
-<li><strong>Dock e barra no topo</strong> com seus apps, relógio, clima e o estado do PC.</li>
-<li><strong>Widgets na área de trabalho:</strong> calendário, tarefas, anotações, quadro, música, fotos e outros.</li>
-<li><strong>Lançador</strong> para abrir apps, achar arquivos e pesquisar na web.</li>
-</ul>
-<h2>Conta Google</h2>
-<p>Entrar com o Google é opcional, e cada parte pode ser ligada ou desligada separadamente:</p>
-<ul>
-<li><strong>Google Drive:</strong> guardar e restaurar o backup do Dockelo na sua conta. O app só acessa os arquivos que ele mesmo criar, não o resto do seu Drive.</li>
-<li><strong>Google Agenda:</strong> ver, criar, editar e apagar seus eventos no calendário do app.</li>
-<li><strong>Google Tarefas:</strong> ver, criar, editar, concluir e apagar suas tarefas no app.</li>
-</ul>
-<p>Veja o que o app usa e para onde vai na <a href="privacidade.html">Política de Privacidade</a>.</p>
-<h2>Suporte</h2>
-<p>Dúvidas e problemas: <a href="https://github.com/XandeSheim/dockproductivity-site/issues">abra um pedido no GitHub</a>.</p>
-<div class="box" lang="en"><p><strong>In English.</strong> DockProductivity is now Dockelo. Dockelo is a dock, menu bar and set of productivity widgets for Windows 11. Google sign-in is optional. It lets you save and restore the app's own backup in Google Drive, and view and manage your Google Calendar events and Google Tasks in the app. Read the <a href="privacy.html">Privacy Policy</a>.</p></div>
+
+<section class="hero" id="inicio">
+  <p class="selo"><span class="ponto"></span>Para Windows 11 · teste grátis de 7 dias</p>
+  <h1>Tudo à mão.<br><span class="cinza">Nada no caminho.</span></h1>
+  <p class="lead">O <strong>Dockelo</strong> troca a barra de tarefas por um dock com vidro, coloca uma barra de menus no topo da tela e traz widgets que ajudam no dia a dia. Leve, bonito e do seu jeito.</p>
+  <div class="acoes">
+    <a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg>Testar grátis na Microsoft Store</a>
+    <a class="btn btn-escuro" href="#recursos">Ver o que ele faz</a>
+  </div>
+  <p class="miudo">7 dias para usar à vontade. Depois, a compra é feita pela própria Microsoft Store.</p>
+  <p class="aviso-nome">O DockProductivity agora se chama Dockelo. Mesmo app, nome novo.</p>
+
+  <figure class="tela tela-hero revela">
+    <img src="img/widgets-1200.webp" srcset="img/widgets-800.webp 800w, img/widgets-1200.webp 1200w, img/widgets.webp 1919w" sizes="(min-width: 1200px) 1120px, 94vw" width="1919" height="1079" alt="Área de trabalho do Windows com o Dockelo: barra de menus no topo, dock embaixo e widgets de calendário, bolsa, música, relógios e clima" fetchpriority="high">
+  </figure>
+</section>
+
+<section class="sec camadas" id="recursos">
+  <div class="cab revela">
+    <p class="rotulo">Quatro camadas</p>
+    <h2>Um Windows mais calmo. <span class="cinza">Cada coisa no seu lugar.</span></h2>
+  </div>
+
+  <div class="camadas-grade">
+    <div class="caps">
+      <article class="cap on" data-i="0">
+        <span class="num">01</span>
+        <h3>O dock</h3>
+        <p>Seus apps num dock com vidro, ícones que crescem ao passar o mouse e animações suaves. Fixe programas e atalhos, crie divisórias, troque o ícone de qualquer app e junte tudo em pastas. Downloads e Lixeira ficam sempre à mão.</p>
+        <p class="nota">Pode se esconder sozinho ou funcionar como barra de tarefas, em um ou em todos os monitores.</p>
+        <img class="cap-img" src="img/desktop-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Dock do Dockelo na parte de baixo da tela, com a barra de menus no topo">
+      </article>
+      <article class="cap" data-i="1">
+        <span class="num">02</span>
+        <h3>A barra no topo</h3>
+        <p>Relógio com calendário e notificações, uso de processador e memória, clima e os ícones da bandeja. Um clique abre a Central de Controle, com Wi-Fi, Bluetooth, som, brilho de cada tela e luz noturna.</p>
+        <p class="nota">Organize os módulos à esquerda, ao centro ou à direita.</p>
+        <img class="cap-img alto" src="img/central.webp" width="346" height="864" loading="lazy" decoding="async" alt="Central de Controle com Wi-Fi, Bluetooth, brilho das telas, som, teclado e energia">
+      </article>
+      <article class="cap" data-i="2">
+        <span class="num">03</span>
+        <h3>A ilha</h3>
+        <p>Uma ilha preta no alto da tela mostra a música que está tocando e os avisos que chegam. Ela abre quando precisa e volta a ficar pequena quando você segue o trabalho.</p>
+        <p class="nota">Também lembra de beber água e acompanha o modo foco.</p>
+        <img class="cap-img" src="img/ilha-agua.webp" width="550" height="206" loading="lazy" decoding="async" alt="Ilha dinâmica aberta com o player de música e o lembrete de água, 3 de 8 copos">
+      </article>
+      <article class="cap" data-i="3">
+        <span class="num">04</span>
+        <h3>Os widgets</h3>
+        <p>Calendário, tarefas, anotações, quadro, clima e muito mais, na área de trabalho e no próprio dock. Arraste para mudar de lugar e escolha só os que fazem sentido para você.</p>
+        <p class="nota">O Pomodoro mostra o tempo restante até no ícone do dock.</p>
+        <img class="cap-img" src="img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="Widget Pomodoro com 24:54 de foco e ajustes de foco, pausa e pausa longa">
+      </article>
+    </div>
+
+    <div class="palco" aria-hidden="true">
+      <div class="palco-tela">
+        <img class="on" src="img/desktop-1200.webp" width="1200" height="675" loading="lazy" decoding="async" alt="">
+        <img class="alto" src="img/central.webp" width="346" height="864" loading="lazy" decoding="async" alt="">
+        <img src="img/ilha-agua.webp" width="550" height="206" loading="lazy" decoding="async" alt="">
+        <img class="alto" src="img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="palco-pontos"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ilha">
+  <div class="cab revela">
+    <p class="rotulo">Ilha dinâmica</p>
+    <h2>Música e avisos <span class="cinza">no alto da tela.</span></h2>
+  </div>
+
+  <div class="bento">
+    <article class="card largo revela">
+      <div class="card-txt">
+        <h3>A letra acompanha a música</h3>
+        <p>Com o Spotify ou o YouTube Music tocando, a letra aparece ao lado do player, linha por linha. Dá para desligar quando quiser.</p>
+      </div>
+      <div class="card-img"><img src="img/ilha-letra.webp" width="698" height="206" loading="lazy" decoding="async" alt="Ilha com o player de música e, ao lado, a letra da música (desfocada nesta imagem)"></div>
+    </article>
+    <article class="card revela">
+      <div class="card-txt">
+        <h3>Responda sem trocar de janela</h3>
+        <p>Chegou mensagem? O aviso aparece na ilha e você responde ali mesmo.</p>
+      </div>
+      <div class="card-img"><img src="img/ilha-resposta.webp" width="404" height="166" loading="lazy" decoding="async" alt="Aviso de mensagem na ilha com campo de resposta e botão Enviar (nome e mensagem desfocados)"></div>
+    </article>
+    <article class="card revela">
+      <div class="card-txt">
+        <h3>Formatos na ponta do mouse</h3>
+        <p>Na hora de converter, a ilha mostra os formatos que servem para o arquivo: vídeo, áudio ou compactado.</p>
+      </div>
+      <div class="card-img"><img src="img/conversor-ilha.webp" width="416" height="179" loading="lazy" decoding="async" alt="Opções do conversor na ilha: vídeo HD, vídeo, áudio M4A, MP3, WAV, ZIP e 7Z"></div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="widgets">
+  <div class="cab revela">
+    <p class="rotulo">Widgets</p>
+    <h2>A área de trabalho <span class="cinza">trabalhando para você.</span></h2>
+  </div>
+
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <p class="lead-sec">Coloque na área de trabalho só o que você quer ver. Ajuste o tamanho e o espaço entre os widgets, personalize cada um e arraste para mudar de lugar.</p>
+      <ul class="fichas">
+        <li>Calendário</li><li>Tarefas</li><li>Anotações</li><li>Quadro</li><li>Clima</li><li>Bolsa</li><li>Tempo de Uso</li><li>Música, Podcasts e TV</li><li>Relógios mundiais</li><li>Fotos</li><li>Jogos</li><li>Baterias</li>
+      </ul>
+      <p class="nota">O quadro tem as colunas A fazer, Aguardando e Concluído: crie uma tarefa e arraste.</p>
+    </div>
+    <figure class="tela revela"><img src="img/config-widgets.webp" width="936" height="696" loading="lazy" decoding="async" alt="Configurações do Dockelo na aba Widgets: tamanho dos widgets, espaço entre eles e escolha do widget para personalizar"></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="cab revela">
+    <p class="rotulo">E tem mais</p>
+    <h2>Os detalhes <span class="cinza">que fazem falta no dia.</span></h2>
+  </div>
+
+  <div class="grade-mais">
+    <article class="mini revela">
+      <div class="mini-img"><img src="img/conversor-roda.webp" width="296" height="292" loading="lazy" decoding="async" alt="Roda do conversor com os formatos PNG, BMP, GIF, TIFF, ICO, PDF, ZIP, 7Z, cinza e reduzir"></div>
+      <h3>Conversor em roda</h3>
+      <p>Segure a tecla enquanto arrasta arquivos e solte numa fatia da roda: PNG, PDF, ICO, ZIP e outros. Usa o que o próprio Windows já tem, sem baixar nada.</p>
+    </article>
+    <article class="mini revela">
+      <div class="mini-img"><img src="img/pasta.webp" width="500" height="259" loading="lazy" decoding="async" alt="Pasta IA aberta no dock com três apps"></div>
+      <h3>Pastas no dock</h3>
+      <p>Junte apps parecidos numa pasta e deixe o dock limpo.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Lançador</h3>
+      <p>Abra apps, ache arquivos, faça contas e pesquise na web sem tirar as mãos do teclado.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Área de transferência</h3>
+      <p>Histórico do que você copiou, com textos, arquivos e imagens. Liga e desliga nas configurações.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Modo jogo</h3>
+      <p>Com um jogo em tela cheia, o Dockelo desliga o vidro e as leituras em segundo plano até você fechar o jogo.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Vários monitores</h3>
+      <p>Dock em uma tela só ou em todas, e o brilho de cada monitor na Central de Controle.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Backup</h3>
+      <p>Salve e restaure suas configurações, tarefas e anotações num arquivo ou no Google Drive.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Quatro idiomas</h3>
+      <p>Português, inglês, espanhol e chinês.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="cab revela">
+    <p class="rotulo">Do seu jeito</p>
+    <h2>Vidro, cor, tamanho. <span class="cinza">E um pouco de graça.</span></h2>
+  </div>
+
+  <div class="dupla inversa">
+    <figure class="tela revela"><img src="img/natal-800.webp" srcset="img/natal-800.webp 800w, img/natal.webp 1499w" sizes="(min-width: 900px) 560px, 94vw" width="1499" height="1079" loading="lazy" decoding="async" alt="Modo Natal: neve caindo na área de trabalho, Papai Noel na barra do topo e touca no dock"></figure>
+    <div class="dupla-txt revela">
+      <p class="lead-sec">Escolha vidro com desfoque ou uma cor sólida, separadamente para o dock, a barra e os painéis. Ajuste tamanho, espaçamento, cantos e distância da borda.</p>
+      <ul class="lista">
+        <li><strong>Modo Natal:</strong> o Papai Noel passa de trenó pela barra do topo, o dock ganha uma touca e cai neve no dock e nos widgets.</li>
+        <li><strong>Gatinho no dock:</strong> um gatinho que fica em cima do dock, se você quiser companhia.</li>
+      </ul>
+    </div>
+  </div>
+  <figure class="faixa revela"><img src="img/gatinho.webp" srcset="img/gatinho-800.webp 800w, img/gatinho.webp 1550w" sizes="(min-width: 1200px) 1120px, 94vw" width="1550" height="109" loading="lazy" decoding="async" alt="Gatinho sentado em cima do dock"></figure>
+</section>
+
+<section class="sec" id="google">
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <p class="rotulo">Conta Google</p>
+      <h2 class="h2-menor">Se quiser, <span class="cinza">conecte sua conta Google.</span></h2>
+      <p class="lead-sec">Entrar com o Google é opcional, e cada parte pode ser ligada ou desligada separadamente:</p>
+      <ul class="lista">
+        <li><strong>Google Drive:</strong> guardar e restaurar o backup do Dockelo na sua conta. O app só acessa os arquivos que ele mesmo criar, não o resto do seu Drive.</li>
+        <li><strong>Google Agenda:</strong> ver, criar, editar e apagar seus eventos no calendário do app.</li>
+        <li><strong>Google Tarefas:</strong> ver, criar, editar, concluir e apagar suas tarefas no app.</li>
+      </ul>
+      <p class="nota">Os dados vão direto entre o seu PC e o Google. Veja o que o app usa e para onde vai na <a href="privacidade.html">Política de Privacidade</a>.</p>
+    </div>
+    <figure class="tela revela"><img src="img/config-google.webp" width="936" height="696" loading="lazy" decoding="async" alt="Configurações do Dockelo na seção Conta Google, com os botões Entrar com Google e Entrar e salvar"></figure>
+  </div>
+</section>
+
+<section class="sec fim revela">
+  <img src="icone.png" alt="" width="84" height="84" class="fim-icone">
+  <h2>Experimente por 7 dias. <span class="cinza">Sem pagar nada.</span></h2>
+  <p class="lead">Instale pela Microsoft Store e use o Dockelo por 7 dias. Se gostar, compre pela própria Store e continue com tudo como está.</p>
+  <div class="acoes">
+    <a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg>Abrir na Microsoft Store</a>
+  </div>
+</section>
+
+<section class="sec perguntas" id="perguntas">
+  <div class="cab revela">
+    <p class="rotulo">Perguntas</p>
+    <h2>Antes de instalar.</h2>
+  </div>
+  <div class="faq revela">
+    <details>
+      <summary>O Dockelo é gratuito?</summary>
+      <p>Não. Ele é vendido na Microsoft Store e tem um teste grátis de 7 dias. Durante o teste você usa o app à vontade; depois, a compra é feita pela própria Store.</p>
+    </details>
+    <details>
+      <summary>Em que versão do Windows ele funciona?</summary>
+      <p>O Dockelo é feito para o Windows 11 e é instalado pela Microsoft Store.</p>
+    </details>
+    <details>
+      <summary>Ele deixa o PC mais pesado?</summary>
+      <p>Ele foi feito para ser leve. Com um jogo em tela cheia, o modo jogo desliga o vidro e as leituras em segundo plano até o jogo fechar.</p>
+    </details>
+    <details>
+      <summary>Preciso de uma conta para usar?</summary>
+      <p>Não. A conta Google é opcional e serve só para o backup no Drive, a Agenda e as Tarefas. Sem ela, tudo fica no seu computador.</p>
+    </details>
+    <details>
+      <summary>O que acontece com os meus dados?</summary>
+      <p>O Dockelo não tem servidores próprios, não coleta estatísticas de uso e não mostra anúncios. Seus dados ficam no seu computador. Os detalhes estão na <a href="privacidade.html">Política de Privacidade</a>.</p>
+    </details>
+    <details>
+      <summary>O DockProductivity virou o Dockelo?</summary>
+      <p>Sim. É o mesmo app, agora com o nome Dockelo.</p>
+    </details>
+    <details>
+      <summary>Achei um problema. Como falo com vocês?</summary>
+      <p>Use o contato de suporte da página do Dockelo na Microsoft Store ou <a href="https://github.com/XandeSheim/dockproductivity-site/issues" rel="noopener">abra um pedido no GitHub</a>. Os pedidos no GitHub são públicos, então não inclua dados pessoais.</p>
+    </details>
+  </div>
+</section>
+
 </main>
-<footer>Dockelo, de Alexandre Bett Solutions.</footer>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="#inicio"><img src="icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="Rodapé">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="https://github.com/XandeSheim/dockproductivity-site/issues" rel="noopener">Suporte</a>
+    </nav>
+  </div>
+  <p class="en" lang="en"><strong>In English.</strong> Dockelo (formerly DockProductivity) is a dock, menu bar and set of productivity widgets for Windows 11, sold on the Microsoft Store with a 7-day free trial. Google sign-in is optional: it lets you save and restore the app's own backup in Google Drive, and view and manage your Google Calendar events and Google Tasks in the app. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+  <p class="assina">Dockelo, de Alexandre Bett Solutions.</p>
+</footer>
+
 </body>
 </html>
