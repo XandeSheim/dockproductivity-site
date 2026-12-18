@@ -105,8 +105,8 @@
     <h3>應用程式存取哪些 Google 資料，以及用途</h3>
   </div>
   <div class="grade-google">
-  <article class="mini revela"><span class="marcador azul"></span><h3>Google 日曆</h3><p class="escopos"><code>calendar.events</code><code>calendar.calendarlist.readonly</code></p><p class="para">讓你在應用程式的行事曆中查看、建立和編輯你自己的活動。</p><dl><dt>讀取</dt><dd>你的日曆清單，以及可見日曆中的活動（標題、日期、時間、你是否可以編輯，以及你是否已拒絕邀請）。</dd><dt>建立、編輯和刪除</dt><dd>只有在你於應用程式中這樣做時，才會處理活動。新活動會加入你的主要日曆。</dd></dl></article>
-  <article class="mini revela"><span class="marcador laranja"></span><h3>Google 工作</h3><p class="escopos"><code>tasks</code></p><p class="para">讓你在應用程式的工作清單中查看和管理你的 Google 工作。</p><dl><dt>讀取</dt><dd>你的清單和工作（標題和狀態）。</dd><dt>建立、編輯、完成和刪除</dt><dd>你在應用程式中對工作所做的操作，也會同步到 Google。開啟這個部分時，應用程式中尚未完成的工作會建立到你的 Google 預設清單中。</dd></dl></article>
+  <article class="mini revela"><span class="marcador azul"></span><h3>Google 日曆</h3><p class="escopos"><code>calendar.events</code><code>calendar.calendarlist.readonly</code></p><p class="para">讓你在應用程式的行事曆中查看、建立和編輯你自己的活動。</p><dl><dt>讀取</dt><dd>你的日曆清單，以及可見日曆中的活動：標題、開始和結束的日期與時間、會議連結（Google Meet 或其他視訊服務）、你是否可以編輯，以及你是否已拒絕邀請。為了找到連結，應用程式會查看活動的視訊會議資訊；如果沒有，則查看地點和說明，但只會保存連結。這些資料用來在行事曆中顯示活動、準時提醒你，並在會議中顯示「加入」按鈕。</dd><dt>建立、編輯和刪除</dt><dd>只有在你於應用程式中這樣做時，才會處理活動。新活動會加入你的主要日曆。</dd></dl></article>
+  <article class="mini revela"><span class="marcador laranja"></span><h3>Google 工作</h3><p class="escopos"><code>tasks</code></p><p class="para">讓你在應用程式的工作清單中查看和管理你的 Google 工作。</p><dl><dt>讀取</dt><dd>你的清單和工作：標題和狀態（未完成或已完成）。如果標題中包含日期和時間，例如「明天 9 點打電話」，應用程式會用這段文字準時提醒你。Google 工作的到期日欄位不會被讀取。</dd><dt>建立、編輯、完成和刪除</dt><dd>你在應用程式中對工作所做的操作，也會同步到 Google。開啟這個部分時，應用程式中尚未完成的工作會建立到你的 Google 預設清單中。</dd></dl></article>
   <article class="mini revela"><span class="marcador verde"></span><h3>Google 雲端硬碟</h3><p class="escopos"><code>drive.appdata</code></p><p class="para">用來保存你的 Dockelo 設定備份，以便在另一台電腦上或重新安裝後還原。</p><dl><dt>讀取</dt><dd>僅限 Dockelo 的專屬資料夾：備份清單、你選擇還原的備份，以及帳戶的電子郵件地址，以便顯示目前連結的帳戶。</dd><dt>建立和編輯</dt><dd>每天一個備份檔，在有變更或你要求時建立。備份包含設定、釘選的應用程式、筆記、看板卡片、只在應用程式中建立的活動、工作（如果 Google 工作已關閉）、應用程式版本和電腦名稱。</dd><dt>刪除</dt><dd>應用程式最舊的備份。每台電腦保留最新的 5 個。</dd></dl><p class="nota">應用程式無法查看、變更或刪除你在雲端硬碟中的其他檔案。剪貼簿記錄、通知、你的行事曆連結和 Google 日曆資料都不會包含在備份中。</p></article>
   </div>
   <div class="prosa revela">
@@ -136,7 +136,7 @@
 <li>在「設定」、「Google 帳戶」、「登出」：應用程式會在 Google 撤銷授權，並從電腦刪除授權和日曆副本。工作會保留在應用程式的清單中，你可以在那裡刪除。你 Google 帳戶中的內容會保留在帳戶中。</li>
 <li>你隨時可以在 <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> 移除存取權。</li>
 <li>如要刪除備份，請在網頁版 Google 雲端硬碟中前往「設定」、「管理應用程式」，然後刪除 Dockelo 的資料（可能仍顯示舊名稱 DockProductivity）。</li>
-<li>需要協助刪除資料嗎？請在 <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram 群組</a>中與我們聯絡。</li>
+<li>需要協助刪除資料嗎？請寄信至 <a href="mailto:design.infoxande@gmail.com">design.infoxande@gmail.com</a>，或在 <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram 群組</a>中與我們聯絡。</li>
 </ul>
 <div class="destaque"><p>Dockelo 對於從 Google API 取得之資訊的使用，以及將其轉移至任何其他應用程式的行為，均遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括「有限使用」規定。</p></div>
   </div>
@@ -168,7 +168,7 @@
   <div class="revela">
     <p class="rotulo">06 · 聯絡</p>
     <h2 class="h2-menor">對隱私權有疑問？</h2>
-    <p class="lead">請在 Dockelo 的 Telegram 群組中留言，我會在那裡回覆問題、請求和建議。</p>
+    <p class="lead">請寄信至 <a href="mailto:design.infoxande@gmail.com">design.infoxande@gmail.com</a>，或在 Dockelo 的 Telegram 群組中留言。關於你資料的請求（例如刪除）也可以透過這些管道提出。</p>
     <div class="acoes"><a class="btn btn-claro" href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">開啟 Telegram 群組</a></div>
   </div>
 </section>

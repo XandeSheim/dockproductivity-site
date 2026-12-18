@@ -105,8 +105,8 @@
     <h3>Which Google data the app accesses, and why</h3>
   </div>
   <div class="grade-google">
-  <article class="mini revela"><span class="marcador azul"></span><h3>Google Calendar</h3><p class="escopos"><code>calendar.events</code><code>calendar.calendarlist.readonly</code></p><p class="para">So you can view, create and edit your own events in the app's calendar.</p><dl><dt>Reads</dt><dd>the list of your calendars and the events of the visible ones (title, date, time, whether you can edit it and whether you declined the invitation).</dd><dt>Creates, edits and deletes</dt><dd>an event only when you do so in the app. New events go to your primary calendar.</dd></dl></article>
-  <article class="mini revela"><span class="marcador laranja"></span><h3>Google Tasks</h3><p class="escopos"><code>tasks</code></p><p class="para">So you can view and manage your Google tasks in the app's task list.</p><dl><dt>Reads</dt><dd>your lists and tasks (title and status).</dd><dt>Creates, edits, completes and deletes</dt><dd>what you do with tasks in the app is also done in Google. When you turn this part on, open tasks already in the app are created in your default Google list.</dd></dl></article>
+  <article class="mini revela"><span class="marcador azul"></span><h3>Google Calendar</h3><p class="escopos"><code>calendar.events</code><code>calendar.calendarlist.readonly</code></p><p class="para">So you can view, create and edit your own events in the app's calendar.</p><dl><dt>Reads</dt><dd>the list of your calendars and the events of the visible ones: title, start and end date and time, meeting link (Google Meet or another video service), whether you can edit it and whether you declined the invitation. To find the link, the app looks at the event's video call details and, if there are none, at its location and description. Only the link is kept. This shows the event in the calendar, reminds you on time and adds the Join button to meetings.</dd><dt>Creates, edits and deletes</dt><dd>an event only when you do so in the app. New events go to your primary calendar.</dd></dl></article>
+  <article class="mini revela"><span class="marcador laranja"></span><h3>Google Tasks</h3><p class="escopos"><code>tasks</code></p><p class="para">So you can view and manage your Google tasks in the app's task list.</p><dl><dt>Reads</dt><dd>your lists and tasks: title and status (open or completed). If the title has a day and time, like "Call tomorrow 9am", the app uses that text to remind you on time. The Google Tasks due date field is not read.</dd><dt>Creates, edits, completes and deletes</dt><dd>what you do with tasks in the app is also done in Google. When you turn this part on, open tasks already in the app are created in your default Google list.</dd></dl></article>
   <article class="mini revela"><span class="marcador verde"></span><h3>Google Drive</h3><p class="escopos"><code>drive.appdata</code></p><p class="para">To keep a backup of your Dockelo settings and restore it on another PC or after reinstalling.</p><dl><dt>Reads</dt><dd>only Dockelo's reserved folder: the list of backups, the backup you choose to restore and the account's email address, to show which account is connected.</dd><dt>Creates and edits</dt><dd>one backup file per day, when something changes or when you ask. It has settings, pinned apps, notes, board cards, events created only in the app, tasks (if Google Tasks is off), the app version and the PC name.</dd><dt>Deletes</dt><dd>the app's oldest backups. The 5 newest of each PC are kept.</dd></dl><p class="nota">The app cannot see, change or delete your other Drive files. Clipboard history, notifications, your calendar link and your Google Calendar data are not included in the backup.</p></article>
   </div>
   <div class="prosa revela">
@@ -136,7 +136,7 @@
 <li>In Settings, "Google Account", "Sign out": the app revokes the authorization at Google and deletes the authorization and the calendar copy from the computer. Tasks stay in the app's list, and you can delete them there. What is in your Google account stays there.</li>
 <li>At any time, you can remove access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
 <li>To delete the backups, open Google Drive on the web, go to Settings, "Manage apps", and delete Dockelo's data (it may still show the old name, DockProductivity).</li>
-<li>Need help deleting something? Reach us in the <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram group</a>.</li>
+<li>Need help deleting something? Email <a href="mailto:design.infoxande@gmail.com">design.infoxande@gmail.com</a> or reach us in the <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram group</a>.</li>
 </ul>
 <div class="destaque"><p>Dockelo's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></div>
   </div>
@@ -168,7 +168,7 @@
   <div class="revela">
     <p class="rotulo">06 · Contact</p>
     <h2 class="h2-menor">Privacy questions?</h2>
-    <p class="lead">Write in the Dockelo group on Telegram. That is where I answer questions, requests and suggestions.</p>
+    <p class="lead">Email <a href="mailto:design.infoxande@gmail.com">design.infoxande@gmail.com</a> or write in the Dockelo group on Telegram. Requests about your data, such as deletion, can also be made through these channels.</p>
     <div class="acoes"><a class="btn btn-claro" href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Open the Telegram group</a></div>
   </div>
 </section>
