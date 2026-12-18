@@ -37,7 +37,9 @@
   var abas = d.querySelectorAll('.abas a');
   var secs = [];
   abas.forEach(function (a) {
-    var s = d.querySelector(a.getAttribute('href'));
+    var h = a.getAttribute('href');
+    if (h.charAt(0) !== '#') return;
+    var s = d.querySelector(h);
     if (s) secs.push([s, a]);
   });
   var aba = new IntersectionObserver(function (itens) {

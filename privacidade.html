@@ -4,33 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade do Dockelo</title>
-<meta name="description" content="O que o Dockelo usa, o que fica no seu PC e o que sai dele.">
+<meta name="description" content="O que o Dockelo usa, o que fica no seu PC, o que sai dele e como o app trata os dados da sua conta Google.">
 <meta name="google-site-verification" content="w3uLVk2udpVOyFNZZYmYXRU3hF07qgusF0IUGKMtlbg">
 <meta name="theme-color" content="#0b0d12">
+<link rel="canonical" href="https://dockelo.app/privacidade.html">
+<link rel="alternate" hreflang="pt-BR" href="https://dockelo.app/privacidade.html">
+<link rel="alternate" hreflang="en" href="https://dockelo.app/privacy.html">
+<link rel="alternate" hreflang="es" href="https://dockelo.app/privacidad.html">
+<link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/privacy-zh.html">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=6">
+<script>document.documentElement.className="js"</script>
+<script src="site.js?v=3" defer></script>
 </head>
-<body>
-<header class="doc-topo"><a class="marca" href="index.html?lang=pt"><img src="icone.png" alt="" width="30" height="30">Dockelo</a><nav aria-label="Idioma"><a href="index.html?lang=pt">Início</a><a href="privacidade.html" aria-current="page">Português</a><a href="privacy.html" lang="en">English</a><a href="privacidad.html" lang="es">Español</a><a href="privacy-zh.html" lang="zh-TW">中文</a></nav></header>
-<main class="doc">
-<h1>Política de Privacidade</h1>
-<p class="dim">Última atualização: 14 de dezembro de 2026</p>
-<div class="box"><p><strong>Resumo:</strong> o Dockelo não tem servidores próprios, não coleta estatísticas de uso, não mostra anúncios e não vende seus dados. Seus dados ficam no seu computador. O app só usa a internet para os recursos descritos abaixo, falando direto com cada serviço.</p></div>
-<p>O Dockelo é publicado por Alexandre Bett Solutions ("nós"). Esta política vale para o app no Windows e para este site.</p>
+<body class="home pag-priv">
 
-<h2>1. O que fica no seu computador</h2>
+<header class="topo">
+  <a class="marca" href="index.html?lang=pt"><img src="icone.png" alt="" width="30" height="30">Dockelo</a>
+  <div class="topo-dir">
+    <select class="idioma" id="idioma" aria-label="Idioma">
+      <option value="privacidade.html" data-l="pt" lang="pt-BR" selected>Português</option>
+      <option value="privacy.html" data-l="en" lang="en">English</option>
+      <option value="privacidad.html" data-l="es" lang="es">Español</option>
+      <option value="privacy-zh.html" data-l="zh" lang="zh-TW">中文</option>
+    </select>
+    <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Testar grátis</a>
+  </div>
+</header>
+
+<nav class="abas" aria-label="Seções">
+  <a href="index.html?lang=pt">Início</a>
+  <a href="#resumo">Resumo</a>
+  <a href="#no-pc">No seu PC</a>
+  <a href="#internet">Internet</a>
+  <a href="#google">Google</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<main>
+
+<section class="hero hero-priv" id="resumo">
+  <p class="selo"><span class="ponto"></span><span>Política de Privacidade · atualizada em 18 de dezembro de 2026</span></p>
+  <h1>Seus dados ficam<br><span class="cinza">no seu computador.</span></h1>
+  <p class="lead">O <strong>Dockelo</strong> não tem servidores próprios, não coleta estatísticas de uso, não mostra anúncios e não vende seus dados. O app só usa a internet para os recursos descritos aqui, falando direto com cada serviço.</p>
+  <p class="miudo">O Dockelo é publicado por Alexandre Bett Solutions ("nós"). Esta política vale para o app no Windows e para este site, dockelo.app.</p>
+  <div class="grade-resumo revela">
+    <article class="mini"><span class="marcador azul"></span><h3>Nenhum servidor nosso</h3><p>Nada do que você faz no app passa por nós. Não temos como ver os seus dados.</p></article>
+    <article class="mini"><span class="marcador laranja"></span><h3>Sem anúncios nem rastreio</h3><p>Nenhuma estatística de uso, nenhum anúncio e nenhuma venda de dados.</p></article>
+    <article class="mini"><span class="marcador verde"></span><h3>Google só se você quiser</h3><p>Agenda, Tarefas e Drive são opcionais, e você escolhe cada permissão.</p></article>
+  </div>
+</section>
+
+<section class="sec sec-texto" id="no-pc">
+  <div class="cab revela">
+    <p class="rotulo">01 · No seu computador</p>
+    <h2 class="h2-menor">O que fica no seu PC</h2>
+  </div>
+  <div class="prosa revela">
 <p>O app guarda estes dados na pasta <code>%APPDATA%\DockProductivity</code> e não os envia para nós:</p>
-<ul>
+<ul class="lista">
 <li>configurações, apps fixados, pastas e ícones personalizados;</li>
 <li>tarefas, anotações, quadro, eventos criados no app e tempos do Pomodoro;</li>
 <li>histórico da área de transferência (textos, arquivos e imagens copiados), se esse recurso estiver ligado. O que os gerenciadores de senha marcam como "não guardar" fica de fora;</li>
 <li>tempo de uso dos apps, se você adicionar o widget Tempo de Uso (até 30 dias).</li>
 </ul>
 <p>Só para mostrar na tela, o app também lê do Windows as notificações, a mídia que está tocando, os compromissos do calendário, as fotos da pasta Imagens, os ícones da bandeja e o estado do PC (bateria, processador, memória, rede). O widget Jogos lê os jogos recentes da Steam instalada no PC.</p>
+  </div>
+</section>
 
-<h2>2. O que usa a internet</h2>
+<section class="sec sec-texto" id="internet">
+  <div class="cab revela">
+    <p class="rotulo">02 · Internet</p>
+    <h2 class="h2-menor">O que usa a internet</h2>
+  </div>
+  <div class="prosa revela">
 <p>Cada serviço recebe o pedido e, como em qualquer acesso à internet, o endereço IP do seu computador.</p>
-<ul>
+<ul class="lista">
 <li><strong>Clima:</strong> o nome da cidade que você digitar ou, sem cidade, a localização do Windows (se você permitiu) vai para o <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, que devolve a previsão.</li>
 <li><strong>Sugestões da pesquisa na web:</strong> o que você digita na pesquisa na web do lançador vai para o Google ou o DuckDuckGo, para sugerir termos. Dá para desligar nas configurações. Ao pesquisar, o termo abre no buscador que você escolheu.</li>
 <li><strong>Uso do Claude e do Codex:</strong> o app usa o login que esses programas já guardaram no PC para consultar os limites do seu plano na <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> ou na <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. Suas conversas e seus arquivos não são enviados.</li>
@@ -41,57 +90,107 @@
 <li><strong>Widget Jogos:</strong> os códigos dos jogos mostrados vão para a loja da Steam, que devolve capa, preço e descrição.</li>
 <li><strong>Atualizações:</strong> o app consulta a Microsoft Store ou o GitHub para saber se há versão nova. O módulo de atualizações de programas usa o winget, do Windows.</li>
 </ul>
+  </div>
+</section>
 
-<h2 id="google">3. Conta Google: Drive, Agenda e Tarefas</h2>
-<p>Esta seção vale para as versões do app que têm a seção "Conta Google" nas configurações. Entrar com o Google é opcional, e o app funciona sem isso. O login acontece na página do próprio Google, no seu navegador, e o app nunca vê sua senha.</p>
-<p>No login, o Google mostra cada permissão e você marca só as que quiser dar. Depois, pode ligar ou desligar cada parte nas configurações do app.</p>
-<h3>O que o app lê, cria, edita e apaga, e para quê</h3>
-<ul>
-<li><strong>Google Drive</strong> (<code>drive.appdata</code>): apenas a área reservada do Dockelo.
-<ul>
-<li><strong>Lê:</strong> a lista dos backups do app, o backup que você escolher restaurar e o e-mail da conta, para mostrar nas configurações qual conta está conectada.</li>
-<li><strong>Cria e edita:</strong> um arquivo de backup por dia, quando algo muda ou quando você pede. O backup tem configurações, apps fixados, anotações, quadro, eventos criados só no app, tarefas (se o Google Tarefas estiver desligado), a versão do app e o nome do PC.</li>
-<li><strong>Apaga:</strong> os backups mais antigos do app. Ficam os 5 mais novos de cada PC.</li>
+<section class="sec sec-texto" id="google">
+  <div class="cab revela">
+    <p class="rotulo">03 · Conta Google</p>
+    <h2 class="h2-menor">Agenda, Tarefas e Drive. <span class="cinza">Só se você quiser.</span></h2>
+  </div>
+  <div class="prosa revela">
+<p>Entrar com o Google é opcional, e o app funciona sem isso. A conexão fica em Configurações, "Conta Google". O login acontece na página do próprio Google, no seu navegador, e o app nunca vê a sua senha.</p>
+<p>No login, o Google mostra cada permissão e você marca só as que quiser dar. Depois, pode ligar ou desligar cada parte nas configurações do app. O Dockelo pede só as permissões abaixo, as menores que fazem cada recurso funcionar.</p>
+    <h3>Quais dados do Google o app acessa e para quê</h3>
+  </div>
+  <div class="grade-google">
+  <article class="mini revela"><span class="marcador azul"></span><h3>Google Agenda</h3><p class="escopos"><code>calendar.events</code><code>calendar.calendarlist.readonly</code></p><p class="para">Para você ver, criar e editar os seus próprios eventos no calendário do app.</p><dl><dt>Lê</dt><dd>a lista das suas agendas e os eventos das agendas visíveis (título, data, horário, se você pode editar e se recusou o convite).</dd><dt>Cria, edita e apaga</dt><dd>um evento só quando você faz isso no app. Os eventos novos vão para a sua agenda principal.</dd></dl></article>
+  <article class="mini revela"><span class="marcador laranja"></span><h3>Google Tarefas</h3><p class="escopos"><code>tasks</code></p><p class="para">Para você ver e cuidar das suas tarefas do Google na lista de tarefas do app.</p><dl><dt>Lê</dt><dd>as suas listas e tarefas (título e situação).</dd><dt>Cria, edita, conclui e apaga</dt><dd>o que você fizer com as tarefas no app é feito também no Google. Ao ligar esta parte, as tarefas em aberto que já estavam no app são criadas na sua lista principal do Google.</dd></dl></article>
+  <article class="mini revela"><span class="marcador verde"></span><h3>Google Drive</h3><p class="escopos"><code>drive.appdata</code></p><p class="para">Para guardar o backup das suas configurações do Dockelo e restaurar em outro PC ou depois de reinstalar.</p><dl><dt>Lê</dt><dd>só a pasta reservada do Dockelo: a lista de backups, o backup que você escolher restaurar e o e-mail da conta, para mostrar qual conta está conectada.</dd><dt>Cria e edita</dt><dd>um arquivo de backup por dia, quando algo muda ou quando você pede. Ele tem configurações, apps fixados, anotações, quadro, eventos criados só no app, tarefas (se o Google Tarefas estiver desligado), a versão do app e o nome do PC.</dd><dt>Apaga</dt><dd>os backups mais antigos do app. Ficam os 5 mais novos de cada PC.</dd></dl><p class="nota">O app não pode ver, alterar nem apagar seus outros arquivos do Drive. O histórico da área de transferência, as notificações, o link da sua agenda e os dados da Agenda do Google não entram no backup.</p></article>
+  </div>
+  <div class="prosa revela">
+<h3>Como os dados do Google são usados</h3>
+<p>Só para mostrar e alterar, dentro do app, as suas agendas, tarefas e backups, quando você pede. Os dados recebidos das APIs do Google nunca são:</p>
+<ul class="lista">
+<li>vendidos ou transferidos a terceiros, como plataformas de anúncios, corretores de dados ou revendedores de informação;</li>
+<li>usados para anúncios, inclusive personalizados, por interesse ou de redirecionamento;</li>
+<li>usados para avaliar crédito ou conceder empréstimos;</li>
+<li>usados para desenvolver, melhorar ou treinar modelos de inteligência artificial ou de aprendizado de máquina generalizados;</li>
+<li>lidos por pessoas. Nós não temos acesso a eles.</li>
 </ul>
-O app não pode ver, alterar nem apagar seus outros arquivos. O histórico da área de transferência, as notificações, o link da sua agenda e os dados da Agenda do Google não entram no backup.</li>
-<li><strong>Google Agenda</strong> (<code>calendar.events</code> e <code>calendar.calendarlist.readonly</code>):
-<ul>
-<li><strong>Lê:</strong> a lista das suas agendas e os eventos das agendas visíveis (título, data, horário, se você pode editar e se recusou o convite), para mostrar no calendário do app.</li>
-<li><strong>Cria, edita e apaga:</strong> um evento só quando você faz isso no app. Os eventos novos vão para a sua agenda principal.</li>
-</ul></li>
-<li><strong>Google Tarefas</strong> (<code>tasks</code>):
-<ul>
-<li><strong>Lê:</strong> suas listas e tarefas (título e situação), para mostrar na lista de tarefas do app.</li>
-<li><strong>Cria, edita, conclui e apaga:</strong> o que você fizer com as tarefas no app é feito também no Google. Ao ligar esta parte, as tarefas em aberto que já estavam no app são criadas na sua lista principal do Google.</li>
-</ul></li>
+<h3>Onde ficam e como são protegidos</h3>
+<ul class="lista">
+<li>Os dados vão direto entre o seu computador e a sua conta Google, sempre por conexão cifrada (HTTPS). Não passam por servidores nossos.</li>
+<li>Uma cópia dos eventos e das tarefas fica no seu computador, para aparecerem sem internet. Ela fica na pasta do app dentro do seu perfil do Windows, que só a sua conta do Windows abre.</li>
+<li>A autorização dada pelo Google fica só no seu computador, cifrada pelo Windows (DPAPI) e presa à sua conta do Windows.</li>
+<li>O acesso ao Drive fica limitado à pasta reservada do Dockelo.</li>
+<li>Não temos servidores, banco de dados nem equipe com acesso aos seus dados do Google. Não existe cópia deles do nosso lado.</li>
 </ul>
-<h3>Onde os dados ficam</h3>
-<p>Os dados vão direto entre o seu computador e a sua conta Google, por conexão segura (HTTPS). Não passam por nós, e nós não temos acesso a eles. Uma cópia dos eventos e das tarefas fica no seu computador, para aparecerem sem internet. A autorização dada pelo Google fica só no seu computador, cifrada pelo Windows.</p>
 <h3>Com quem é compartilhado</h3>
-<p>Com ninguém. Os dados obtidos das APIs do Google não são vendidos, usados em anúncios, transferidos a terceiros nem usados para treinar inteligência artificial.</p>
-<h3>Como sair e apagar</h3>
-<ul>
-<li>Em Configurações, "Conta Google", "Sair da conta": o app cancela a autorização no Google e apaga do computador a autorização e a cópia da agenda. As tarefas continuam na lista do app, e você pode apagá-las ali depois de sair. O que está na sua conta Google continua lá.</li>
+<p>Com ninguém. Os dados do Google não vão para nenhum terceiro: nem subcontratados, nem serviços de hospedagem ou de nuvem, nem provedores de inteligência artificial. Os recursos do app ligados ao Claude e ao Codex nunca recebem dados do Google. E, como os dados não passam por nós, não temos nada para repassar.</p>
+<h3>Por quanto tempo ficam e como apagar</h3>
+<ul class="lista">
+<li>A cópia dos eventos e das tarefas no computador fica enquanto a conta estiver conectada e é apagada quando você sai.</li>
+<li>Os backups ficam no seu Drive: os 5 mais novos de cada PC, até você apagá-los.</li>
+<li>Em Configurações, "Conta Google", "Sair da conta": o app cancela a autorização no Google e apaga do computador a autorização e a cópia da agenda. As tarefas continuam na lista do app, e você pode apagá-las ali. O que está na sua conta Google continua lá.</li>
 <li>A qualquer momento, você pode remover o acesso em <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
 <li>Para apagar os backups, abra o Google Drive na web, vá em Configurações, "Gerenciar apps", e apague os dados do Dockelo (que pode aparecer com o nome antigo, DockProductivity).</li>
+<li>Precisa de ajuda para apagar algo? Fale com a gente pelo <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">grupo no Telegram</a>.</li>
 </ul>
-<div class="box"><p>O uso e a transferência, pelo Dockelo, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p></div>
+<div class="destaque"><p>O uso e a transferência, pelo Dockelo, de informações recebidas das APIs do Google para qualquer outro app seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p></div>
+  </div>
+</section>
 
-<h2>4. Por quanto tempo os dados ficam</h2>
+<section class="sec sec-texto" id="retencao">
+  <div class="cab revela">
+    <p class="rotulo">04 · Retenção</p>
+    <h2 class="h2-menor">Por quanto tempo os dados ficam</h2>
+  </div>
+  <div class="prosa revela">
 <p>Os dados ficam no seu computador até você apagá-los. Para apagar tudo, escolha remover as configurações ao desinstalar ou apague a pasta <code>%APPDATA%\DockProductivity</code>. Os backups no Google Drive ficam na sua conta: os 5 mais novos de cada PC, até você apagá-los.</p>
+  </div>
+</section>
 
-<h2>5. Este site</h2>
-<p>Este site não usa cookies nem rastreadores nossos. Ele só lembra, no seu navegador, o idioma que você escolheu, e isso não sai do seu aparelho. Ele é hospedado no GitHub Pages, e o GitHub pode registrar o endereço IP dos visitantes por segurança, conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">política dele</a>.</p>
+<section class="sec sec-texto" id="outros">
+  <div class="cab revela">
+    <p class="rotulo">05 · Outros pontos</p>
+    <h2 class="h2-menor">Site, crianças e mudanças</h2>
+  </div>
+  <div class="grade-outros">
+  <article class="mini revela"><span class="marcador azul"></span><h3>Este site</h3><p>Não usa cookies nem rastreadores nossos. Só lembra, no seu navegador, o idioma que você escolheu. Ele é hospedado no GitHub Pages, e o GitHub pode registrar o endereço IP dos visitantes por segurança, conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">política dele</a>.</p></article>
+  <article class="mini revela"><span class="marcador laranja"></span><h3>Crianças</h3><p>O Dockelo não é voltado a crianças, e nós não coletamos informações delas.</p></article>
+  <article class="mini revela"><span class="marcador verde"></span><h3>Mudanças nesta política</h3><p>Se esta política mudar, a nova versão será publicada neste endereço, com a data no topo. Se mudar o uso dos dados do Google, o app pede a sua permissão de novo antes.</p></article>
+  </div>
+</section>
 
-<h2>6. Crianças</h2>
-<p>O Dockelo não é voltado a crianças, e nós não coletamos informações delas.</p>
+<section class="sec fim" id="contato">
+  <div class="revela">
+    <p class="rotulo">06 · Contato</p>
+    <h2 class="h2-menor">Dúvidas sobre privacidade?</h2>
+    <p class="lead">Escreva no grupo do Dockelo no Telegram. É por lá que eu respondo dúvidas, pedidos e sugestões.</p>
+    <div class="acoes"><a class="btn btn-claro" href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Abrir o grupo no Telegram</a></div>
+  </div>
+</section>
 
-<h2>7. Mudanças nesta política</h2>
-<p>Se esta política mudar, a nova versão será publicada neste endereço, com a data no topo.</p>
-
-<h2>8. Contato</h2>
-<p>Dúvidas sobre privacidade: escreva no <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">grupo do Dockelo no Telegram</a>.</p>
 </main>
-<footer class="doc-rodape">Dockelo, de Alexandre Bett Solutions. <a href="index.html?lang=pt">dockelo.app</a></footer>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="index.html?lang=pt"><img src="icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="Rodapé">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a href="privacidade.html" aria-current="page">Privacidade</a>
+      <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Grupo no Telegram</a>
+    </nav>
+  </div>
+  <nav class="idiomas" aria-label="Esta política em outros idiomas"><a href="privacidade.html" lang="pt-BR" aria-current="page">Português</a><a href="privacy.html" lang="en">English</a><a href="privacidad.html" lang="es">Español</a><a href="privacy-zh.html" lang="zh-TW">中文</a></nav>
+  <p class="assina">Dockelo, de Alexandre Bett Solutions.</p>
+</footer>
+
+<script>
+(function(){var s=document.getElementById('idioma');if(!s)return;var a=s.value;
+s.addEventListener('change',function(){try{localStorage.setItem('dockelo-idioma',s.options[s.selectedIndex].getAttribute('data-l'))}catch(e){}location.href=s.value});
+addEventListener('pageshow',function(){s.value=a})})();
+</script>
 </body>
 </html>
