@@ -14,9 +14,9 @@
 <meta property="og:image" content="https://dockelo.app/img/widgets-1200.webp">
 <link rel="canonical" href="https://dockelo.app/">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 <script>document.documentElement.className="js"</script>
-<script src="site.js?v=3" defer></script>
+<script src="site.js?v=4" defer></script>
 </head>
 <body class="home">
 
@@ -56,7 +56,9 @@
   <p class="aviso-nome" data-t="aviso_nome">O DockProductivity agora se chama Dockelo. Mesmo app, nome novo.</p>
 
   <figure class="tela tela-hero revela">
-    <img src="img/widgets-1200.webp" srcset="img/widgets-800.webp 800w, img/widgets-1200.webp 1200w, img/widgets.webp 1919w" sizes="(min-width: 1200px) 1120px, 94vw" width="1919" height="1079" data-ta="alt_hero" alt="Área de trabalho do Windows com o Dockelo: barra de menus no topo, dock embaixo e widgets de calendário, bolsa, música, relógios e clima" fetchpriority="high">
+    <img src="img/topo-1200.webp" srcset="img/topo-800.webp 800w, img/topo-1200.webp 1200w, img/topo.webp 1920w" sizes="(min-width: 1200px) 1120px, 94vw" width="1920" height="1080" data-ta="alt_hero" alt="Área de trabalho do Windows com o Dockelo e um papel de parede em movimento: barra de menus no topo, dock embaixo e widgets de calendário, clima, anotação, quadro, tarefas, tempo de uso, jogos e relógio" fetchpriority="high">
+    <video id="video-topo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <button id="botao-topo" class="botao-topo" type="button" hidden data-tl="video_topo" aria-label="Reproduzir ou pausar o vídeo"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path class="ic-play" fill="currentColor" d="M4 2l10 6-10 6z"/><path class="ic-pausa" fill="currentColor" d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"/></svg></button>
   </figure>
 </section>
 
@@ -87,7 +89,7 @@
         <h3 data-t="c3_t">A ilha</h3>
         <p data-t="c3_p">Uma ilha no alto da tela mostra a música, as notificações, os lembretes e os pedidos da IA. Ela abre quando precisa e volta a ficar pequena quando você segue o trabalho.</p>
         <p class="nota" data-t="c3_n">Também lembra de beber água, acompanha o modo foco e converte arquivos.</p>
-        <img class="cap-img" src="img/ilha-agua.webp?v=2" width="550" height="206" loading="lazy" decoding="async" data-ta="alt_c3" alt="Ilha dinâmica aberta com o player de música e o lembrete de água, 3 de 8 copos">
+        <img class="cap-img" src="img/ilha-agua.webp?v=3" width="652" height="313" loading="lazy" decoding="async" data-ta="alt_c3" alt="Ilha dinâmica aberta com o player de música e o lembrete de água, 3 de 8 copos">
       </article>
       <article class="cap" data-i="3">
         <span class="num">04</span>
@@ -102,7 +104,7 @@
       <div class="palco-tela">
         <img class="on" src="img/desktop-1200.webp" width="1200" height="675" loading="lazy" decoding="async" alt="">
         <img class="alto" src="img/barra-paineis.webp" width="768" height="880" loading="lazy" decoding="async" alt="">
-        <img src="img/ilha-agua.webp?v=2" width="550" height="206" loading="lazy" decoding="async" alt="">
+        <img src="img/ilha-agua.webp?v=3" width="652" height="313" loading="lazy" decoding="async" alt="">
         <img class="alto" src="img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="">
       </div>
       <div class="palco-pontos"><i class="on"></i><i></i><i></i><i></i></div>
@@ -123,28 +125,28 @@
         <h3 data-t="i1_t">A letra acompanha a música</h3>
         <p data-t="i1_p">Com o Spotify, o YouTube Music ou o YouTube tocando, a letra aparece ao lado do player, linha por linha. Clique num verso e a música vai direto para ele.</p>
       </div>
-      <div class="card-img notch"><img src="img/ilha-letra.webp" width="730" height="202" loading="lazy" decoding="async" data-ta="alt_i1" alt="Ilha no formato notch, saindo do topo da tela, com o player de música e a letra ao lado"></div>
+      <div class="card-img"><img src="img/ilha-letra.webp?v=3" width="1000" height="313" loading="lazy" decoding="async" data-ta="alt_i1" alt="Ilha no formato notch, saindo do topo da tela, com o player de música e a letra ao lado"></div>
     </article>
     <article class="card revela">
       <div class="card-txt">
         <h3 data-t="i2_t">Responda sem trocar de janela</h3>
         <p data-t="i2_p">As notificações do Windows descem da ilha com os botões do próprio app. Chegou mensagem? Escreva a resposta ali mesmo e mande.</p>
       </div>
-      <div class="card-img"><img src="img/ilha-resposta.webp?v=2" width="404" height="166" loading="lazy" decoding="async" data-ta="alt_i2" alt="Aviso de mensagem de exemplo na ilha, com campo de resposta e botão Enviar"></div>
+      <div class="card-img"><img src="img/ilha-resposta.webp?v=3" width="572" height="201" loading="lazy" decoding="async" data-ta="alt_i2" alt="Aviso de mensagem de exemplo na ilha, com campo de resposta e botão Enviar"></div>
     </article>
     <article class="card revela">
       <div class="card-txt">
         <h3 data-t="i3_t">Converta soltando na ilha</h3>
         <p data-t="i3_p">Arraste arquivos até a ilha e escolha o formato que serve: vídeo, áudio ou compactado. Sem segurar nenhuma tecla.</p>
       </div>
-      <div class="card-img"><img src="img/conversor-ilha.webp" width="416" height="179" loading="lazy" decoding="async" data-ta="alt_i3" alt="Opções do conversor na ilha: vídeo HD, vídeo, áudio M4A, MP3, WAV, ZIP e 7Z"></div>
+      <div class="card-img"><img src="img/conversor-ilha.webp?v=3" width="498" height="265" loading="lazy" decoding="async" data-ta="alt_i3" alt="Opções do conversor na ilha: vídeo HD, vídeo, áudio M4A, MP3, WAV, ZIP e 7Z"></div>
     </article>
     <article class="card largo revela">
       <div class="card-txt">
         <h3 data-t="i4_t">Peça e a ilha faz</h3>
         <p data-t="i4_p">Um campo embaixo da ilha aberta entende pedidos do jeito que você fala. Crie tarefas, eventos, anotações e lembretes, e conclua, remarque ou apague pela intenção, como "adia o dentista pra segunda 15h". Pergunte o clima ou comece com ? para pesquisar na web. Os widgets mudam na hora.</p>
       </div>
-      <div class="card-img"><img src="img/ilha-assistente.webp" width="741" height="256" loading="lazy" decoding="async" data-ta="alt_i4" alt="Conversa na ilha: pergunta sobre o clima, uma tarefa criada e o campo de texto com o seletor Auto"></div>
+      <div class="card-img"><img src="img/ilha-assistente.webp?v=3" width="760" height="255" loading="lazy" decoding="async" data-ta="alt_i4" alt="Conversa na ilha: pedido para criar uma tarefa, a resposta confirmando e o campo de texto com o seletor Auto, ao lado do lembrete de água"></div>
     </article>
   </div>
 
@@ -423,6 +425,6 @@
   <p class="assina" data-t="assina">Dockelo, de Alexandre Bett Solutions.</p>
 </footer>
 
-<script src="i18n.js?v=9"></script>
+<script src="i18n.js?v=10"></script>
 </body>
 </html>

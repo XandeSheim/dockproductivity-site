@@ -50,4 +50,40 @@
     });
   }, { rootMargin: '-40% 0px -55% 0px' });
   secs.forEach(function (p) { aba.observe(p[0]); });
+
+  // Vídeo do topo: entra por cima da imagem quando está pronto e para fora da tela.
+  // Com menos movimento ou economia de dados, só toca se a pessoa clicar no botão.
+  var video = d.getElementById('video-topo');
+  var botao = d.getElementById('botao-topo');
+  if (video && botao) {
+    var rede = navigator.connection;
+    var quer = !matchMedia('(prefers-reduced-motion: reduce)').matches && !(rede && rede.saveData);
+    var visivel = false;
+    var fontes = matchMedia('(max-width: 700px)').matches
+      ? [['img/topo-800.mp4', 'video/mp4']]
+      : [['img/topo.webm', 'video/webm; codecs="av01.0.08M.08"'], ['img/topo.mp4', 'video/mp4']];
+    fontes.forEach(function (f) {
+      var s = d.createElement('source');
+      s.src = f[0]; s.type = f[1];
+      video.appendChild(s);
+    });
+    video.muted = true;
+    var toca = function () {
+      if (quer && visivel) {
+        var p = video.play();
+        if (p) p.catch(function () {});
+      } else video.pause();
+    };
+    video.addEventListener('playing', function () { video.classList.add('toca'); });
+    botao.hidden = quer;
+    botao.addEventListener('click', function () {
+      quer = !quer;
+      botao.classList.toggle('on', quer);
+      toca();
+    });
+    new IntersectionObserver(function (itens) {
+      visivel = itens[itens.length - 1].isIntersecting;
+      toca();
+    }).observe(video);
+  }
 })();
