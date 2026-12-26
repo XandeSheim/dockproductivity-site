@@ -60,8 +60,8 @@
     var quer = !matchMedia('(prefers-reduced-motion: reduce)').matches && !(rede && rede.saveData);
     var visivel = false;
     var fontes = matchMedia('(max-width: 700px)').matches
-      ? [['img/topo-800.mp4', 'video/mp4']]
-      : [['img/topo.webm', 'video/webm; codecs="av01.0.08M.08"'], ['img/topo.mp4', 'video/mp4']];
+      ? [['img/promo-960.mp4', 'video/mp4']]
+      : [['img/promo.webm', 'video/webm; codecs="av01.0.09M.08"'], ['img/promo.mp4', 'video/mp4']];
     fontes.forEach(function (f) {
       var s = d.createElement('source');
       s.src = f[0]; s.type = f[1];
