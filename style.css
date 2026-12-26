@@ -429,3 +429,22 @@ kbd{display:inline-block;min-width:1.9em;padding:2px 8px;border:1px solid var(--
   .mat-topo .busca{flex:none}
   .mat-topo .achados{left:0;width:auto}
 }
+
+/* Blog: autoria e lista das mais recentes */
+.autoria{margin:18px 0 0;font-size:.95rem;color:var(--dim)}
+.autoria strong{color:var(--ink);font-weight:600}
+.aut-d::before{content:"·";margin:0 .5em;color:var(--dim2)}
+.autoria + .miudo{margin-top:6px}
+.recentes{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.recentes a{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:15px 8px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.recentes a:hover{background:rgba(255,255,255,.05)}
+.rec-n,.recentes time{color:var(--dim2);font-size:.88rem;font-variant-numeric:tabular-nums}
+.rec-t{font-weight:600;line-height:1.35}
+.rec-mais .recentes{border-top:0}
+.rec-mais summary{padding:16px 8px;color:var(--azul);cursor:pointer;font-size:.95rem}
+@media (max-width:640px){
+  .autoria .aut-d{display:block}
+  .autoria .aut-d::before{content:none}
+  .recentes a{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}
+  .recentes time{grid-column:2}
+}

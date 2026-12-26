@@ -1,0 +1,420 @@
+{
+ "autor": "Alexandre Bett Hillesheim",
+ "mais_recente": 23,
+ "materias": [
+  {
+   "n": 23,
+   "publicada": "2026-12-26T16:02:00-03:00",
+   "atualizada": "2026-12-26T16:02:00-03:00",
+   "titulo": {
+    "pt": "Arquivos: o gerenciador de arquivos do Dockelo",
+    "en": "Files: Dockelo’s own file manager",
+    "es": "Archivos: el gestor de archivos de Dockelo",
+    "zh": "檔案：Dockelo 自己的檔案管理員"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/gerenciador-de-arquivos.html",
+    "en": "https://dockelo.app/blog/en/file-manager.html",
+    "es": "https://dockelo.app/blog/es/gestor-de-archivos.html",
+    "zh": "https://dockelo.app/blog/zh/file-manager.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-arquivos.webp"
+  },
+  {
+   "n": 22,
+   "publicada": "2026-12-26T09:36:40-03:00",
+   "atualizada": "2026-12-26T09:36:40-03:00",
+   "titulo": {
+    "pt": "Temas de cor: o dock, a ilha e os widgets na sua cor",
+    "en": "Color themes: your color on the dock, island and widgets",
+    "es": "Temas de color: el dock, la isla y los widgets a tu gusto",
+    "zh": "色彩主題：為 Dock、動態島與小工具換上你的顏色"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/temas-de-cor.html",
+    "en": "https://dockelo.app/blog/en/color-themes.html",
+    "es": "https://dockelo.app/blog/es/temas-de-color.html",
+    "zh": "https://dockelo.app/blog/zh/color-themes.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-cores.webp"
+  },
+  {
+   "n": 21,
+   "publicada": "2026-12-26T09:36:40-03:00",
+   "atualizada": "2026-12-26T09:36:40-03:00",
+   "titulo": {
+    "pt": "Relógio do dock: 11 mostradores para escolher",
+    "en": "The dock clock: 11 faces to choose from",
+    "es": "Reloj del dock: 11 esferas para elegir",
+    "zh": "Dock 時鐘：11 種錶面任你選"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/relogio-do-dock.html",
+    "en": "https://dockelo.app/blog/en/dock-clock.html",
+    "es": "https://dockelo.app/blog/es/reloj-del-dock.html",
+    "zh": "https://dockelo.app/blog/zh/dock-clock.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-relogio.webp"
+  },
+  {
+   "n": 20,
+   "publicada": "2026-12-26T09:36:40-03:00",
+   "atualizada": "2026-12-26T09:36:40-03:00",
+   "titulo": {
+    "pt": "Só dock ou Completo: escolha o modo de exibição",
+    "en": "Dock only or Full: choose your display mode",
+    "es": "Solo dock o Completo: elige el modo de visualización",
+    "zh": "僅 Dock 或完整：選擇顯示模式"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/so-dock-ou-completo.html",
+    "en": "https://dockelo.app/blog/en/dock-only-or-full.html",
+    "es": "https://dockelo.app/blog/es/solo-dock-o-completo.html",
+    "zh": "https://dockelo.app/blog/zh/dock-only-or-full.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-exibicao.webp"
+  },
+  {
+   "n": 19,
+   "publicada": "2026-12-26T00:53:12-03:00",
+   "atualizada": "2026-12-26T00:53:12-03:00",
+   "titulo": {
+    "pt": "Baixador de vídeos: cole o link e escolha a qualidade",
+    "en": "Video downloader: paste the link, pick the quality",
+    "es": "Descargador de vídeos: pega el enlace y listo",
+    "zh": "影片下載：貼上連結，選擇畫質"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/baixador-de-videos.html",
+    "en": "https://dockelo.app/blog/en/video-downloader.html",
+    "es": "https://dockelo.app/blog/es/descargador-de-videos.html",
+    "zh": "https://dockelo.app/blog/zh/video-downloader.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-baixador.webp"
+  },
+  {
+   "n": 18,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Todos os atalhos do Dockelo num lugar só",
+    "en": "Every Dockelo shortcut in one place",
+    "es": "Todos los atajos de Dockelo en un solo lugar",
+    "zh": "Dockelo 所有快速鍵一次看"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/atalhos.html",
+    "en": "https://dockelo.app/blog/en/shortcuts.html",
+    "es": "https://dockelo.app/blog/es/atajos.html",
+    "zh": "https://dockelo.app/blog/zh/shortcuts.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-atalhos.webp"
+  },
+  {
+   "n": 17,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Modo jogo: o Dockelo sai da frente quando você joga",
+    "en": "Game mode: Dockelo steps aside when you play",
+    "es": "Modo juego: Dockelo se aparta cuando juegas",
+    "zh": "遊戲模式：玩遊戲時 Dockelo 自動退到一旁"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/modo-jogo.html",
+    "en": "https://dockelo.app/blog/en/game-mode.html",
+    "es": "https://dockelo.app/blog/es/modo-juego.html",
+    "zh": "https://dockelo.app/blog/zh/game-mode.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-jogo.webp"
+  },
+  {
+   "n": 16,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Tradutor com Win+T: traduza sem abrir o navegador",
+    "en": "Translator with Win+T: no browser needed",
+    "es": "Traductor con Win+T: traduce sin abrir el navegador",
+    "zh": "Win+T 翻譯：不必開啟瀏覽器"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/tradutor.html",
+    "en": "https://dockelo.app/blog/en/translator.html",
+    "es": "https://dockelo.app/blog/es/traductor.html",
+    "zh": "https://dockelo.app/blog/zh/translator.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-tradutor.webp"
+  },
+  {
+   "n": 15,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Conversor: mude o formato só arrastando o arquivo",
+    "en": "Converter: change formats just by dragging a file",
+    "es": "Conversor: cambia el formato arrastrando el archivo",
+    "zh": "轉檔器：拖曳檔案就能轉換格式"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/conversor-de-arquivos.html",
+    "en": "https://dockelo.app/blog/en/file-converter.html",
+    "es": "https://dockelo.app/blog/es/conversor-de-archivos.html",
+    "zh": "https://dockelo.app/blog/zh/file-converter.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-conversor.webp"
+  },
+  {
+   "n": 14,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Win+V: o histórico do que você copiou",
+    "en": "Win+V: the history of what you copied",
+    "es": "Win+V: el historial de lo que copiaste",
+    "zh": "Win+V：你複製過的內容都在這裡"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/area-de-transferencia.html",
+    "en": "https://dockelo.app/blog/en/clipboard-history.html",
+    "es": "https://dockelo.app/blog/es/portapapeles.html",
+    "zh": "https://dockelo.app/blog/zh/clipboard-history.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-copias.webp"
+  },
+  {
+   "n": 13,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Tarefas, notas, quadro e Pomodoro no dock",
+    "en": "Tasks, notes, board and Pomodoro on the dock",
+    "es": "Tareas, notas, tablero y Pomodoro en el dock",
+    "zh": "Dock 上的工作、筆記、看板與番茄鐘"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/tarefas-notas-e-foco.html",
+    "en": "https://dockelo.app/blog/en/tasks-notes-focus.html",
+    "es": "https://dockelo.app/blog/es/tareas-notas-y-enfoque.html",
+    "zh": "https://dockelo.app/blog/zh/tasks-notes-focus.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-tarefas.webp"
+  },
+  {
+   "n": 12,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Natal, Gatinho e Ano Novo: o dock em festa",
+    "en": "Christmas, Cat and New Year: the dock in party mode",
+    "es": "Navidad, Gatito y Año Nuevo: el dock de fiesta",
+    "zh": "聖誕、小貓與新年：Dock 的節慶模式"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/natal-gatinho-ano-novo.html",
+    "en": "https://dockelo.app/blog/en/themed-modes.html",
+    "es": "https://dockelo.app/blog/es/modos-tematicos.html",
+    "zh": "https://dockelo.app/blog/zh/themed-modes.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-modos.webp"
+  },
+  {
+   "n": 11,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Papel de parede vivo: vídeo no fundo do Windows",
+    "en": "Live wallpaper: a video behind your Windows icons",
+    "es": "Fondo animado: un vídeo detrás de tus iconos",
+    "zh": "動態桌布：讓影片成為 Windows 桌面背景"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/papel-de-parede-vivo.html",
+    "en": "https://dockelo.app/blog/en/live-wallpaper.html",
+    "es": "https://dockelo.app/blog/es/fondo-animado.html",
+    "zh": "https://dockelo.app/blog/zh/live-wallpaper.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-papel.webp"
+  },
+  {
+   "n": 10,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Widgets na área de trabalho do Windows",
+    "en": "Widgets on your Windows desktop",
+    "es": "Widgets en el escritorio de Windows",
+    "zh": "Windows 桌面上的小工具"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/widgets.html",
+    "en": "https://dockelo.app/blog/en/widgets.html",
+    "es": "https://dockelo.app/blog/es/widgets.html",
+    "zh": "https://dockelo.app/blog/zh/widgets.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-widgets.webp"
+  },
+  {
+   "n": 9,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "IA local: peça e o Dockelo faz, sem internet",
+    "en": "Local AI: ask and Dockelo does it, offline",
+    "es": "IA local: pide y Dockelo lo hace, sin internet",
+    "zh": "本機 AI：說出需求，Dockelo 離線完成"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/ia-local.html",
+    "en": "https://dockelo.app/blog/en/local-ai.html",
+    "es": "https://dockelo.app/blog/es/ia-local.html",
+    "zh": "https://dockelo.app/blog/zh/local-ai.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-ia.webp"
+  },
+  {
+   "n": 8,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Ilha dinâmica: música, avisos e IA no alto da tela",
+    "en": "Dynamic Island: music, alerts and AI up top",
+    "es": "Isla dinámica: música, avisos e IA en lo alto",
+    "zh": "動態島：音樂、通知與 AI 都在螢幕頂端"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/ilha-dinamica.html",
+    "en": "https://dockelo.app/blog/en/dynamic-island.html",
+    "es": "https://dockelo.app/blog/es/isla-dinamica.html",
+    "zh": "https://dockelo.app/blog/zh/dynamic-island.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-ilha.webp"
+  },
+  {
+   "n": 7,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Central de Controle e notificações num clique",
+    "en": "Control Center and notifications in one click",
+    "es": "Centro de control y notificaciones en un clic",
+    "zh": "控制中心與通知，一鍵開啟"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/central-de-controle.html",
+    "en": "https://dockelo.app/blog/en/control-center.html",
+    "es": "https://dockelo.app/blog/es/centro-de-control.html",
+    "zh": "https://dockelo.app/blog/zh/control-center.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-central.webp"
+  },
+  {
+   "n": 6,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Bandeja: os ícones do sistema, sem bagunça",
+    "en": "Tray: system icons without the clutter",
+    "es": "Bandeja: los iconos del sistema, sin desorden",
+    "zh": "系統匣：系統圖示井然有序"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/bandeja.html",
+    "en": "https://dockelo.app/blog/en/tray.html",
+    "es": "https://dockelo.app/blog/es/bandeja.html",
+    "zh": "https://dockelo.app/blog/zh/tray.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-bandeja.webp"
+  },
+  {
+   "n": 5,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Barra do topo: relógio, clima e PC num olhar",
+    "en": "Top bar: clock, weather and your PC at a glance",
+    "es": "Barra superior: reloj, clima y PC de un vistazo",
+    "zh": "頂端列：時間、天氣與電腦狀態一目瞭然"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/barra-do-topo.html",
+    "en": "https://dockelo.app/blog/en/top-bar.html",
+    "es": "https://dockelo.app/blog/es/barra-superior.html",
+    "zh": "https://dockelo.app/blog/zh/top-bar.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-barra.webp"
+  },
+  {
+   "n": 4,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Tails: janelas lado a lado, sem arrastar",
+    "en": "Tails: windows side by side, no dragging",
+    "es": "Tails: ventanas lado a lado, sin arrastrar",
+    "zh": "Tails：視窗並排，不必拖曳"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/janelas-lado-a-lado.html",
+    "en": "https://dockelo.app/blog/en/window-tiling.html",
+    "es": "https://dockelo.app/blog/es/ventanas-en-mosaico.html",
+    "zh": "https://dockelo.app/blog/zh/window-tiling.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-tails.webp"
+  },
+  {
+   "n": 3,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Lançador: abra apps, ache arquivos e faça contas",
+    "en": "Launcher: open apps, find files and do the math",
+    "es": "Lanzador: abre apps, encuentra archivos y calcula",
+    "zh": "啟動器：開啟應用程式、找檔案、做計算"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/lancador.html",
+    "en": "https://dockelo.app/blog/en/launcher.html",
+    "es": "https://dockelo.app/blog/es/lanzador.html",
+    "zh": "https://dockelo.app/blog/zh/launcher.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-lancador.webp"
+  },
+  {
+   "n": 2,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "Pastas e pilhas no dock: menos ícones, tudo por perto",
+    "en": "Dock folders and stacks: fewer icons, all close by",
+    "es": "Carpetas y pilas en el dock: menos iconos, todo cerca",
+    "zh": "Dock 資料夾與堆疊：圖示更少，東西都在手邊"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/pastas-e-pilhas.html",
+    "en": "https://dockelo.app/blog/en/folders-and-stacks.html",
+    "es": "https://dockelo.app/blog/es/carpetas-y-pilas.html",
+    "zh": "https://dockelo.app/blog/zh/folders-and-stacks.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-pastas.webp"
+  },
+  {
+   "n": 1,
+   "publicada": "2026-12-26T00:49:15-03:00",
+   "atualizada": "2026-12-26T00:49:15-03:00",
+   "titulo": {
+    "pt": "O dock do Dockelo: um lugar só para seus apps",
+    "en": "The Dockelo dock: one place for all your apps",
+    "es": "El dock de Dockelo: un solo lugar para tus apps",
+    "zh": "Dockelo 的 Dock：所有應用程式都在一個地方"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/dock.html",
+    "en": "https://dockelo.app/blog/en/dock.html",
+    "es": "https://dockelo.app/blog/es/dock.html",
+    "zh": "https://dockelo.app/blog/zh/dock.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-dock.webp"
+  }
+ ]
+}
