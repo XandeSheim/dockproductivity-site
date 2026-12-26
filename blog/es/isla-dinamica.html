@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dynamic-island.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dynamic-island.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Isla dinámica: música, avisos e IA en lo alto", "description": "Reproductor con letra, notificaciones con respuesta, recordatorios, agua, enfoque, conversor y asistente en la isla.", "image": "https://dockelo.app/img/blog/capa-ilha.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/isla-dinamica.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "Isla dinámica: música, avisos e IA en lo alto", "item": "https://dockelo.app/blog/es/isla-dinamica.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#topo">Arriba en la pantalla</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Isla dinámica: música, avisos e IA en lo alto</h1>
   <p class="lead">La isla se queda pequeña en lo alto de la pantalla y crece cuando tiene algo que mostrar. Pasa el ratón para abrirla.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,35 +65,35 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li><strong>Música:</strong> portada, línea de tiempo y botones. Con Spotify, YouTube Music o YouTube, la letra acompaña.</li>
-<li><strong>Notificaciones:</strong> llegan con los botones de la app y, cuando lo permite, con un campo de respuesta.</li>
-<li><strong>Recordatorios:</strong> eventos de la agenda y tareas con día y hora, con <strong>Posponer 10 min</strong> y <strong>Hecho</strong>. Las reuniones con enlace ganan <strong>Unirse</strong>.</li>
-<li><strong>Modo enfoque:</strong> el tiempo del Pomodoro, con pausar y reiniciar.</li>
-<li><strong>Agua:</strong> los vasos del día y el botón <strong>Bebí</strong>.</li>
-<li><strong>Conversor:</strong> suelta archivos en la isla y elige el formato.</li>
-<li><strong>Claude Code y Antigravity:</strong> peticiones de permiso y preguntas, con los botones ahí mismo.</li>
+<li id="t1"><strong>Música:</strong> portada, línea de tiempo y botones. Con Spotify, YouTube Music o YouTube, la letra acompaña.</li>
+<li id="t2"><strong>Notificaciones:</strong> llegan con los botones de la app y, cuando lo permite, con un campo de respuesta.</li>
+<li id="t3"><strong>Recordatorios:</strong> eventos de la agenda y tareas con día y hora, con <strong>Posponer 10 min</strong> y <strong>Hecho</strong>. Las reuniones con enlace ganan <strong>Unirse</strong>.</li>
+<li id="t4"><strong>Modo enfoque:</strong> el tiempo del Pomodoro, con pausar y reiniciar.</li>
+<li id="t5"><strong>Agua:</strong> los vasos del día y el botón <strong>Bebí</strong>.</li>
+<li id="t6"><strong>Conversor:</strong> suelta archivos en la isla y elige el formato.</li>
+<li id="t7"><strong>Claude Code y Antigravity:</strong> peticiones de permiso y preguntas, con los botones ahí mismo.</li>
 </ul>
 <h2 id="s2">Cómo activarlo</h2>
-<p>La isla ya viene activada. Cada función tiene su propio interruptor en Configuración &gt; <strong>Isla dinámica</strong>.</p>
+<p id="t8">La isla ya viene activada. Cada función tiene su propio interruptor en Configuración &gt; <strong>Isla dinámica</strong>.</p>
 <figure class="foto"><img src="../../img/blog/config-ilha.webp" width="941" height="732" alt="Configuración de Dockelo en la sección Isla dinámica, con un interruptor para cada función" loading="lazy" decoding="async"><figcaption>Activa solo lo que tenga sentido para ti.</figcaption></figure>
 <h2 id="s3">Paso a paso</h2>
 <ol class="passos">
-<li>Pon música y pasa el ratón por la isla para abrir el reproductor.</li>
-<li>Haz clic en un verso de la letra y la canción salta hasta él.</li>
-<li>Escribe una tarea con hora, como <code>Llamar mañana 9h</code>. A esa hora, el recordatorio baja de la isla.</li>
-<li>Arrastra un archivo hasta la isla y suéltalo en el formato que quieras.</li>
-<li>Haz clic en el campo de abajo y empieza con <code>?</code> para buscar en la web. Con la <a href="ia-local.html">IA local</a> activada, también puedes pedirle tareas y eventos.</li>
+<li id="t9">Pon música y pasa el ratón por la isla para abrir el reproductor.</li>
+<li id="t10">Haz clic en un verso de la letra y la canción salta hasta él.</li>
+<li id="t11">Escribe una tarea con hora, como <code>Llamar mañana 9h</code>. A esa hora, el recordatorio baja de la isla.</li>
+<li id="t12">Arrastra un archivo hasta la isla y suéltalo en el formato que quieras.</li>
+<li id="t13">Haz clic en el campo de abajo y empieza con <code>?</code> para buscar en la web. Con la <a href="ia-local.html">IA local</a> activada, también puedes pedirle tareas y eventos.</li>
 </ol>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row">Ratón encima de la isla</th><td>La abre</td></tr><tr><th scope="row">Clic en un verso</th><td>Salta a esa parte de la canción</td></tr><tr><th scope="row">Arrastrar archivos hasta la isla</th><td>Abre el conversor</td></tr><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span> en el campo</th><td>Envía la petición</td></tr><tr><th scope="row"><code>?</code> al inicio de la petición</th><td>Busca en la web</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span> en el campo</th><td>Cambia entre Auto, IA local y Claude</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span> en el campo</th><td>Detiene la respuesta o borra el texto</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t14"><th scope="row">Ratón encima de la isla</th><td>La abre</td></tr><tr id="t15"><th scope="row">Clic en un verso</th><td>Salta a esa parte de la canción</td></tr><tr id="t16"><th scope="row">Arrastrar archivos hasta la isla</th><td>Abre el conversor</td></tr><tr id="t17"><th scope="row"><span class="tec"><kbd>Enter</kbd></span> en el campo</th><td>Envía la petición</td></tr><tr id="t18"><th scope="row"><code>?</code> al inicio de la petición</th><td>Busca en la web</td></tr><tr id="t19"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span> en el campo</th><td>Cambia entre Auto, IA local y Claude</td></tr><tr id="t20"><th scope="row"><span class="tec"><kbd>Esc</kbd></span> en el campo</th><td>Detiene la respuesta o borra el texto</td></tr></tbody></table></div>
 <h2 id="s5">Cambia el aspecto</h2>
-<p>En <strong>Apariencia</strong> &gt; <strong>Isla dinámica</strong>, elige el <strong>Forma</strong> (<strong>Notch</strong>, pegado arriba, o <strong>Píldora</strong>, suelto), el Liquid Glass, los anchos y las esquinas.</p>
+<p id="t21">En <strong>Apariencia</strong> &gt; <strong>Isla dinámica</strong>, elige el <strong>Forma</strong> (<strong>Notch</strong>, pegado arriba, o <strong>Píldora</strong>, suelto), el Liquid Glass, los anchos y las esquinas.</p>
 <h2 id="s6">Conviene saber</h2>
 <ul class="lista">
-<li><strong>Mini isla siempre visible</strong> mantiene una píldora pequeña cuando no suena nada. Desactivada, la isla desaparece.</li>
-<li>En los juegos, la isla se va a otra pantalla. Con una sola pantalla, desaparece. <strong>Mostrar en la pantalla del juego</strong> cambia eso.</li>
-<li>Las peticiones de Claude Code y Antigravity nunca se aprueban solas.</li>
-<li>¿Quieres saber qué puedes pedir en el campo? Lee sobre la <a href="ia-local.html">IA local</a>.</li>
+<li id="t22"><strong>Mini isla siempre visible</strong> mantiene una píldora pequeña cuando no suena nada. Desactivada, la isla desaparece.</li>
+<li id="t23">En los juegos, la isla se va a otra pantalla. Con una sola pantalla, desaparece. <strong>Mostrar en la pantalla del juego</strong> cambia eso.</li>
+<li id="t24">Las peticiones de Claude Code y Antigravity nunca se aprueban solas.</li>
+<li id="t25">¿Quieres saber qué puedes pedir en el campo? Lee sobre la <a href="ia-local.html">IA local</a>.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="centro-de-control.html"><span>Anterior</span>Centro de control y notificaciones en un clic</a><a rel="next" href="ia-local.html"><span>Siguiente</span>IA local: pide y Dockelo lo hace, sin internet</a></nav>

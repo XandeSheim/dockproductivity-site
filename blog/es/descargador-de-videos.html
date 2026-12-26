@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/video-downloader.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/video-downloader.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Descargador de vídeos: pega el enlace y listo", "description": "Pulsa Win+Y, pega el enlace y descarga el vídeo en hasta 4K o solo el audio en MP3, directo a Descargas.", "image": "https://dockelo.app/img/blog/capa-baixador.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/descargador-de-videos.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "Descargador de vídeos: pega el enlace y listo", "item": "https://dockelo.app/blog/es/descargador-de-videos.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#util">Productividad</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Descargador de vídeos: pega el enlace y listo</h1>
   <p class="lead">Pega el enlace de un vídeo de las principales plataformas, elige la calidad y sigue trabajando mientras se descarga.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,30 +65,30 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li>Lee el enlace y muestra el título, la duración y las calidades que tiene el vídeo, hasta 4K.</li>
-<li>Guarda en MP4, o solo el audio en MP3.</li>
-<li>Deja el archivo en la carpeta Descargas.</li>
-<li>Sigue descargando con el panel cerrado, con el progreso en el centro de notificaciones.</li>
+<li id="t1">Lee el enlace y muestra el título, la duración y las calidades que tiene el vídeo, hasta 4K.</li>
+<li id="t2">Guarda en MP4, o solo el audio en MP3.</li>
+<li id="t3">Deja el archivo en la carpeta Descargas.</li>
+<li id="t4">Sigue descargando con el panel cerrado, con el progreso en el centro de notificaciones.</li>
 </ul>
 <h2 id="s2">Cómo activarlo</h2>
-<p>La opción <strong>Win+Y abre el descargador de videos</strong> está en Configuración &gt; <strong>Lanzador</strong>. La primera vez, haz clic en <strong>Descargar las herramientas</strong>: son unos 200 MB, una sola vez.</p>
+<p id="t5">La opción <strong>Win+Y abre el descargador de videos</strong> está en Configuración &gt; <strong>Lanzador</strong>. La primera vez, haz clic en <strong>Descargar las herramientas</strong>: son unos 200 MB, una sola vez.</p>
 <figure class="foto"><img src="../../img/blog/config-baixador.webp" width="940" height="398" alt="Configuración de Dockelo en la sección Lanzador, con la opción que abre el descargador de vídeos con Win+Y" loading="lazy" decoding="async"><figcaption>La opción está al final de la sección Lanzador.</figcaption></figure>
 <h2 id="s3">Paso a paso</h2>
 <ol class="passos">
-<li>Copia el enlace del vídeo en el navegador.</li>
-<li>Pulsa <span class="tec"><kbd>Win</kbd>+<kbd>Y</kbd></span>. El enlace copiado ya aparece en el campo; si no aparece, pégalo con <span class="tec"><kbd>Ctrl</kbd>+<kbd>V</kbd></span>.</li>
-<li>Pulsa <span class="tec"><kbd>Enter</kbd></span> y espera la lista de calidades.</li>
-<li>Haz clic en la calidad o en <strong>Solo audio  ·  MP3</strong>.</li>
-<li>Cuando termine, haz clic en <strong>Mostrar en la carpeta</strong>.</li>
+<li id="t6">Copia el enlace del vídeo en el navegador.</li>
+<li id="t7">Pulsa <span class="tec"><kbd>Win</kbd>+<kbd>Y</kbd></span>. El enlace copiado ya aparece en el campo; si no aparece, pégalo con <span class="tec"><kbd>Ctrl</kbd>+<kbd>V</kbd></span>.</li>
+<li id="t8">Pulsa <span class="tec"><kbd>Enter</kbd></span> y espera la lista de calidades.</li>
+<li id="t9">Haz clic en la calidad o en <strong>Solo audio  ·  MP3</strong>.</li>
+<li id="t10">Cuando termine, haz clic en <strong>Mostrar en la carpeta</strong>.</li>
 </ol>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>Y</kbd></span></th><td>Abre y cierra el descargador</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>V</kbd></span></th><td>Pega el enlace</td></tr><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>Lee el enlace</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Cierra el panel; la descarga continúa</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t11"><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>Y</kbd></span></th><td>Abre y cierra el descargador</td></tr><tr id="t12"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>V</kbd></span></th><td>Pega el enlace</td></tr><tr id="t13"><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>Lee el enlace</td></tr><tr id="t14"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Cierra el panel; la descarga continúa</td></tr></tbody></table></div>
 <h2 id="s5">Conviene saber</h2>
 <ul class="lista">
-<li>El descargador aún no viene en la versión de Microsoft Store.</li>
-<li>Descarga solo lo que tienes derecho a usar.</li>
-<li>Los vídeos privados o que piden iniciar sesión no se descargan.</li>
-<li>Las calidades cambian de un vídeo a otro: solo aparece lo que ofrece el sitio.</li>
+<li id="t15">El descargador aún no viene en la versión de Microsoft Store.</li>
+<li id="t16">Descarga solo lo que tienes derecho a usar.</li>
+<li id="t17">Los vídeos privados o que piden iniciar sesión no se descargan.</li>
+<li id="t18">Las calidades cambian de un vídeo a otro: solo aparece lo que ofrece el sitio.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="traductor.html"><span>Anterior</span>Traductor con Win+T: traduce sin abrir el navegador</a><a rel="next" href="modo-juego.html"><span>Siguiente</span>Modo juego: Dockelo se aparta cuando juegas</a></nav>

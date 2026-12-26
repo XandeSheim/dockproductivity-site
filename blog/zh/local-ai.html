@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/local-ai.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/local-ai.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "本機 AI：說出需求，Dockelo 離線完成", "description": "在動態島上輸入文字，就能建立工作、行程與提醒。本機 AI 在你的電腦上執行，不需要帳號。", "image": "https://dockelo.app/img/blog/capa-ia.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/local-ai.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "本機 AI：說出需求，Dockelo 離線完成", "item": "https://dockelo.app/blog/zh/local-ai.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#topo">螢幕頂端</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>本機 AI：說出需求，Dockelo 離線完成</h1>
   <p class="lead">開啟本機 AI 後，動態島的欄位能理解你平常的說法，也能回答簡單的問題，一切都在你的電腦上完成。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,37 +65,37 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li>建立工作、行程、筆記、看板卡片與提醒。</li>
-<li>依照你的意思完成、改期或刪除，不需要固定指令。</li>
-<li>回答關於行程、工作與天氣的問題。</li>
-<li>開始、暫停與重設番茄鐘。</li>
-<li>使用本機 AI 時，不必連上網路也能回答簡單問題。</li>
+<li id="t1">建立工作、行程、筆記、看板卡片與提醒。</li>
+<li id="t2">依照你的意思完成、改期或刪除，不需要固定指令。</li>
+<li id="t3">回答關於行程、工作與天氣的問題。</li>
+<li id="t4">開始、暫停與重設番茄鐘。</li>
+<li id="t5">使用本機 AI 時，不必連上網路也能回答簡單問題。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>動態島的欄位預設就是開啟的。沒有 AI 時只能理解葡萄牙文的要求，因此使用中文時請開啟本機 AI：</p>
+<p id="t6">動態島的欄位預設就是開啟的。沒有 AI 時只能理解葡萄牙文的要求，因此使用中文時請開啟本機 AI：</p>
 <ol class="passos">
-<li>打開設定 &gt; <strong>本機 AI</strong>。</li>
-<li>開啟<strong>啟用本機 AI（Qwen 3.5）</strong>。模型只需下載一次，約 1.3 GB。</li>
-<li>等到<strong>狀態</strong>顯示已就緒。</li>
+<li id="t7">打開設定 &gt; <strong>本機 AI</strong>。</li>
+<li id="t8">開啟<strong>啟用本機 AI（Qwen 3.5）</strong>。模型只需下載一次，約 1.3 GB。</li>
+<li id="t9">等到<strong>狀態</strong>顯示已就緒。</li>
 </ol>
 <figure class="foto"><img src="../../img/blog/config-ia.webp" width="941" height="732" alt="Dockelo 設定的本機 AI 頁面，包含離線模型與動態島助理" loading="lazy" decoding="async"><figcaption>本機 AI 頁面。</figcaption></figure>
 <h2 id="s3">要求範例</h2>
-<p>開啟本機 AI 或 Claude Code 後，照平常說話的方式輸入：</p>
+<p id="t10">開啟本機 AI 或 Claude Code 後，照平常說話的方式輸入：</p>
 <ul class="lista">
-<li><code>建立一個明天繳電費的工作</code></li>
-<li><code>星期五早上十點安排會議</code></li>
-<li><code>明天早上九點提醒我打電話給客戶</code></li>
-<li><code>我今天有什麼行程？</code></li>
-<li><code>把看牙醫改到星期一下午三點</code></li>
+<li id="t11"><code>建立一個明天繳電費的工作</code></li>
+<li id="t12"><code>星期五早上十點安排會議</code></li>
+<li id="t13"><code>明天早上九點提醒我打電話給客戶</code></li>
+<li id="t14"><code>我今天有什麼行程？</code></li>
+<li id="t15"><code>把看牙醫改到星期一下午三點</code></li>
 </ul>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>送出要求</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>切換自動、本機 AI 與 Claude</td></tr><tr><th scope="row"><code>?</code> 加關鍵字</th><td>搜尋網路</td></tr><tr><th scope="row"><code>/local</code> 加問題</th><td>這個問題使用本機 AI</td></tr><tr><th scope="row"><code>/claude</code> 加問題</th><td>這個問題使用 Claude Code</td></tr><tr><th scope="row">欄位為空時按 <span class="tec"><kbd>Ctrl</kbd>+<kbd>C</kbd></span></th><td>複製最後的回答</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>停止回答、清除文字並關閉對話</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t16"><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>送出要求</td></tr><tr id="t17"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>切換自動、本機 AI 與 Claude</td></tr><tr id="t18"><th scope="row"><code>?</code> 加關鍵字</th><td>搜尋網路</td></tr><tr id="t19"><th scope="row"><code>/local</code> 加問題</th><td>這個問題使用本機 AI</td></tr><tr id="t20"><th scope="row"><code>/claude</code> 加問題</th><td>這個問題使用 Claude Code</td></tr><tr id="t21"><th scope="row">欄位為空時按 <span class="tec"><kbd>Ctrl</kbd>+<kbd>C</kbd></span></th><td>複製最後的回答</td></tr><tr id="t22"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>停止回答、清除文字並關閉對話</td></tr></tbody></table></div>
 <h2 id="s5">小提醒</h2>
 <ul class="lista">
-<li>如果你使用 Ollama 或 LM Studio，Dockelo 會自動找到它們。</li>
-<li>只有安裝了 Claude Code 並選擇 Claude 或自動時，才會使用 Claude。</li>
-<li>本機 AI 閒置 10 分鐘後與玩遊戲時會自動關閉，不佔用記憶體。</li>
-<li>效能較好的電腦可使用約 2.7 GB 的較大模型，回答品質更好。</li>
+<li id="t23">如果你使用 Ollama 或 LM Studio，Dockelo 會自動找到它們。</li>
+<li id="t24">只有安裝了 Claude Code 並選擇 Claude 或自動時，才會使用 Claude。</li>
+<li id="t25">本機 AI 閒置 10 分鐘後與玩遊戲時會自動關閉，不佔用記憶體。</li>
+<li id="t26">效能較好的電腦可使用約 2.7 GB 的較大模型，回答品質更好。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="dynamic-island.html"><span>上一篇</span>動態島：音樂、通知與 AI 都在螢幕頂端</a><a rel="next" href="widgets.html"><span>下一篇</span>Windows 桌面上的小工具</a></nav>

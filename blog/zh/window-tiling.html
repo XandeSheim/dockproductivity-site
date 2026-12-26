@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/window-tiling.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/window-tiling.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Tails：視窗並排，不必拖曳", "description": "Tails 會把每個螢幕上的視窗排成區塊，互不重疊。看看 8 種排列方式與所有快速鍵。", "image": "https://dockelo.app/img/blog/capa-tails.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/window-tiling.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "Tails：視窗並排，不必拖曳", "item": "https://dockelo.app/blog/zh/window-tiling.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#essencial">基本功能</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Tails：視窗並排，不必拖曳</h1>
   <p class="lead">Tails 會把螢幕分給開啟中的視窗，並在視窗開啟、關閉或最小化時重新排列。所有移動都能用鍵盤完成。</p>
   <p class="miudo">閱讀時間 3 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,27 +65,27 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li>把每個螢幕上的視窗排成區塊，彼此不會遮住。</li>
-<li>有 8 種排列方式：<strong>螺旋</strong>、<strong>直欄</strong>、<strong>橫列</strong>、<strong>垂直堆疊</strong>、<strong>反向堆疊</strong>、<strong>水平堆疊</strong>、<strong>超寬螢幕</strong>和<strong>格狀</strong>。</li>
-<li>關閉後，每個視窗都會回到原來的位置。</li>
+<li id="t1">把每個螢幕上的視窗排成區塊，彼此不會遮住。</li>
+<li id="t2">有 8 種排列方式：<strong>螺旋</strong>、<strong>直欄</strong>、<strong>橫列</strong>、<strong>垂直堆疊</strong>、<strong>反向堆疊</strong>、<strong>水平堆疊</strong>、<strong>超寬螢幕</strong>和<strong>格狀</strong>。</li>
+<li id="t3">關閉後，每個視窗都會回到原來的位置。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>預設是關閉的。按 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span>，或在設定 &gt; <strong>Tails</strong>中開啟。</p>
+<p id="t4">預設是關閉的。按 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span>，或在設定 &gt; <strong>Tails</strong>中開啟。</p>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>按 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span>，視窗會立刻排好。</li>
-<li>用 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>空白鍵</kbd></span> 切換排列方式，直到找到最適合你螢幕的一種。</li>
-<li>把一個視窗拖到另一個上面即可互換，不同螢幕之間也可以。</li>
-<li>在<strong>Tails</strong>中調整<strong>主視窗大小</strong>（30 至 70%）、<strong>視窗間距</strong>和<strong>螢幕邊緣留白</strong>。</li>
-<li>有多個螢幕時，在<strong>螢幕</strong>選擇要套用的螢幕。</li>
+<li id="t5">按 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span>，視窗會立刻排好。</li>
+<li id="t6">用 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>空白鍵</kbd></span> 切換排列方式，直到找到最適合你螢幕的一種。</li>
+<li id="t7">把一個視窗拖到另一個上面即可互換，不同螢幕之間也可以。</li>
+<li id="t8">在<strong>Tails</strong>中調整<strong>主視窗大小</strong>（30 至 70%）、<strong>視窗間距</strong>和<strong>螢幕邊緣留白</strong>。</li>
+<li id="t9">有多個螢幕時，在<strong>螢幕</strong>選擇要套用的螢幕。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span></th><td><strong>開啟或關閉 Tails</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>空白鍵</kbd></span></th><td><strong>下一個版面配置</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd></span></th><td><strong>設為主視窗</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>H</kbd></span></th><td><strong>移至左側視窗</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>J</kbd></span></th><td><strong>移至下方視窗</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>K</kbd></span></th><td><strong>移至上方視窗</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>L</kbd></span></th><td><strong>移至右側視窗</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd></span></th><td><strong>將視窗向左移</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd></span></th><td><strong>將視窗向下移</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></span></th><td><strong>將視窗向上移</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd></span></th><td><strong>將視窗向右移</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>W</kbd></span></th><td><strong>最小化視窗</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Q</kbd></span></th><td><strong>關閉視窗</strong></td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t10"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span></th><td><strong>開啟或關閉 Tails</strong></td></tr><tr id="t11"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>空白鍵</kbd></span></th><td><strong>下一個版面配置</strong></td></tr><tr id="t12"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd></span></th><td><strong>設為主視窗</strong></td></tr><tr id="t13"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>H</kbd></span></th><td><strong>移至左側視窗</strong></td></tr><tr id="t14"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>J</kbd></span></th><td><strong>移至下方視窗</strong></td></tr><tr id="t15"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>K</kbd></span></th><td><strong>移至上方視窗</strong></td></tr><tr id="t16"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>L</kbd></span></th><td><strong>移至右側視窗</strong></td></tr><tr id="t17"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd></span></th><td><strong>將視窗向左移</strong></td></tr><tr id="t18"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd></span></th><td><strong>將視窗向下移</strong></td></tr><tr id="t19"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></span></th><td><strong>將視窗向上移</strong></td></tr><tr id="t20"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd></span></th><td><strong>將視窗向右移</strong></td></tr><tr id="t21"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>W</kbd></span></th><td><strong>最小化視窗</strong></td></tr><tr id="t22"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Q</kbd></span></th><td><strong>關閉視窗</strong></td></tr></tbody></table></div>
 <h2 id="s5">小提醒</h2>
 <ul class="lista">
-<li>所有快速鍵都能更改。在<strong>Tails</strong>中點選快速鍵，再按新的組合。<span class="tec"><kbd>Esc</kbd></span> 取消，<span class="tec"><kbd>Backspace</kbd></span> 移除快速鍵。</li>
-<li>關閉 Tails 時，只有 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span> 會保留，其他組合仍可供你的程式使用。</li>
-<li>玩遊戲時，不會移動任何視窗。</li>
+<li id="t23">所有快速鍵都能更改。在<strong>Tails</strong>中點選快速鍵，再按新的組合。<span class="tec"><kbd>Esc</kbd></span> 取消，<span class="tec"><kbd>Backspace</kbd></span> 移除快速鍵。</li>
+<li id="t24">關閉 Tails 時，只有 <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span> 會保留，其他組合仍可供你的程式使用。</li>
+<li id="t25">玩遊戲時，不會移動任何視窗。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="launcher.html"><span>上一篇</span>啟動器：開啟應用程式、找檔案、做計算</a><a rel="next" href="top-bar.html"><span>下一篇</span>頂端列：時間、天氣與電腦狀態一目瞭然</a></nav>

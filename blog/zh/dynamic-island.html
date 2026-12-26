@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dynamic-island.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dynamic-island.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "動態島：音樂、通知與 AI 都在螢幕頂端", "description": "Dockelo 動態島上的歌詞播放器、可回覆的通知、提醒、喝水、專注、轉檔器與助理。", "image": "https://dockelo.app/img/blog/capa-ilha.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/dynamic-island.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "動態島：音樂、通知與 AI 都在螢幕頂端", "item": "https://dockelo.app/blog/zh/dynamic-island.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#topo">螢幕頂端</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>動態島：音樂、通知與 AI 都在螢幕頂端</h1>
   <p class="lead">動態島平時小小地待在螢幕頂端，有內容時才會展開。把滑鼠移上去就能打開。</p>
   <p class="miudo">閱讀時間 3 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,35 +65,35 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li><strong>音樂：</strong> 封面、時間軸與按鈕。使用 Spotify、YouTube Music 或 YouTube 時，歌詞會同步顯示。</li>
-<li><strong>通知：</strong> 附有應用程式的按鈕，支援時還有回覆欄位。</li>
-<li><strong>提醒：</strong> 行程與有日期時間的工作，附<strong>延後 10 分鐘</strong>和<strong>完成</strong>。有連結的會議會顯示<strong>加入</strong>。</li>
-<li><strong>專注模式：</strong> 番茄鐘的剩餘時間，可暫停與重設。</li>
-<li><strong>喝水：</strong> 今天喝了幾杯，以及<strong>喝了</strong>按鈕。</li>
-<li><strong>轉檔器：</strong> 把檔案拖到動態島，再選擇格式。</li>
-<li><strong>Claude Code 與 Antigravity：</strong> 權限要求與問題，按鈕就在旁邊。</li>
+<li id="t1"><strong>音樂：</strong> 封面、時間軸與按鈕。使用 Spotify、YouTube Music 或 YouTube 時，歌詞會同步顯示。</li>
+<li id="t2"><strong>通知：</strong> 附有應用程式的按鈕，支援時還有回覆欄位。</li>
+<li id="t3"><strong>提醒：</strong> 行程與有日期時間的工作，附<strong>延後 10 分鐘</strong>和<strong>完成</strong>。有連結的會議會顯示<strong>加入</strong>。</li>
+<li id="t4"><strong>專注模式：</strong> 番茄鐘的剩餘時間，可暫停與重設。</li>
+<li id="t5"><strong>喝水：</strong> 今天喝了幾杯，以及<strong>喝了</strong>按鈕。</li>
+<li id="t6"><strong>轉檔器：</strong> 把檔案拖到動態島，再選擇格式。</li>
+<li id="t7"><strong>Claude Code 與 Antigravity：</strong> 權限要求與問題，按鈕就在旁邊。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>動態島預設就是開啟的。每項功能在設定 &gt; <strong>動態島</strong>都有自己的開關。</p>
+<p id="t8">動態島預設就是開啟的。每項功能在設定 &gt; <strong>動態島</strong>都有自己的開關。</p>
 <figure class="foto"><img src="../../img/blog/config-ilha.webp" width="941" height="732" alt="Dockelo 設定的動態島頁面，每項功能都有開關" loading="lazy" decoding="async"><figcaption>只開啟你需要的功能。</figcaption></figure>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>播放音樂，把滑鼠移到動態島上打開播放器。</li>
-<li>點選一句歌詞，歌曲就會跳到那裡。</li>
-<li>寫一個帶時間的工作，例如 <code>Dentist tomorrow at 2pm</code>。日期與時間請用英文、西班牙文或葡萄牙文；時間一到，提醒就會從動態島落下。</li>
-<li>把檔案拖到動態島，放在想要的格式上。</li>
-<li>點選下方欄位，以 <code>?</code> 開頭即可搜尋網路。開啟<a href="local-ai.html">本機 AI</a> 後，還能請它建立工作與行程。</li>
+<li id="t9">播放音樂，把滑鼠移到動態島上打開播放器。</li>
+<li id="t10">點選一句歌詞，歌曲就會跳到那裡。</li>
+<li id="t11">寫一個帶時間的工作，例如 <code>Dentist tomorrow at 2pm</code>。日期與時間請用英文、西班牙文或葡萄牙文；時間一到，提醒就會從動態島落下。</li>
+<li id="t12">把檔案拖到動態島，放在想要的格式上。</li>
+<li id="t13">點選下方欄位，以 <code>?</code> 開頭即可搜尋網路。開啟<a href="local-ai.html">本機 AI</a> 後，還能請它建立工作與行程。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row">滑鼠移到動態島上</th><td>展開</td></tr><tr><th scope="row">點選一句歌詞</th><td>跳到歌曲的那一段</td></tr><tr><th scope="row">把檔案拖到動態島</th><td>打開轉檔器</td></tr><tr><th scope="row">在欄位中按 <span class="tec"><kbd>Enter</kbd></span></th><td>送出要求</td></tr><tr><th scope="row">以 <code>?</code> 開頭</th><td>搜尋網路</td></tr><tr><th scope="row">在欄位中按 <span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>切換自動、本機 AI 與 Claude</td></tr><tr><th scope="row">在欄位中按 <span class="tec"><kbd>Esc</kbd></span></th><td>停止回答或清除文字</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t14"><th scope="row">滑鼠移到動態島上</th><td>展開</td></tr><tr id="t15"><th scope="row">點選一句歌詞</th><td>跳到歌曲的那一段</td></tr><tr id="t16"><th scope="row">把檔案拖到動態島</th><td>打開轉檔器</td></tr><tr id="t17"><th scope="row">在欄位中按 <span class="tec"><kbd>Enter</kbd></span></th><td>送出要求</td></tr><tr id="t18"><th scope="row">以 <code>?</code> 開頭</th><td>搜尋網路</td></tr><tr id="t19"><th scope="row">在欄位中按 <span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>切換自動、本機 AI 與 Claude</td></tr><tr id="t20"><th scope="row">在欄位中按 <span class="tec"><kbd>Esc</kbd></span></th><td>停止回答或清除文字</td></tr></tbody></table></div>
 <h2 id="s5">變更外觀</h2>
-<p>在<strong>外觀</strong> &gt; <strong>動態島</strong>選擇<strong>形狀</strong>（貼齊頂端的<strong>瀏海</strong>，或浮動的<strong>膠囊</strong>）、Liquid Glass、寬度與圓角。</p>
+<p id="t21">在<strong>外觀</strong> &gt; <strong>動態島</strong>選擇<strong>形狀</strong>（貼齊頂端的<strong>瀏海</strong>，或浮動的<strong>膠囊</strong>）、Liquid Glass、寬度與圓角。</p>
 <h2 id="s6">小提醒</h2>
 <ul class="lista">
-<li><strong>迷你動態島常駐顯示</strong>會在沒有播放內容時保留一個小膠囊。關閉後，動態島會消失。</li>
-<li>玩遊戲時，動態島會移到另一個螢幕。只有一個螢幕時則會消失。<strong>在遊戲畫面上顯示</strong>可以改變這個行為。</li>
-<li>Claude Code 與 Antigravity 的要求絕不會自動核准。</li>
-<li>想知道欄位能做什麼？請看<a href="local-ai.html">本機 AI</a>。</li>
+<li id="t22"><strong>迷你動態島常駐顯示</strong>會在沒有播放內容時保留一個小膠囊。關閉後，動態島會消失。</li>
+<li id="t23">玩遊戲時，動態島會移到另一個螢幕。只有一個螢幕時則會消失。<strong>在遊戲畫面上顯示</strong>可以改變這個行為。</li>
+<li id="t24">Claude Code 與 Antigravity 的要求絕不會自動核准。</li>
+<li id="t25">想知道欄位能做什麼？請看<a href="local-ai.html">本機 AI</a>。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="control-center.html"><span>上一篇</span>控制中心與通知，一鍵開啟</a><a rel="next" href="local-ai.html"><span>下一篇</span>本機 AI：說出需求，Dockelo 離線完成</a></nav>

@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dock.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dock.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The Dockelo dock: one place for all your apps", "description": "Pin apps, add dividers, preview windows and choose how the dock shows up on Windows 10 and 11.", "image": "https://dockelo.app/img/blog/capa-dock.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://dockelo.app/blog/en/dock.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/en/"}, {"@type": "ListItem", "position": 2, "name": "The Dockelo dock: one place for all your apps", "item": "https://dockelo.app/blog/en/dock.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Where you are"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">The essentials</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=a487f3a1" data-t="{&quot;um&quot;: &quot;1 result&quot;, &quot;n&quot;: &quot;{n} results&quot;, &quot;nada&quot;: &quot;Nothing found for&quot;, &quot;tente&quot;: &quot;Try other words or see these articles:&quot;, &quot;grupo&quot;: &quot;Ask in the Telegram group&quot;, &quot;erro&quot;: &quot;Search did not load. Check your connection and try again.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Search: hide the top bar" aria-label="Search the blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Clear search" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>The Dockelo dock: one place for all your apps</h1>
   <p class="lead">The dock takes the place of the taskbar and holds your pinned apps, open apps, downloads and the Recycle Bin. Here is how to make it yours.</p>
   <p class="miudo">2 min read · checked on version 2.1.13</p>
@@ -61,33 +65,33 @@
 <div class="texto">
 <h2 id="s1">What it does</h2>
 <ul class="lista">
-<li>Shows pinned and open apps. A small dot under the icon marks what is open.</li>
-<li>Magnifies icons as the mouse moves over them.</li>
-<li>Tells you when an app wants attention: the icon bounces and gets a red dot.</li>
-<li>Shows a live preview of an open app's windows when you rest the mouse on its icon.</li>
-<li>Holds widgets next to your apps, such as <strong>Tasks</strong>, <strong>Notes</strong>, <strong>Weather</strong> and <strong>Tray</strong>.</li>
+<li id="t1">Shows pinned and open apps. A small dot under the icon marks what is open.</li>
+<li id="t2">Magnifies icons as the mouse moves over them.</li>
+<li id="t3">Tells you when an app wants attention: the icon bounces and gets a red dot.</li>
+<li id="t4">Shows a live preview of an open app's windows when you rest the mouse on its icon.</li>
+<li id="t5">Holds widgets next to your apps, such as <strong>Tasks</strong>, <strong>Notes</strong>, <strong>Weather</strong> and <strong>Tray</strong>.</li>
 </ul>
 <h2 id="s2">How to turn it on</h2>
-<p>The dock is on from the start. To change it, right-click an empty spot on the dock and choose <strong>Settings…</strong>.</p>
+<p id="t6">The dock is on from the start. To change it, right-click an empty spot on the dock and choose <strong>Settings…</strong>.</p>
 <figure class="foto"><img src="../../img/blog/config-dock.webp" width="941" height="440" alt="Dockelo settings on the Dock page, with screen position, dock mode and Downloads" loading="lazy" decoding="async"><figcaption>The Dock page in Settings.</figcaption></figure>
 <h2 id="s3">Step by step</h2>
 <ol class="passos">
-<li><strong>Pin an app.</strong> Drag the program or shortcut from File Explorer to the dock. If it is already open, drop its icon among the pinned ones.</li>
-<li><strong>Change the order.</strong> Drag the icon wherever you like.</li>
-<li><strong>Split into groups.</strong> Right-click between two icons and choose <strong>Add divider here</strong>.</li>
-<li><strong>Add widgets.</strong> Right-click an empty spot, open <strong>Widgets in the dock</strong> and tick the ones you want.</li>
-<li><strong>Pick the behavior.</strong> On the <strong>Dock</strong> page, <strong>Dock mode</strong> offers <strong>Always show</strong>, <strong>Taskbar</strong> (reserves the space, so maximized windows stop above the dock) and <strong>Auto-hide</strong>.</li>
-<li><strong>Pick the screen.</strong> <strong>Dock monitor</strong> puts it on every monitor, only the main one or a specific one. <strong>Position on screen</strong> moves the dock to the bottom, left or right.</li>
+<li id="t7"><strong>Pin an app.</strong> Drag the program or shortcut from File Explorer to the dock. If it is already open, drop its icon among the pinned ones.</li>
+<li id="t8"><strong>Change the order.</strong> Drag the icon wherever you like.</li>
+<li id="t9"><strong>Split into groups.</strong> Right-click between two icons and choose <strong>Add divider here</strong>.</li>
+<li id="t10"><strong>Add widgets.</strong> Right-click an empty spot, open <strong>Widgets in the dock</strong> and tick the ones you want.</li>
+<li id="t11"><strong>Pick the behavior.</strong> On the <strong>Dock</strong> page, <strong>Dock mode</strong> offers <strong>Always show</strong>, <strong>Taskbar</strong> (reserves the space, so maximized windows stop above the dock) and <strong>Auto-hide</strong>.</li>
+<li id="t12"><strong>Pick the screen.</strong> <strong>Dock monitor</strong> puts it on every monitor, only the main one or a specific one. <strong>Position on screen</strong> moves the dock to the bottom, left or right.</li>
 </ol>
 <h2 id="s4">Shortcuts</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Click an icon</th><td>Opens the app, brings its window forward or minimizes the one in use</td></tr><tr><th scope="row">Mouse wheel over an icon</th><td>Cycles through that app's open windows</td></tr><tr><th scope="row">Middle-click a preview</th><td>Closes that window</td></tr><tr><th scope="row">Drag an icon off the dock</th><td>Unpins the app</td></tr><tr><th scope="row">Right-click an icon</th><td>Open windows, new window, administrator, file location, change icon and more</td></tr><tr><th scope="row">Right-click an empty spot</th><td>Widgets, add app, folders and Settings</td></tr><tr><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>↓</kbd></span></th><td>Minimizes the window with the animation into its dock icon</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr id="t13"><th scope="row">Click an icon</th><td>Opens the app, brings its window forward or minimizes the one in use</td></tr><tr id="t14"><th scope="row">Mouse wheel over an icon</th><td>Cycles through that app's open windows</td></tr><tr id="t15"><th scope="row">Middle-click a preview</th><td>Closes that window</td></tr><tr id="t16"><th scope="row">Drag an icon off the dock</th><td>Unpins the app</td></tr><tr id="t17"><th scope="row">Right-click an icon</th><td>Open windows, new window, administrator, file location, change icon and more</td></tr><tr id="t18"><th scope="row">Right-click an empty spot</th><td>Widgets, add app, folders and Settings</td></tr><tr id="t19"><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>↓</kbd></span></th><td>Minimizes the window with the animation into its dock icon</td></tr></tbody></table></div>
 <h2 id="s5">Change the look</h2>
-<p>In <strong>Appearance</strong> &gt; <strong>Dock</strong> you choose the background (Liquid Glass, glass, Cute, solid color or invisible), icon size from 5 to 72 px, magnification from 1.1 to 3 times, corners and spacing. In <strong>Appearance</strong> &gt; <strong>General</strong>, <strong>Icon library</strong> switches between <strong>Native</strong> and <strong>Like OS</strong>. To change a single icon, right-click it and choose <strong>Change icon…</strong>.</p>
+<p id="t20">In <strong>Appearance</strong> &gt; <strong>Dock</strong> you choose the background (Liquid Glass, glass, Cute, solid color or invisible), icon size from 5 to 72 px, magnification from 1.1 to 3 times, corners and spacing. In <strong>Appearance</strong> &gt; <strong>General</strong>, <strong>Icon library</strong> switches between <strong>Native</strong> and <strong>Like OS</strong>. To change a single icon, right-click it and choose <strong>Change icon…</strong>.</p>
 <h2 id="s6">Good to know</h2>
 <ul class="lista">
-<li>In full-screen apps the dock hides on its own. With <strong>Show in fullscreen on hover</strong> on, it comes back when you touch the edge of the screen with the mouse.</li>
-<li>To bring in the apps you already used, open <strong>General</strong> and click <strong>Import</strong> on the <strong>Windows taskbar pins</strong> row.</li>
-<li>Want only the top bar and the widgets? Turn off <strong>Show the dock</strong>. The Windows taskbar comes back so you can open your apps.</li>
+<li id="t21">In full-screen apps the dock hides on its own. With <strong>Show in fullscreen on hover</strong> on, it comes back when you touch the edge of the screen with the mouse.</li>
+<li id="t22">To bring in the apps you already used, open <strong>General</strong> and click <strong>Import</strong> on the <strong>Windows taskbar pins</strong> row.</li>
+<li id="t23">Want only the top bar and the widgets? Turn off <strong>Show the dock</strong>. The Windows taskbar comes back so you can open your apps.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Keep reading"><a rel="prev" href="shortcuts.html"><span>Previous</span>Every Dockelo shortcut in one place</a><a rel="next" href="dock-only-or-full.html"><span>Next</span>Dock only or Full: choose your display mode</a></nav>

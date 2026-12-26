@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/folders-and-stacks.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/folders-and-stacks.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dock 資料夾與堆疊：圖示更少，東西都在手邊", "description": "把應用程式集中到 Dock 資料夾，一鍵打開檔案資料夾，並讓下載項目與資源回收筒隨手可用。", "image": "https://dockelo.app/img/blog/capa-pastas.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/folders-and-stacks.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "Dock 資料夾與堆疊：圖示更少，東西都在手邊", "item": "https://dockelo.app/blog/zh/folders-and-stacks.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#essencial">基本功能</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Dock 資料夾與堆疊：圖示更少，東西都在手邊</h1>
   <p class="lead">Dock 太滿時就整理一下。Dockelo 有應用程式資料夾、檔案資料夾，以及下載與資源回收筒堆疊。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,31 +65,31 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li><strong>圖示資料夾：</strong> 把多個應用程式放進同一個圖示，點一下就會展開。</li>
-<li><strong>檔案資料夾：</strong> 顯示電腦中任何資料夾的檔案，也可以把檔案拖進去移動。</li>
-<li><strong><strong>下載項目</strong>：</strong> 打開最近的檔案。</li>
-<li><strong><strong>資源回收筒</strong>：</strong> 顯示是空的還是有東西。</li>
+<li id="t1"><strong>圖示資料夾：</strong> 把多個應用程式放進同一個圖示，點一下就會展開。</li>
+<li id="t2"><strong>檔案資料夾：</strong> 顯示電腦中任何資料夾的檔案，也可以把檔案拖進去移動。</li>
+<li id="t3"><strong><strong>下載項目</strong>：</strong> 打開最近的檔案。</li>
+<li id="t4"><strong><strong>資源回收筒</strong>：</strong> 顯示是空的還是有東西。</li>
 </ul>
 <h2 id="s2">建立應用程式資料夾</h2>
 <ol class="passos">
-<li>在 Dock 的應用程式上按右鍵。</li>
-<li>在<strong>移至資料夾</strong>中選擇<strong>以此應用程式建立新資料夾</strong>。</li>
-<li>其他應用程式也照做，並選擇剛建立的資料夾。</li>
-<li>打開資料夾，在<strong>資料夾名稱</strong>欄位輸入名稱。</li>
+<li id="t5">在 Dock 的應用程式上按右鍵。</li>
+<li id="t6">在<strong>移至資料夾</strong>中選擇<strong>以此應用程式建立新資料夾</strong>。</li>
+<li id="t7">其他應用程式也照做，並選擇剛建立的資料夾。</li>
+<li id="t8">打開資料夾，在<strong>資料夾名稱</strong>欄位輸入名稱。</li>
 </ol>
-<p>想從空的資料夾開始，在空白處按右鍵並選擇<strong>新增圖示資料夾</strong>。</p>
+<p id="t9">想從空的資料夾開始，在空白處按右鍵並選擇<strong>新增圖示資料夾</strong>。</p>
 <h2 id="s3">加入檔案資料夾</h2>
 <ol class="passos">
-<li>在 Dock 的空白處按右鍵，選擇<strong>新增檔案資料夾…</strong>。</li>
-<li>選擇電腦中的資料夾。</li>
-<li>想區分不同資料夾，在上面按右鍵並選擇<strong>資料夾顏色</strong>。</li>
+<li id="t10">在 Dock 的空白處按右鍵，選擇<strong>新增檔案資料夾…</strong>。</li>
+<li id="t11">選擇電腦中的資料夾。</li>
+<li id="t12">想區分不同資料夾，在上面按右鍵並選擇<strong>資料夾顏色</strong>。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row">點選資料夾</th><td>顯示裡面的內容</td></tr><tr><th scope="row">把檔案拖到檔案資料夾</th><td>將檔案移到該資料夾</td></tr><tr><th scope="row">在資料夾內的應用程式上按右鍵</th><td>開啟、以系統管理員身分執行，或<strong>從資料夾移除</strong></td></tr><tr><th scope="row">在資源回收筒上按右鍵</th><td><strong>清空垃圾桶</strong></td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t13"><th scope="row">點選資料夾</th><td>顯示裡面的內容</td></tr><tr id="t14"><th scope="row">把檔案拖到檔案資料夾</th><td>將檔案移到該資料夾</td></tr><tr id="t15"><th scope="row">在資料夾內的應用程式上按右鍵</th><td>開啟、以系統管理員身分執行，或<strong>從資料夾移除</strong></td></tr><tr id="t16"><th scope="row">在資源回收筒上按右鍵</th><td><strong>清空垃圾桶</strong></td></tr></tbody></table></div>
 <h2 id="s5">小提醒</h2>
 <ul class="lista">
-<li>移除圖示資料夾時，應用程式會回到 Dock，不會解除安裝任何東西。</li>
-<li><strong>顯示下載</strong>和<strong>顯示資源回收筒</strong>在設定的<strong>Dock</strong>頁面，也可以在那裡更換下載資料夾。</li>
+<li id="t17">移除圖示資料夾時，應用程式會回到 Dock，不會解除安裝任何東西。</li>
+<li id="t18"><strong>顯示下載</strong>和<strong>顯示資源回收筒</strong>在設定的<strong>Dock</strong>頁面，也可以在那裡更換下載資料夾。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="dock-clock.html"><span>上一篇</span>Dock 時鐘：11 種錶面任你選</a><a rel="next" href="launcher.html"><span>下一篇</span>啟動器：開啟應用程式、找檔案、做計算</a></nav>

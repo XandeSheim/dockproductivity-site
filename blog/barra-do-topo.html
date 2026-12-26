@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/top-bar.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/top-bar.html">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="../style.css?v=11">
+<link rel="stylesheet" href="../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../site.js?v=4" defer></script>
+<script src="../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Barra do topo: relógio, clima e PC num olhar", "description": "Monte a barra de menus do Dockelo com relógio, clima, CPU, volume, bandeja e mais, e escolha o lugar de cada módulo.", "image": "https://dockelo.app/img/blog/capa-barra.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dockelo.app/blog/barra-do-topo.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/"}, {"@type": "ListItem", "position": 2, "name": "Barra do topo: relógio, clima e PC num olhar", "item": "https://dockelo.app/blog/barra-do-topo.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Onde você está"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#topo">No alto da tela</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=5607b52f" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;Nada encontrado para&quot;, &quot;tente&quot;: &quot;Tente outras palavras ou veja estas matérias:&quot;, &quot;grupo&quot;: &quot;Perguntar no grupo do Telegram&quot;, &quot;erro&quot;: &quot;A busca não carregou. Confira a internet e tente de novo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar a barra do topo" aria-label="Buscar no blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Limpar a busca" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Barra do topo: relógio, clima e PC num olhar</h1>
   <p class="lead">A barra do topo é feita de módulos. Ligue só os que você usa e coloque cada um à esquerda, ao centro ou à direita.</p>
   <p class="miudo">Leitura de 2 min · conferido na versão 2.1.13</p>
@@ -61,33 +65,33 @@
 <div class="texto">
 <h2 id="s1">O que faz</h2>
 <ul class="lista">
-<li><strong>Relógio</strong>: hora e data. O clique abre o calendário, os eventos e as notificações.</li>
-<li><strong>CPU e RAM</strong>: uso do PC. O clique abre o painel <strong>Desempenho</strong>, com processador, memória, placa de vídeo e temperaturas.</li>
-<li><strong>Clima</strong>: temperatura agora, próximas horas e 7 dias.</li>
-<li><strong>Áreas de trabalho</strong>: um ponto para cada área virtual do Windows.</li>
-<li><strong>Atalhos do app</strong>: o nome do app em uso e os botões mais úteis dele. No Chrome, por exemplo, Favoritos, Downloads e Histórico.</li>
-<li><strong>Volume</strong>, <strong>Wi‑Fi</strong>, <strong>Bateria</strong>, <strong>Atualizações</strong> e <strong>Acessórios conectados</strong>, com espaço livre e <strong>Ejetar</strong> para pendrives.</li>
-<li><strong>Uso do Claude</strong>, <strong>Uso do Codex</strong> e <strong>Uso do Antigravity</strong>: quanto do limite do plano já foi usado.</li>
+<li id="t1"><strong>Relógio</strong>: hora e data. O clique abre o calendário, os eventos e as notificações.</li>
+<li id="t2"><strong>CPU e RAM</strong>: uso do PC. O clique abre o painel <strong>Desempenho</strong>, com processador, memória, placa de vídeo e temperaturas.</li>
+<li id="t3"><strong>Clima</strong>: temperatura agora, próximas horas e 7 dias.</li>
+<li id="t4"><strong>Áreas de trabalho</strong>: um ponto para cada área virtual do Windows.</li>
+<li id="t5"><strong>Atalhos do app</strong>: o nome do app em uso e os botões mais úteis dele. No Chrome, por exemplo, Favoritos, Downloads e Histórico.</li>
+<li id="t6"><strong>Volume</strong>, <strong>Wi‑Fi</strong>, <strong>Bateria</strong>, <strong>Atualizações</strong> e <strong>Acessórios conectados</strong>, com espaço livre e <strong>Ejetar</strong> para pendrives.</li>
+<li id="t7"><strong>Uso do Claude</strong>, <strong>Uso do Codex</strong> e <strong>Uso do Antigravity</strong>: quanto do limite do plano já foi usado.</li>
 </ul>
 <figure class="foto"><img src="../img/blog/clima.webp" width="860" height="690" alt="Painel de clima aberto com a temperatura, as próximas horas e a previsão de 7 dias" loading="lazy" decoding="async"><figcaption>O clique no clima abre as próximas horas e a semana.</figcaption></figure>
 <h2 id="s2">Como ligar</h2>
-<p>A barra já vem ligada em todos os monitores. Os ajustes ficam em Configurações &gt; <strong>Barra do topo</strong>.</p>
+<p id="t8">A barra já vem ligada em todos os monitores. Os ajustes ficam em Configurações &gt; <strong>Barra do topo</strong>.</p>
 <figure class="foto"><img src="../img/blog/config-barra.webp" width="941" height="732" alt="Configurações do Dockelo na seção Barra do topo, com a lista de módulos e a posição de cada um" loading="lazy" decoding="async"><figcaption>Cada módulo tem lado, ordem e um interruptor.</figcaption></figure>
 <h2 id="s3">Passo a passo</h2>
 <ol class="passos">
-<li>Abra <strong>Barra do topo</strong> nas Configurações.</li>
-<li>Ligue os módulos que quer ver e desligue os outros.</li>
-<li>Em cada um, escolha <strong>Esquerda</strong>, <strong>Centro</strong> ou <strong>Direita</strong>. As setas mudam a ordem.</li>
-<li>Ajuste o relógio: <strong>Relógio em 24 horas</strong>, <strong>Mostrar segundos</strong> e <strong>Mostrar a data</strong>.</li>
-<li>Para a barra sair do caminho, ligue <strong>Ocultar automaticamente</strong>.</li>
+<li id="t9">Abra <strong>Barra do topo</strong> nas Configurações.</li>
+<li id="t10">Ligue os módulos que quer ver e desligue os outros.</li>
+<li id="t11">Em cada um, escolha <strong>Esquerda</strong>, <strong>Centro</strong> ou <strong>Direita</strong>. As setas mudam a ordem.</li>
+<li id="t12">Ajuste o relógio: <strong>Relógio em 24 horas</strong>, <strong>Mostrar segundos</strong> e <strong>Mostrar a data</strong>.</li>
+<li id="t13">Para a barra sair do caminho, ligue <strong>Ocultar automaticamente</strong>.</li>
 </ol>
 <h2 id="s4">Atalhos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atalho ou gesto</th><th scope="col">O que faz</th></tr></thead><tbody><tr><th scope="row">Roda do mouse no Volume ou na Central</th><td>Aumenta ou diminui o volume</td></tr><tr><th scope="row">Roda do mouse nas áreas de trabalho</th><td>Passa para a área anterior ou a próxima</td></tr><tr><th scope="row">Clique num ponto das áreas de trabalho</th><td>Vai para aquela área</td></tr><tr><th scope="row">Clique no canto direito da barra</th><td>Mostra a área de trabalho; outro clique traz as janelas de volta</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atalho ou gesto</th><th scope="col">O que faz</th></tr></thead><tbody><tr id="t14"><th scope="row">Roda do mouse no Volume ou na Central</th><td>Aumenta ou diminui o volume</td></tr><tr id="t15"><th scope="row">Roda do mouse nas áreas de trabalho</th><td>Passa para a área anterior ou a próxima</td></tr><tr id="t16"><th scope="row">Clique num ponto das áreas de trabalho</th><td>Vai para aquela área</td></tr><tr id="t17"><th scope="row">Clique no canto direito da barra</th><td>Mostra a área de trabalho; outro clique traz as janelas de volta</td></tr></tbody></table></div>
 <h2 id="s5">Vale saber</h2>
 <ul class="lista">
-<li>As cores, o vidro e os tamanhos ficam em <strong>Aparência</strong> &gt; <strong>Barra do topo</strong>. Com <strong>Fundo na cor da janela maximizada</strong>, a barra pega a cor do app.</li>
-<li>Quando falta espaço, os ícones da <a href="bandeja.html">bandeja</a> se recolhem sozinhos na seta.</li>
-<li>A temperatura depende do hardware. O que o PC não informa aparece com um traço.</li>
+<li id="t18">As cores, o vidro e os tamanhos ficam em <strong>Aparência</strong> &gt; <strong>Barra do topo</strong>. Com <strong>Fundo na cor da janela maximizada</strong>, a barra pega a cor do app.</li>
+<li id="t19">Quando falta espaço, os ícones da <a href="bandeja.html">bandeja</a> se recolhem sozinhos na seta.</li>
+<li id="t20">A temperatura depende do hardware. O que o PC não informa aparece com um traço.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Continue lendo"><a rel="prev" href="janelas-lado-a-lado.html"><span>Anterior</span>Tails: janelas lado a lado, sem arrastar</a><a rel="next" href="bandeja.html"><span>Próxima</span>Bandeja: os ícones do sistema, sem bagunça</a></nav>

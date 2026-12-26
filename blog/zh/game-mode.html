@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/game-mode.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/game-mode.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "遊戲模式：玩遊戲時 Dockelo 自動退到一旁", "description": "玩全螢幕遊戲時，Dockelo 會隱藏 Dock 並盡量減少資源用量。看看它會關閉什麼，以及如何調整。", "image": "https://dockelo.app/img/blog/capa-jogo.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/game-mode.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "遊戲模式：玩遊戲時 Dockelo 自動退到一旁", "item": "https://dockelo.app/blog/zh/game-mode.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#mais">效能與快速鍵</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>遊戲模式：玩遊戲時 Dockelo 自動退到一旁</h1>
   <p class="lead">打開全螢幕遊戲後，Dock 與頂端列會從遊戲螢幕消失，應用程式也會把資源用量降到最低，直到你離開遊戲。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,34 +65,34 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li>隱藏遊戲螢幕上的 Dock 與頂端列。</li>
-<li>將 Dockelo 設為低優先順序並釋出記憶體。</li>
-<li>關閉即時模糊、介面動畫與背景讀取。</li>
-<li>暫停動態桌布、小工具、小貓與節慶模式。</li>
-<li>遊戲關閉後，一切恢復原狀。</li>
+<li id="t1">隱藏遊戲螢幕上的 Dock 與頂端列。</li>
+<li id="t2">將 Dockelo 設為低優先順序並釋出記憶體。</li>
+<li id="t3">關閉即時模糊、介面動畫與背景讀取。</li>
+<li id="t4">暫停動態桌布、小工具、小貓與節慶模式。</li>
+<li id="t5">遊戲關閉後，一切恢復原狀。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>預設就是開啟的，遇到全螢幕或無邊框視窗的遊戲會自動啟用。選項在設定 &gt; <strong>一般</strong> &gt; <strong>遊戲模式</strong>。</p>
+<p id="t6">預設就是開啟的，遇到全螢幕或無邊框視窗的遊戲會自動啟用。選項在設定 &gt; <strong>一般</strong> &gt; <strong>遊戲模式</strong>。</p>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>有多個螢幕時，用<strong>只在遊戲螢幕隱藏</strong>讓 Dock 留在其他螢幕上。</li>
-<li>想在玩遊戲時也用 Windows 鍵開啟啟動器，請開啟<strong>遊戲時使用啟動器</strong>。</li>
-<li>想在遊戲執行時轉換檔案，請開啟<strong>遊戲時使用轉換器</strong>。</li>
-<li>想讓動態島留在遊戲螢幕上，請在<strong>動態島</strong>使用<strong>在遊戲畫面上顯示</strong>。</li>
+<li id="t7">有多個螢幕時，用<strong>只在遊戲螢幕隱藏</strong>讓 Dock 留在其他螢幕上。</li>
+<li id="t8">想在玩遊戲時也用 Windows 鍵開啟啟動器，請開啟<strong>遊戲時使用啟動器</strong>。</li>
+<li id="t9">想在遊戲執行時轉換檔案，請開啟<strong>遊戲時使用轉換器</strong>。</li>
+<li id="t10">想讓動態島留在遊戲螢幕上，請在<strong>動態島</strong>使用<strong>在遊戲畫面上顯示</strong>。</li>
 </ol>
 <h2 id="s4">不玩遊戲時也更輕巧</h2>
 <ul class="lista">
-<li>在<strong>外觀</strong> &gt; <strong>動畫</strong>關閉<strong>介面動畫</strong>。</li>
-<li>選擇純色或隱形背景，不使用玻璃效果。</li>
-<li>使用動態桌布時，關閉<strong>每秒 60 格</strong>並開啟<strong>使用電池時暫停</strong>。</li>
-<li>關閉頂端列上用不到的模組。</li>
+<li id="t11">在<strong>外觀</strong> &gt; <strong>動畫</strong>關閉<strong>介面動畫</strong>。</li>
+<li id="t12">選擇純色或隱形背景，不使用玻璃效果。</li>
+<li id="t13">使用動態桌布時，關閉<strong>每秒 60 格</strong>並開啟<strong>使用電池時暫停</strong>。</li>
+<li id="t14">關閉頂端列上用不到的模組。</li>
 </ul>
 <h2 id="s5">快速鍵</h2>
-<p>遊戲模式沒有快速鍵：遊戲或應用程式佔滿整個螢幕時自動開啟，離開後自動關閉。</p>
+<p id="t15">遊戲模式沒有快速鍵：遊戲或應用程式佔滿整個螢幕時自動開啟，離開後自動關閉。</p>
 <h2 id="s6">小提醒</h2>
 <ul class="lista">
-<li>玩遊戲時，除非開啟上面的選項，否則不會攔截 Windows 鍵，也不會啟用轉檔器。</li>
-<li>如果螢幕解析度改變，Dock 會等遊戲關閉後再調整。</li>
+<li id="t16">玩遊戲時，除非開啟上面的選項，否則不會攔截 Windows 鍵，也不會啟用轉檔器。</li>
+<li id="t17">如果螢幕解析度改變，Dock 會等遊戲關閉後再調整。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="video-downloader.html"><span>上一篇</span>影片下載：貼上連結，選擇畫質</a><a rel="next" href="shortcuts.html"><span>下一篇</span>Dockelo 所有快速鍵一次看</a></nav>

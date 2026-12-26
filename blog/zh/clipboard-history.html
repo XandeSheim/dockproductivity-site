@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/clipboard-history.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/clipboard-history.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Win+V：你複製過的內容都在這裡", "description": "保留複製過的文字、圖片與檔案，釘選常用項目，並在 Dockelo 中用 Win+V 貼上任何一項。", "image": "https://dockelo.app/img/blog/capa-copias.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/clipboard-history.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "Win+V：你複製過的內容都在這裡", "item": "https://dockelo.app/blog/zh/clipboard-history.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#util">生產力</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Win+V：你複製過的內容都在這裡</h1>
   <p class="lead">不小心蓋掉剛才複製的內容？Dockelo 的歷程記錄最多保留 300 個項目，可以搜尋，也能釘選。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,26 +65,26 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li>保留你複製的文字、檔案與圖片：最多 300 個項目，其中圖片最多 40 張。</li>
-<li>可以搜尋，輕鬆找到昨天的連結。</li>
-<li>釘選的項目固定在最上面，清除歷程記錄時也會保留。</li>
-<li>不會記錄密碼管理員標示為私密的內容。</li>
+<li id="t1">保留你複製的文字、檔案與圖片：最多 300 個項目，其中圖片最多 40 張。</li>
+<li id="t2">可以搜尋，輕鬆找到昨天的連結。</li>
+<li id="t3">釘選的項目固定在最上面，清除歷程記錄時也會保留。</li>
+<li id="t4">不會記錄密碼管理員標示為私密的內容。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>預設就是開啟的。在設定 &gt; <strong>啟動器</strong>可以找到<strong>剪貼簿記錄</strong>和<strong>Win+V 開啟 Dock 的記錄</strong>。關閉第二項後，<span class="tec"><kbd>Win</kbd>+<kbd>V</kbd></span> 會重新開啟 Windows 的歷程記錄。</p>
+<p id="t5">預設就是開啟的。在設定 &gt; <strong>啟動器</strong>可以找到<strong>剪貼簿記錄</strong>和<strong>Win+V 開啟 Dock 的記錄</strong>。關閉第二項後，<span class="tec"><kbd>Win</kbd>+<kbd>V</kbd></span> 會重新開啟 Windows 的歷程記錄。</p>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>照常用 <span class="tec"><kbd>Ctrl</kbd>+<kbd>C</kbd></span> 複製。</li>
-<li>在要貼上的地方按 <span class="tec"><kbd>Win</kbd>+<kbd>V</kbd></span>。</li>
-<li>輸入文字搜尋，或用方向鍵選擇。</li>
-<li>按 <span class="tec"><kbd>Enter</kbd></span>，內容就會貼到剛才使用的視窗。</li>
+<li id="t6">照常用 <span class="tec"><kbd>Ctrl</kbd>+<kbd>C</kbd></span> 複製。</li>
+<li id="t7">在要貼上的地方按 <span class="tec"><kbd>Win</kbd>+<kbd>V</kbd></span>。</li>
+<li id="t8">輸入文字搜尋，或用方向鍵選擇。</li>
+<li id="t9">按 <span class="tec"><kbd>Enter</kbd></span>，內容就會貼到剛才使用的視窗。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>V</kbd></span></th><td>開啟歷程記錄</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>選擇項目</td></tr><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>貼到先前的視窗</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>P</kbd></span></th><td>釘選或取消釘選所選項目</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>關閉而不貼上</td></tr><tr><th scope="row">在項目上按右鍵</th><td>釘選或刪除</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t10"><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>V</kbd></span></th><td>開啟歷程記錄</td></tr><tr id="t11"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>選擇項目</td></tr><tr id="t12"><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>貼到先前的視窗</td></tr><tr id="t13"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>P</kbd></span></th><td>釘選或取消釘選所選項目</td></tr><tr id="t14"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>關閉而不貼上</td></tr><tr id="t15"><th scope="row">在項目上按右鍵</th><td>釘選或刪除</td></tr></tbody></table></div>
 <h2 id="s5">小提醒</h2>
 <ul class="lista">
-<li>所有內容都留在你的電腦中。</li>
-<li>把常用的回覆、連結與地址釘選起來。</li>
+<li id="t16">所有內容都留在你的電腦中。</li>
+<li id="t17">把常用的回覆、連結與地址釘選起來。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="tasks-notes-focus.html"><span>上一篇</span>Dock 上的工作、筆記、看板與番茄鐘</a><a rel="next" href="file-converter.html"><span>下一篇</span>轉檔器：拖曳檔案就能轉換格式</a></nav>

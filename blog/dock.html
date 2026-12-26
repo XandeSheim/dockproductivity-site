@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dock.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dock.html">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="../style.css?v=11">
+<link rel="stylesheet" href="../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../site.js?v=4" defer></script>
+<script src="../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "O dock do Dockelo: um lugar só para seus apps", "description": "Fixe apps, crie divisórias, veja prévias das janelas e escolha como o dock aparece no Windows 10 e 11.", "image": "https://dockelo.app/img/blog/capa-dock.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dockelo.app/blog/dock.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/"}, {"@type": "ListItem", "position": 2, "name": "O dock do Dockelo: um lugar só para seus apps", "item": "https://dockelo.app/blog/dock.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Onde você está"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">O essencial</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=5607b52f" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;Nada encontrado para&quot;, &quot;tente&quot;: &quot;Tente outras palavras ou veja estas matérias:&quot;, &quot;grupo&quot;: &quot;Perguntar no grupo do Telegram&quot;, &quot;erro&quot;: &quot;A busca não carregou. Confira a internet e tente de novo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar a barra do topo" aria-label="Buscar no blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Limpar a busca" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>O dock do Dockelo: um lugar só para seus apps</h1>
   <p class="lead">O dock fica no lugar da barra de tarefas e guarda os apps fixados, os abertos, os downloads e a Lixeira. Veja como deixar do seu jeito.</p>
   <p class="miudo">Leitura de 3 min · conferido na versão 2.1.13</p>
@@ -61,33 +65,33 @@
 <div class="texto">
 <h2 id="s1">O que faz</h2>
 <ul class="lista">
-<li>Mostra os apps fixados e os abertos. Um pontinho embaixo do ícone marca o que está aberto.</li>
-<li>Amplia os ícones quando o mouse passa por cima.</li>
-<li>Avisa quando um app pede atenção: o ícone pula e ganha um ponto vermelho.</li>
-<li>Mostra a prévia ao vivo das janelas de um app aberto quando você para o mouse no ícone.</li>
-<li>Leva widgets junto com os apps, como <strong>Tarefas</strong>, <strong>Anotações</strong>, <strong>Clima</strong> e <strong>Bandeja</strong>.</li>
+<li id="t1">Mostra os apps fixados e os abertos. Um pontinho embaixo do ícone marca o que está aberto.</li>
+<li id="t2">Amplia os ícones quando o mouse passa por cima.</li>
+<li id="t3">Avisa quando um app pede atenção: o ícone pula e ganha um ponto vermelho.</li>
+<li id="t4">Mostra a prévia ao vivo das janelas de um app aberto quando você para o mouse no ícone.</li>
+<li id="t5">Leva widgets junto com os apps, como <strong>Tarefas</strong>, <strong>Anotações</strong>, <strong>Clima</strong> e <strong>Bandeja</strong>.</li>
 </ul>
 <h2 id="s2">Como ligar</h2>
-<p>O dock já vem ligado. Os ajustes ficam nas Configurações: clique com o botão direito num espaço vazio do dock e escolha <strong>Configurações…</strong>.</p>
+<p id="t6">O dock já vem ligado. Os ajustes ficam nas Configurações: clique com o botão direito num espaço vazio do dock e escolha <strong>Configurações…</strong>.</p>
 <figure class="foto"><img src="../img/blog/config-dock.webp" width="941" height="440" alt="Configurações do Dockelo na seção Dock, com posição na tela, modo do dock e Downloads" loading="lazy" decoding="async"><figcaption>A seção Dock das Configurações.</figcaption></figure>
 <h2 id="s3">Passo a passo</h2>
 <ol class="passos">
-<li><strong>Fixe um app.</strong> Arraste o programa ou o atalho do Explorador para o dock. Se ele já estiver aberto, solte o ícone entre os fixados.</li>
-<li><strong>Mude a ordem.</strong> Arraste o ícone para o lugar que quiser.</li>
-<li><strong>Separe em grupos.</strong> Clique com o botão direito entre dois ícones e escolha <strong>Adicionar divisória aqui</strong>.</li>
-<li><strong>Coloque widgets.</strong> Botão direito num espaço vazio, <strong>Widgets no dock</strong>, e marque os que quiser.</li>
-<li><strong>Escolha o comportamento.</strong> Em <strong>Dock</strong>, a opção <strong>Modo do dock</strong> tem <strong>Sempre exibir</strong>, <strong>Barra de tarefas</strong> (reserva o espaço, e as janelas maximizadas param antes do dock) e <strong>Ocultar automaticamente</strong>.</li>
-<li><strong>Escolha a tela.</strong> Em <strong>Monitor do dock</strong>, deixe em todos os monitores, só no principal ou em um deles. <strong>Posição na tela</strong> muda o dock para baixo, para a esquerda ou para a direita.</li>
+<li id="t7"><strong>Fixe um app.</strong> Arraste o programa ou o atalho do Explorador para o dock. Se ele já estiver aberto, solte o ícone entre os fixados.</li>
+<li id="t8"><strong>Mude a ordem.</strong> Arraste o ícone para o lugar que quiser.</li>
+<li id="t9"><strong>Separe em grupos.</strong> Clique com o botão direito entre dois ícones e escolha <strong>Adicionar divisória aqui</strong>.</li>
+<li id="t10"><strong>Coloque widgets.</strong> Botão direito num espaço vazio, <strong>Widgets no dock</strong>, e marque os que quiser.</li>
+<li id="t11"><strong>Escolha o comportamento.</strong> Em <strong>Dock</strong>, a opção <strong>Modo do dock</strong> tem <strong>Sempre exibir</strong>, <strong>Barra de tarefas</strong> (reserva o espaço, e as janelas maximizadas param antes do dock) e <strong>Ocultar automaticamente</strong>.</li>
+<li id="t12"><strong>Escolha a tela.</strong> Em <strong>Monitor do dock</strong>, deixe em todos os monitores, só no principal ou em um deles. <strong>Posição na tela</strong> muda o dock para baixo, para a esquerda ou para a direita.</li>
 </ol>
 <h2 id="s4">Atalhos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atalho ou gesto</th><th scope="col">O que faz</th></tr></thead><tbody><tr><th scope="row">Clique no ícone</th><td>Abre o app, traz a janela ou minimiza a que está em uso</td></tr><tr><th scope="row">Roda do mouse no ícone</th><td>Passa pelas janelas abertas daquele app</td></tr><tr><th scope="row">Botão do meio na prévia</th><td>Fecha aquela janela</td></tr><tr><th scope="row">Arrastar o ícone para fora do dock</th><td>Tira o app fixado</td></tr><tr><th scope="row">Botão direito no ícone</th><td>Janelas abertas, nova janela, administrador, local do arquivo, trocar ícone e mais</td></tr><tr><th scope="row">Botão direito num espaço vazio</th><td>Widgets, adicionar app, pastas e Configurações</td></tr><tr><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>↓</kbd></span></th><td>Minimiza a janela com a animação até o ícone do dock</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atalho ou gesto</th><th scope="col">O que faz</th></tr></thead><tbody><tr id="t13"><th scope="row">Clique no ícone</th><td>Abre o app, traz a janela ou minimiza a que está em uso</td></tr><tr id="t14"><th scope="row">Roda do mouse no ícone</th><td>Passa pelas janelas abertas daquele app</td></tr><tr id="t15"><th scope="row">Botão do meio na prévia</th><td>Fecha aquela janela</td></tr><tr id="t16"><th scope="row">Arrastar o ícone para fora do dock</th><td>Tira o app fixado</td></tr><tr id="t17"><th scope="row">Botão direito no ícone</th><td>Janelas abertas, nova janela, administrador, local do arquivo, trocar ícone e mais</td></tr><tr id="t18"><th scope="row">Botão direito num espaço vazio</th><td>Widgets, adicionar app, pastas e Configurações</td></tr><tr id="t19"><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>↓</kbd></span></th><td>Minimiza a janela com a animação até o ícone do dock</td></tr></tbody></table></div>
 <h2 id="s5">Mude o visual</h2>
-<p>Em <strong>Aparência</strong> &gt; <strong>Dock</strong> você escolhe o fundo (Liquid Glass, vidro, Cute, cor sólida ou invisível), o tamanho dos ícones de 5 a 72 px, a ampliação de 1,1 a 3 vezes, os cantos e os espaços. Em <strong>Aparência</strong> &gt; <strong>Geral</strong>, a <strong>Biblioteca de ícones</strong> troca entre <strong>Nativo</strong> e <strong>Like OS</strong>. Para mudar só um ícone, use o botão direito nele e <strong>Alterar ícone…</strong>.</p>
+<p id="t20">Em <strong>Aparência</strong> &gt; <strong>Dock</strong> você escolhe o fundo (Liquid Glass, vidro, Cute, cor sólida ou invisível), o tamanho dos ícones de 5 a 72 px, a ampliação de 1,1 a 3 vezes, os cantos e os espaços. Em <strong>Aparência</strong> &gt; <strong>Geral</strong>, a <strong>Biblioteca de ícones</strong> troca entre <strong>Nativo</strong> e <strong>Like OS</strong>. Para mudar só um ícone, use o botão direito nele e <strong>Alterar ícone…</strong>.</p>
 <h2 id="s6">Vale saber</h2>
 <ul class="lista">
-<li>Em apps de tela cheia o dock some sozinho. Com <strong>Exibir em tela cheia ao passar o mouse</strong> ligado, ele volta quando você encosta o mouse na borda.</li>
-<li>Para trazer os apps que você já usava, abra <strong>Geral</strong> e clique em <strong>Importar</strong> na linha <strong>Fixados da barra de tarefas do Windows</strong>.</li>
-<li>Quer só a barra do topo e os widgets? Desligue <strong>Mostrar o dock</strong>. A barra do Windows volta para você abrir os apps.</li>
+<li id="t21">Em apps de tela cheia o dock some sozinho. Com <strong>Exibir em tela cheia ao passar o mouse</strong> ligado, ele volta quando você encosta o mouse na borda.</li>
+<li id="t22">Para trazer os apps que você já usava, abra <strong>Geral</strong> e clique em <strong>Importar</strong> na linha <strong>Fixados da barra de tarefas do Windows</strong>.</li>
+<li id="t23">Quer só a barra do topo e os widgets? Desligue <strong>Mostrar o dock</strong>. A barra do Windows volta para você abrir os apps.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Continue lendo"><a rel="prev" href="atalhos.html"><span>Anterior</span>Todos os atalhos do Dockelo num lugar só</a><a rel="next" href="so-dock-ou-completo.html"><span>Próxima</span>Só dock ou Completo: escolha o modo de exibição</a></nav>

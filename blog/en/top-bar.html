@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/top-bar.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/top-bar.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Top bar: clock, weather and your PC at a glance", "description": "Build Dockelo's menu bar with clock, weather, CPU, volume, tray and more, and choose where each module goes.", "image": "https://dockelo.app/img/blog/capa-barra.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://dockelo.app/blog/en/top-bar.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/en/"}, {"@type": "ListItem", "position": 2, "name": "Top bar: clock, weather and your PC at a glance", "item": "https://dockelo.app/blog/en/top-bar.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Where you are"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#topo">Top of the screen</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=a487f3a1" data-t="{&quot;um&quot;: &quot;1 result&quot;, &quot;n&quot;: &quot;{n} results&quot;, &quot;nada&quot;: &quot;Nothing found for&quot;, &quot;tente&quot;: &quot;Try other words or see these articles:&quot;, &quot;grupo&quot;: &quot;Ask in the Telegram group&quot;, &quot;erro&quot;: &quot;Search did not load. Check your connection and try again.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Search: hide the top bar" aria-label="Search the blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Clear search" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Top bar: clock, weather and your PC at a glance</h1>
   <p class="lead">The top bar is made of modules. Turn on only the ones you use and place each one on the left, in the center or on the right.</p>
   <p class="miudo">2 min read · checked on version 2.1.13</p>
@@ -61,33 +65,33 @@
 <div class="texto">
 <h2 id="s1">What it does</h2>
 <ul class="lista">
-<li><strong>Clock</strong>: time and date. One click opens the calendar, events and notifications.</li>
-<li><strong>CPU and RAM</strong>: how busy your PC is. One click opens the <strong>Performance</strong> panel, with processor, memory, graphics card and temperatures.</li>
-<li><strong>Weather</strong>: the temperature now, the next hours and 7 days.</li>
-<li><strong>Desktops</strong>: a dot for each Windows virtual desktop.</li>
-<li><strong>App shortcuts</strong>: the name of the app in use and its most useful buttons. In Chrome, for example, Favorites, Downloads and History.</li>
-<li><strong>Volume</strong>, <strong>Wi‑Fi</strong>, <strong>Battery</strong>, <strong>Updates</strong> and <strong>Connected accessories</strong>, with free space and <strong>Eject</strong> for USB drives.</li>
-<li><strong>Claude usage</strong>, <strong>Codex usage</strong> and <strong>Antigravity usage</strong>: how much of your plan's limit is already used.</li>
+<li id="t1"><strong>Clock</strong>: time and date. One click opens the calendar, events and notifications.</li>
+<li id="t2"><strong>CPU and RAM</strong>: how busy your PC is. One click opens the <strong>Performance</strong> panel, with processor, memory, graphics card and temperatures.</li>
+<li id="t3"><strong>Weather</strong>: the temperature now, the next hours and 7 days.</li>
+<li id="t4"><strong>Desktops</strong>: a dot for each Windows virtual desktop.</li>
+<li id="t5"><strong>App shortcuts</strong>: the name of the app in use and its most useful buttons. In Chrome, for example, Favorites, Downloads and History.</li>
+<li id="t6"><strong>Volume</strong>, <strong>Wi‑Fi</strong>, <strong>Battery</strong>, <strong>Updates</strong> and <strong>Connected accessories</strong>, with free space and <strong>Eject</strong> for USB drives.</li>
+<li id="t7"><strong>Claude usage</strong>, <strong>Codex usage</strong> and <strong>Antigravity usage</strong>: how much of your plan's limit is already used.</li>
 </ul>
 <figure class="foto"><img src="../../img/blog/clima.webp" width="860" height="690" alt="Weather panel open with the temperature, the next hours and a 7-day forecast" loading="lazy" decoding="async"><figcaption>Click the weather to see the next hours and the week.</figcaption></figure>
 <h2 id="s2">How to turn it on</h2>
-<p>The bar is on for every monitor from the start. Its options are in Settings &gt; <strong>Top bar</strong>.</p>
+<p id="t8">The bar is on for every monitor from the start. Its options are in Settings &gt; <strong>Top bar</strong>.</p>
 <figure class="foto"><img src="../../img/blog/config-barra.webp" width="941" height="732" alt="Dockelo settings on the Top bar page, with the list of modules and where each one goes" loading="lazy" decoding="async"><figcaption>Each module has a side, an order and a switch.</figcaption></figure>
 <h2 id="s3">Step by step</h2>
 <ol class="passos">
-<li>Open <strong>Top bar</strong> in Settings.</li>
-<li>Turn on the modules you want to see and turn off the rest.</li>
-<li>For each one, choose <strong>Left</strong>, <strong>Center</strong> or <strong>Right</strong>. The arrows change the order.</li>
-<li>Adjust the clock: <strong>24-hour clock</strong>, <strong>Show seconds</strong> and <strong>Show date</strong>.</li>
-<li>To get the bar out of the way, turn on <strong>Auto-hide</strong>.</li>
+<li id="t9">Open <strong>Top bar</strong> in Settings.</li>
+<li id="t10">Turn on the modules you want to see and turn off the rest.</li>
+<li id="t11">For each one, choose <strong>Left</strong>, <strong>Center</strong> or <strong>Right</strong>. The arrows change the order.</li>
+<li id="t12">Adjust the clock: <strong>24-hour clock</strong>, <strong>Show seconds</strong> and <strong>Show date</strong>.</li>
+<li id="t13">To get the bar out of the way, turn on <strong>Auto-hide</strong>.</li>
 </ol>
 <h2 id="s4">Shortcuts</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Mouse wheel over Volume or the Control Center</th><td>Turns the volume up or down</td></tr><tr><th scope="row">Mouse wheel over the desktops</th><td>Goes to the previous or next desktop</td></tr><tr><th scope="row">Click a desktop dot</th><td>Goes to that desktop</td></tr><tr><th scope="row">Click the right corner of the bar</th><td>Shows the desktop; another click brings the windows back</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr id="t14"><th scope="row">Mouse wheel over Volume or the Control Center</th><td>Turns the volume up or down</td></tr><tr id="t15"><th scope="row">Mouse wheel over the desktops</th><td>Goes to the previous or next desktop</td></tr><tr id="t16"><th scope="row">Click a desktop dot</th><td>Goes to that desktop</td></tr><tr id="t17"><th scope="row">Click the right corner of the bar</th><td>Shows the desktop; another click brings the windows back</td></tr></tbody></table></div>
 <h2 id="s5">Good to know</h2>
 <ul class="lista">
-<li>Colors, glass and sizes are in <strong>Appearance</strong> &gt; <strong>Top bar</strong>. With <strong>Background in the maximized window color</strong>, the bar takes the app's color.</li>
-<li>When space runs out, the <a href="tray.html">tray</a> icons fold into the arrow on their own.</li>
-<li>Temperatures depend on your hardware. What the PC does not report shows as a dash.</li>
+<li id="t18">Colors, glass and sizes are in <strong>Appearance</strong> &gt; <strong>Top bar</strong>. With <strong>Background in the maximized window color</strong>, the bar takes the app's color.</li>
+<li id="t19">When space runs out, the <a href="tray.html">tray</a> icons fold into the arrow on their own.</li>
+<li id="t20">Temperatures depend on your hardware. What the PC does not report shows as a dash.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Keep reading"><a rel="prev" href="window-tiling.html"><span>Previous</span>Tails: windows side by side, no dragging</a><a rel="next" href="tray.html"><span>Next</span>Tray: system icons without the clutter</a></nav>

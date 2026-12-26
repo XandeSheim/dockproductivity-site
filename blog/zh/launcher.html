@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/launcher.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/launcher.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "啟動器：開啟應用程式、找檔案、做計算", "description": "按 Windows 鍵打開 Dockelo 搜尋：應用程式、所有磁碟的檔案、計算、單位換算與網路搜尋。", "image": "https://dockelo.app/img/blog/capa-lancador.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/launcher.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "啟動器：開啟應用程式、找檔案、做計算", "item": "https://dockelo.app/blog/zh/launcher.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#essencial">基本功能</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>啟動器：開啟應用程式、找檔案、做計算</h1>
   <p class="lead">按下 Windows 鍵就能開始輸入。啟動器可以找應用程式、檔案和設定，做計算，也能搜尋網路，雙手不必離開鍵盤。</p>
   <p class="miudo">閱讀時間 3 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,40 +65,40 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li><strong>應用程式：</strong> 最常開啟的排在最前面。</li>
-<li><strong>檔案：</strong> 用自己的索引在所有磁碟中依名稱搜尋。如果 Everything 已開啟，就改用它的索引。</li>
-<li><strong>Windows 設定：</strong> 藍牙、顯示器、音效等。</li>
-<li><strong>動作：</strong> 鎖定、睡眠、重新啟動與關機。</li>
-<li><strong>計算與換算：</strong> <code>12*(3+4)</code>、<code>10 km -&gt; mi</code>、<code>30 c -&gt; f</code>。</li>
-<li><strong>網路：</strong> 輸入 <code>?</code> 或 <code>g</code> 再加上關鍵字，並附有建議。</li>
+<li id="t1"><strong>應用程式：</strong> 最常開啟的排在最前面。</li>
+<li id="t2"><strong>檔案：</strong> 用自己的索引在所有磁碟中依名稱搜尋。如果 Everything 已開啟，就改用它的索引。</li>
+<li id="t3"><strong>Windows 設定：</strong> 藍牙、顯示器、音效等。</li>
+<li id="t4"><strong>動作：</strong> 鎖定、睡眠、重新啟動與關機。</li>
+<li id="t5"><strong>計算與換算：</strong> <code>12*(3+4)</code>、<code>10 km -&gt; mi</code>、<code>30 c -&gt; f</code>。</li>
+<li id="t6"><strong>網路：</strong> 輸入 <code>?</code> 或 <code>g</code> 再加上關鍵字，並附有建議。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>啟動器預設就用 Windows 鍵開啟。如果你比較喜歡 Windows 的開始功能表，在<strong>啟動器</strong>關閉<strong>Windows 鍵開啟啟動器</strong>。Dock 上的開始按鈕也能開啟啟動器。</p>
+<p id="t7">啟動器預設就用 Windows 鍵開啟。如果你比較喜歡 Windows 的開始功能表，在<strong>啟動器</strong>關閉<strong>Windows 鍵開啟啟動器</strong>。Dock 上的開始按鈕也能開啟啟動器。</p>
 <figure class="foto"><img src="../../img/blog/config-lancador.webp" width="941" height="732" alt="Dockelo 設定的啟動器頁面，包含搜尋引擎、瀏覽器與檔案搜尋" loading="lazy" decoding="async"><figcaption>選擇搜尋引擎、瀏覽器與檔案搜尋方式。</figcaption></figure>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>按 <span class="tec"><kbd>Win</kbd></span>，輸入前幾個字。</li>
-<li>用方向鍵移動，按 <span class="tec"><kbd>Enter</kbd></span> 開啟。</li>
-<li>想搜尋網路，以 <code>?</code> 開頭，例如 <code>? 麵包食譜</code>。<span class="tec"><kbd>Tab</kbd></span> 可補完建議。</li>
-<li>想更換搜尋引擎或瀏覽器，打開設定中的<strong>啟動器</strong>。</li>
+<li id="t8">按 <span class="tec"><kbd>Win</kbd></span>，輸入前幾個字。</li>
+<li id="t9">用方向鍵移動，按 <span class="tec"><kbd>Enter</kbd></span> 開啟。</li>
+<li id="t10">想搜尋網路，以 <code>?</code> 開頭，例如 <code>? 麵包食譜</code>。<span class="tec"><kbd>Tab</kbd></span> 可補完建議。</li>
+<li id="t11">想更換搜尋引擎或瀏覽器，打開設定中的<strong>啟動器</strong>。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Win</kbd></span></th><td>開啟或關閉啟動器</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>在結果中移動</td></tr><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>開啟項目或複製計算結果</td></tr><tr><th scope="row"><span class="tec"><kbd>Tab</kbd></span></th><td>補完建議</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>關閉</td></tr><tr><th scope="row"><code>?</code> 或 <code>g</code> 加關鍵字</th><td>搜尋網路</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Esc</kbd></span></th><td>仍會開啟 Windows 的開始功能表</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t12"><th scope="row"><span class="tec"><kbd>Win</kbd></span></th><td>開啟或關閉啟動器</td></tr><tr id="t13"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>在結果中移動</td></tr><tr id="t14"><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>開啟項目或複製計算結果</td></tr><tr id="t15"><th scope="row"><span class="tec"><kbd>Tab</kbd></span></th><td>補完建議</td></tr><tr id="t16"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>關閉</td></tr><tr id="t17"><th scope="row"><code>?</code> 或 <code>g</code> 加關鍵字</th><td>搜尋網路</td></tr><tr id="t18"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Esc</kbd></span></th><td>仍會開啟 Windows 的開始功能表</td></tr></tbody></table></div>
 <h2 id="s5">尋找檔案的篩選方式</h2>
 <ul class="lista">
-<li><code>ext:pdf</code> 只顯示一種檔案類型。</li>
-<li><code>"完整詞句"</code> 尋找包含該詞句的名稱。</li>
-<li><code>!字詞</code> 排除含有該字詞的名稱。</li>
-<li><code>a|b</code> 符合其中一個即可。</li>
-<li><code>*.jpg</code> 使用萬用字元。</li>
-<li><code>folder:</code> 只找資料夾；<code>file:</code> 只找檔案。</li>
-<li><code>\資料夾\</code> 依路徑搜尋。</li>
+<li id="t19"><code>ext:pdf</code> 只顯示一種檔案類型。</li>
+<li id="t20"><code>"完整詞句"</code> 尋找包含該詞句的名稱。</li>
+<li id="t21"><code>!字詞</code> 排除含有該字詞的名稱。</li>
+<li id="t22"><code>a|b</code> 符合其中一個即可。</li>
+<li id="t23"><code>*.jpg</code> 使用萬用字元。</li>
+<li id="t24"><code>folder:</code> 只找資料夾；<code>file:</code> 只找檔案。</li>
+<li id="t25"><code>\資料夾\</code> 依路徑搜尋。</li>
 </ul>
 <h2 id="s6">小提醒</h2>
 <ul class="lista">
-<li>在應用程式上按右鍵會顯示<strong>以系統管理員身分執行</strong>、<strong>開啟檔案位置</strong>、<strong>在桌面建立捷徑</strong>和<strong>固定到 Dock</strong>。</li>
-<li>其他 Windows 快速鍵（例如 <span class="tec"><kbd>Win</kbd>+<kbd>E</kbd></span>）照常運作。</li>
-<li>系統管理員視窗在最前面時，Windows 不會把按鍵交給 Dockelo，開始功能表會照常開啟。</li>
+<li id="t26">在應用程式上按右鍵會顯示<strong>以系統管理員身分執行</strong>、<strong>開啟檔案位置</strong>、<strong>在桌面建立捷徑</strong>和<strong>固定到 Dock</strong>。</li>
+<li id="t27">其他 Windows 快速鍵（例如 <span class="tec"><kbd>Win</kbd>+<kbd>E</kbd></span>）照常運作。</li>
+<li id="t28">系統管理員視窗在最前面時，Windows 不會把按鍵交給 Dockelo，開始功能表會照常開啟。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="folders-and-stacks.html"><span>上一篇</span>Dock 資料夾與堆疊：圖示更少，東西都在手邊</a><a rel="next" href="window-tiling.html"><span>下一篇</span>Tails：視窗並排，不必拖曳</a></nav>

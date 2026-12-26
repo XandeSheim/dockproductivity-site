@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/themed-modes.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/themed-modes.html">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="../style.css?v=11">
+<link rel="stylesheet" href="../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../site.js?v=4" defer></script>
+<script src="../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Natal, Gatinho e Ano Novo: o dock em festa", "description": "Papai Noel de trenó, fogos no papel de parede e um gatinho que passeia no dock. Veja como ligar cada modo.", "image": "https://dockelo.app/img/blog/capa-modos.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dockelo.app/blog/natal-gatinho-ano-novo.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/"}, {"@type": "ListItem", "position": 2, "name": "Natal, Gatinho e Ano Novo: o dock em festa", "item": "https://dockelo.app/blog/natal-gatinho-ano-novo.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Onde você está"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#mesa">Área de trabalho</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=5607b52f" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;Nada encontrado para&quot;, &quot;tente&quot;: &quot;Tente outras palavras ou veja estas matérias:&quot;, &quot;grupo&quot;: &quot;Perguntar no grupo do Telegram&quot;, &quot;erro&quot;: &quot;A busca não carregou. Confira a internet e tente de novo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar a barra do topo" aria-label="Buscar no blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Limpar a busca" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Natal, Gatinho e Ano Novo: o dock em festa</h1>
   <p class="lead">Três modos para quando der vontade de um pouco de graça. Um de cada vez, com um clique para desligar.</p>
   <p class="miudo">Leitura de 2 min · conferido na versão 2.1.13</p>
@@ -60,26 +64,26 @@
 <nav class="indice" aria-label="Nesta matéria"><span>Nesta matéria</span><a href="#s1">O que faz</a><a href="#s2">Como ligar</a><a href="#s3">Passo a passo</a><a href="#s4">Atalhos</a><a href="#s5">Vale saber</a></nav>
 <div class="texto">
 <h2 id="s1">O que faz</h2>
-<p><strong><strong>Natal</strong>.</strong> O Papai Noel passa de trenó pela barra do topo a cada 10 minutos e às vezes aparece embaixo da ilha. O dock ganha uma touca e cai neve.</p>
+<p id="t1"><strong><strong>Natal</strong>.</strong> O Papai Noel passa de trenó pela barra do topo a cada 10 minutos e às vezes aparece embaixo da ilha. O dock ganha uma touca e cai neve.</p>
 <figure class="foto"><img src="../img/natal.webp" srcset="../img/natal-800.webp 800w, ../img/natal.webp 1499w" sizes="(min-width: 860px) 780px, 94vw" width="1499" height="1079" alt="Modo Natal com neve na área de trabalho e touca no dock" loading="lazy" decoding="async"><figcaption>Neve na área de trabalho e touca no dock.</figcaption></figure>
-<p><strong><strong>Gatinho</strong>.</strong> Um gatinho passeia em cima do dock, brinca com um novelo e tira sonecas. Com um dock em cada monitor, às vezes ele pula de um para o outro. Funciona em qualquer estilo de dock.</p>
+<p id="t2"><strong><strong>Gatinho</strong>.</strong> Um gatinho passeia em cima do dock, brinca com um novelo e tira sonecas. Com um dock em cada monitor, às vezes ele pula de um para o outro. Funciona em qualquer estilo de dock.</p>
 <figure class="foto"><img src="../img/gatinho.webp" srcset="../img/gatinho-800.webp 800w, ../img/gatinho.webp 1550w" sizes="(min-width: 860px) 780px, 94vw" width="1550" height="109" alt="Gatinho sentado em cima do dock" loading="lazy" decoding="async"><figcaption>O gatinho na hora do descanso.</figcaption></figure>
-<p><strong><strong>Ano Novo</strong>.</strong> O Papai Noel escala o dock, abre a cadeira de praia e solta os fogos. A festa dura 10 minutos, descansa 15 e recomeça.</p>
+<p id="t3"><strong><strong>Ano Novo</strong>.</strong> O Papai Noel escala o dock, abre a cadeira de praia e solta os fogos. A festa dura 10 minutos, descansa 15 e recomeça.</p>
 <h2 id="s2">Como ligar</h2>
-<p>Em Configurações &gt; <strong>Aparência</strong> &gt; <strong>Geral</strong>, use <strong>Modo temático</strong> e escolha <strong>Natal</strong>, <strong>Gatinho</strong> ou <strong>Ano Novo</strong>. Para tirar, escolha <strong>Desligado</strong>.</p>
+<p id="t4">Em Configurações &gt; <strong>Aparência</strong> &gt; <strong>Geral</strong>, use <strong>Modo temático</strong> e escolha <strong>Natal</strong>, <strong>Gatinho</strong> ou <strong>Ano Novo</strong>. Para tirar, escolha <strong>Desligado</strong>.</p>
 <figure class="foto"><img src="../img/blog/config-modos.webp" width="941" height="732" alt="Configurações do Dockelo em Aparência, Geral, com a escolha do modo temático" loading="lazy" decoding="async"><figcaption>A escolha do modo temático.</figcaption></figure>
 <h2 id="s3">Passo a passo</h2>
 <ol class="passos">
-<li>Abra <strong>Aparência</strong> &gt; <strong>Geral</strong> e escolha o modo.</li>
-<li>No <strong>Ano Novo</strong>, use <strong>Pausar ou retomar ciclo</strong> para dar um tempo.</li>
-<li><strong>Reiniciar cena do início</strong> começa a festa de novo, na hora.</li>
+<li id="t5">Abra <strong>Aparência</strong> &gt; <strong>Geral</strong> e escolha o modo.</li>
+<li id="t6">No <strong>Ano Novo</strong>, use <strong>Pausar ou retomar ciclo</strong> para dar um tempo.</li>
+<li id="t7"><strong>Reiniciar cena do início</strong> começa a festa de novo, na hora.</li>
 </ol>
 <h2 id="s4">Atalhos</h2>
-<p>Os modos não têm atalho de teclado: a escolha é feita nas Configurações.</p>
+<p id="t8">Os modos não têm atalho de teclado: a escolha é feita nas Configurações.</p>
 <h2 id="s5">Vale saber</h2>
 <ul class="lista">
-<li>O gatinho e o Ano Novo precisam do dock na parte de baixo da tela.</li>
-<li>Em jogos e em tela cheia, a festa espera.</li>
+<li id="t9">O gatinho e o Ano Novo precisam do dock na parte de baixo da tela.</li>
+<li id="t10">Em jogos e em tela cheia, a festa espera.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Continue lendo"><a rel="prev" href="papel-de-parede-vivo.html"><span>Anterior</span>Papel de parede vivo: vídeo no fundo do Windows</a><a rel="next" href="tarefas-notas-e-foco.html"><span>Próxima</span>Tarefas, notas, quadro e Pomodoro no dock</a></nav>

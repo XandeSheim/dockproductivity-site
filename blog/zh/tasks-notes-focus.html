@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/tasks-notes-focus.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/tasks-notes-focus.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dock 上的工作、筆記、看板與番茄鐘", "description": "不必開啟其他應用程式，就能寫筆記、整理看板，並用番茄鐘專注。看看快速鍵與提醒。", "image": "https://dockelo.app/img/blog/capa-tarefas.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/tasks-notes-focus.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "Dock 上的工作、筆記、看板與番茄鐘", "item": "https://dockelo.app/blog/zh/tasks-notes-focus.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#util">生產力</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Dock 上的工作、筆記、看板與番茄鐘</h1>
   <p class="lead">在 Dock 點一下就能打開四個簡單工具：清單、筆記、看板與專注計時器。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,34 +65,34 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li><strong><strong>工作</strong>：</strong> 快速清單，可設定日期與時間提醒。</li>
-<li><strong><strong>筆記</strong>：</strong> 可複製、編輯與刪除的多行文字。</li>
-<li><strong><strong>看板</strong>：</strong> <strong>待辦</strong>、<strong>等待中</strong>和<strong>已完成</strong>三欄，可拖曳卡片。</li>
-<li><strong><strong>番茄鐘</strong>：</strong> 專注、休息與長休息，剩餘時間會顯示在圖示上。</li>
+<li id="t1"><strong><strong>工作</strong>：</strong> 快速清單，可設定日期與時間提醒。</li>
+<li id="t2"><strong><strong>筆記</strong>：</strong> 可複製、編輯與刪除的多行文字。</li>
+<li id="t3"><strong><strong>看板</strong>：</strong> <strong>待辦</strong>、<strong>等待中</strong>和<strong>已完成</strong>三欄，可拖曳卡片。</li>
+<li id="t4"><strong><strong>番茄鐘</strong>：</strong> 專注、休息與長休息，剩餘時間會顯示在圖示上。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>這四個工具預設就在 Dock 上。如果移除了其中一個，在空白處按右鍵，打開<strong>Dock 中的小工具</strong>再次勾選。番茄鐘的名稱是<strong>專注模式</strong>。</p>
+<p id="t5">這四個工具預設就在 Dock 上。如果移除了其中一個，在空白處按右鍵，打開<strong>Dock 中的小工具</strong>再次勾選。番茄鐘的名稱是<strong>專注模式</strong>。</p>
 <h2 id="s3">建立有提醒的工作</h2>
 <ol class="passos">
-<li>點選 Dock 上的<strong>工作</strong>。</li>
-<li>在最後寫上日期與時間：<code>Dentist tomorrow at 2pm</code>。日期與時間請用英文、西班牙文或葡萄牙文。</li>
-<li>按 <span class="tec"><kbd>Enter</kbd></span>，時間會從標題中移除並變成提醒。</li>
-<li>時間一到，通知會出現在<a href="dynamic-island.html">動態島</a>，並附<strong>延後 10 分鐘</strong>和<strong>完成</strong>。</li>
+<li id="t6">點選 Dock 上的<strong>工作</strong>。</li>
+<li id="t7">在最後寫上日期與時間：<code>Dentist tomorrow at 2pm</code>。日期與時間請用英文、西班牙文或葡萄牙文。</li>
+<li id="t8">按 <span class="tec"><kbd>Enter</kbd></span>，時間會從標題中移除並變成提醒。</li>
+<li id="t9">時間一到，通知會出現在<a href="dynamic-island.html">動態島</a>，並附<strong>延後 10 分鐘</strong>和<strong>完成</strong>。</li>
 </ol>
 <h2 id="s4">用番茄鐘專注</h2>
 <figure class="foto foto-p"><img src="../../img/pomodoro.webp" width="336" height="446" alt="番茄鐘顯示 24:54 專注時間，以及專注、休息與長休息的設定" loading="lazy" decoding="async"><figcaption>計時器與三種時間。</figcaption></figure>
 <ol class="passos">
-<li>打開番茄鐘並設定時間：專注 5 至 90 分鐘、休息 1 至 30 分鐘、長休息 5 至 45 分鐘。</li>
-<li>點選<strong>開始</strong>。</li>
-<li>完成四次專注後就是長休息。</li>
+<li id="t10">打開番茄鐘並設定時間：專注 5 至 90 分鐘、休息 1 至 30 分鐘、長休息 5 至 45 分鐘。</li>
+<li id="t11">點選<strong>開始</strong>。</li>
+<li id="t12">完成四次專注後就是長休息。</li>
 </ol>
 <h2 id="s5">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row">在工作或看板中按 <span class="tec"><kbd>Enter</kbd></span></th><td>建立工作</td></tr><tr><th scope="row">在筆記中按 <span class="tec"><kbd>Enter</kbd></span></th><td>換行</td></tr><tr><th scope="row">在筆記中按 <span class="tec"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span></th><td>儲存筆記</td></tr><tr><th scope="row">點選工作前的圓圈</th><td>標示為完成</td></tr><tr><th scope="row">拖曳看板卡片</th><td>移到另一欄</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>關閉面板</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t13"><th scope="row">在工作或看板中按 <span class="tec"><kbd>Enter</kbd></span></th><td>建立工作</td></tr><tr id="t14"><th scope="row">在筆記中按 <span class="tec"><kbd>Enter</kbd></span></th><td>換行</td></tr><tr id="t15"><th scope="row">在筆記中按 <span class="tec"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span></th><td>儲存筆記</td></tr><tr id="t16"><th scope="row">點選工作前的圓圈</th><td>標示為完成</td></tr><tr id="t17"><th scope="row">拖曳看板卡片</th><td>移到另一欄</td></tr><tr id="t18"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>關閉面板</td></tr></tbody></table></div>
 <h2 id="s6">小提醒</h2>
 <ul class="lista">
-<li>桌面小工具與動態島顯示的是同一份清單。</li>
-<li>也可以在動態島上輸入文字，由<a href="local-ai.html">助理協助</a>建立。</li>
-<li><strong>一般</strong> &gt; <strong>匯出</strong>的備份也包含工作與筆記。</li>
+<li id="t19">桌面小工具與動態島顯示的是同一份清單。</li>
+<li id="t20">也可以在動態島上輸入文字，由<a href="local-ai.html">助理協助</a>建立。</li>
+<li id="t21"><strong>一般</strong> &gt; <strong>匯出</strong>的備份也包含工作與筆記。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="themed-modes.html"><span>上一篇</span>聖誕、小貓與新年：Dock 的節慶模式</a><a rel="next" href="clipboard-history.html"><span>下一篇</span>Win+V：你複製過的內容都在這裡</a></nav>

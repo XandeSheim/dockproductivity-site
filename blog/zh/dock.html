@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dock.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dock.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dockelo 的 Dock：所有應用程式都在一個地方", "description": "釘選應用程式、加入分隔線、預覽視窗，並決定 Dock 在 Windows 10 與 11 上的顯示方式。", "image": "https://dockelo.app/img/blog/capa-dock.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/dock.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "Dockelo 的 Dock：所有應用程式都在一個地方", "item": "https://dockelo.app/blog/zh/dock.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#essencial">基本功能</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Dockelo 的 Dock：所有應用程式都在一個地方</h1>
   <p class="lead">Dock 取代工作列，收納已釘選與開啟中的應用程式、下載項目和資源回收筒。以下說明如何調整成你喜歡的樣子。</p>
   <p class="miudo">閱讀時間 3 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,33 +65,33 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li>顯示已釘選與開啟中的應用程式。圖示下方的小點代表已開啟。</li>
-<li>滑鼠經過時放大圖示。</li>
-<li>應用程式需要你注意時，圖示會跳動並出現紅點。</li>
-<li>滑鼠停在開啟中的應用程式圖示上，就會顯示視窗的即時預覽。</li>
-<li>可在應用程式旁放小工具，例如<strong>工作</strong>、<strong>筆記</strong>、<strong>天氣</strong>和<strong>系統匣</strong>。</li>
+<li id="t1">顯示已釘選與開啟中的應用程式。圖示下方的小點代表已開啟。</li>
+<li id="t2">滑鼠經過時放大圖示。</li>
+<li id="t3">應用程式需要你注意時，圖示會跳動並出現紅點。</li>
+<li id="t4">滑鼠停在開啟中的應用程式圖示上，就會顯示視窗的即時預覽。</li>
+<li id="t5">可在應用程式旁放小工具，例如<strong>工作</strong>、<strong>筆記</strong>、<strong>天氣</strong>和<strong>系統匣</strong>。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>Dock 預設就是開啟的。要調整時，在 Dock 的空白處按右鍵，選擇<strong>設定…</strong>。</p>
+<p id="t6">Dock 預設就是開啟的。要調整時，在 Dock 的空白處按右鍵，選擇<strong>設定…</strong>。</p>
 <figure class="foto"><img src="../../img/blog/config-dock.webp" width="941" height="440" alt="Dockelo 設定的 Dock 頁面，包含螢幕位置、Dock 模式與下載" loading="lazy" decoding="async"><figcaption>設定中的 Dock 頁面。</figcaption></figure>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li><strong>釘選應用程式。</strong> 從檔案總管把程式或捷徑拖到 Dock。如果已經開啟，把圖示拖到已釘選的圖示之間即可。</li>
-<li><strong>調整順序。</strong> 把圖示拖到想要的位置。</li>
-<li><strong>分組。</strong> 在兩個圖示之間按右鍵，選擇<strong>在此新增分隔線</strong>。</li>
-<li><strong>加入小工具。</strong> 在空白處按右鍵，打開<strong>Dock 中的小工具</strong>，勾選想要的項目。</li>
-<li><strong>選擇顯示方式。</strong> 在<strong>Dock</strong>頁面，<strong>Dock 模式</strong>有<strong>永遠顯示</strong>、<strong>工作列</strong>（保留空間，最大化的視窗會停在 Dock 之前）和<strong>自動隱藏</strong>。</li>
-<li><strong>選擇螢幕。</strong> <strong>Dock 顯示器</strong>可設為所有螢幕、只在主螢幕或指定的螢幕。<strong>螢幕上的位置</strong>可把 Dock 放在下方、左側或右側。</li>
+<li id="t7"><strong>釘選應用程式。</strong> 從檔案總管把程式或捷徑拖到 Dock。如果已經開啟，把圖示拖到已釘選的圖示之間即可。</li>
+<li id="t8"><strong>調整順序。</strong> 把圖示拖到想要的位置。</li>
+<li id="t9"><strong>分組。</strong> 在兩個圖示之間按右鍵，選擇<strong>在此新增分隔線</strong>。</li>
+<li id="t10"><strong>加入小工具。</strong> 在空白處按右鍵，打開<strong>Dock 中的小工具</strong>，勾選想要的項目。</li>
+<li id="t11"><strong>選擇顯示方式。</strong> 在<strong>Dock</strong>頁面，<strong>Dock 模式</strong>有<strong>永遠顯示</strong>、<strong>工作列</strong>（保留空間，最大化的視窗會停在 Dock 之前）和<strong>自動隱藏</strong>。</li>
+<li id="t12"><strong>選擇螢幕。</strong> <strong>Dock 顯示器</strong>可設為所有螢幕、只在主螢幕或指定的螢幕。<strong>螢幕上的位置</strong>可把 Dock 放在下方、左側或右側。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row">點選圖示</th><td>開啟應用程式、把視窗帶到前面，或將使用中的視窗最小化</td></tr><tr><th scope="row">在圖示上滾動滑鼠滾輪</th><td>切換該應用程式已開啟的視窗</td></tr><tr><th scope="row">在預覽上按滑鼠中鍵</th><td>關閉該視窗</td></tr><tr><th scope="row">把圖示拖出 Dock</th><td>取消釘選</td></tr><tr><th scope="row">在圖示上按右鍵</th><td>已開啟的視窗、新視窗、系統管理員、檔案位置、更換圖示等</td></tr><tr><th scope="row">在空白處按右鍵</th><td>小工具、新增應用程式、資料夾與設定</td></tr><tr><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>↓</kbd></span></th><td>將視窗以動畫縮小到 Dock 圖示</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t13"><th scope="row">點選圖示</th><td>開啟應用程式、把視窗帶到前面，或將使用中的視窗最小化</td></tr><tr id="t14"><th scope="row">在圖示上滾動滑鼠滾輪</th><td>切換該應用程式已開啟的視窗</td></tr><tr id="t15"><th scope="row">在預覽上按滑鼠中鍵</th><td>關閉該視窗</td></tr><tr id="t16"><th scope="row">把圖示拖出 Dock</th><td>取消釘選</td></tr><tr id="t17"><th scope="row">在圖示上按右鍵</th><td>已開啟的視窗、新視窗、系統管理員、檔案位置、更換圖示等</td></tr><tr id="t18"><th scope="row">在空白處按右鍵</th><td>小工具、新增應用程式、資料夾與設定</td></tr><tr id="t19"><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>↓</kbd></span></th><td>將視窗以動畫縮小到 Dock 圖示</td></tr></tbody></table></div>
 <h2 id="s5">變更外觀</h2>
-<p>在<strong>外觀</strong> &gt; <strong>Dock</strong>可選擇背景（Liquid Glass、玻璃、Cute、純色或隱形）、5 至 72 px 的圖示大小、1.1 至 3 倍的放大效果、圓角與間距。在<strong>外觀</strong> &gt; <strong>一般</strong>，<strong>圖示庫</strong>可切換<strong>原生</strong>與<strong>Like OS</strong>。只想換一個圖示時，在圖示上按右鍵並選擇<strong>變更圖示…</strong>。</p>
+<p id="t20">在<strong>外觀</strong> &gt; <strong>Dock</strong>可選擇背景（Liquid Glass、玻璃、Cute、純色或隱形）、5 至 72 px 的圖示大小、1.1 至 3 倍的放大效果、圓角與間距。在<strong>外觀</strong> &gt; <strong>一般</strong>，<strong>圖示庫</strong>可切換<strong>原生</strong>與<strong>Like OS</strong>。只想換一個圖示時，在圖示上按右鍵並選擇<strong>變更圖示…</strong>。</p>
 <h2 id="s6">小提醒</h2>
 <ul class="lista">
-<li>使用全螢幕應用程式時，Dock 會自動隱藏。開啟<strong>全螢幕時滑鼠移到邊緣顯示</strong>後，滑鼠碰到螢幕邊緣就會再出現。</li>
-<li>想匯入原本使用的應用程式，打開<strong>一般</strong>，在<strong>Windows 工作列釘選項目</strong>那一列按<strong>匯入</strong>。</li>
-<li>只想要頂端列和小工具？關閉<strong>顯示 Dock</strong>，Windows 工作列就會回來，方便你開啟應用程式。</li>
+<li id="t21">使用全螢幕應用程式時，Dock 會自動隱藏。開啟<strong>全螢幕時滑鼠移到邊緣顯示</strong>後，滑鼠碰到螢幕邊緣就會再出現。</li>
+<li id="t22">想匯入原本使用的應用程式，打開<strong>一般</strong>，在<strong>Windows 工作列釘選項目</strong>那一列按<strong>匯入</strong>。</li>
+<li id="t23">只想要頂端列和小工具？關閉<strong>顯示 Dock</strong>，Windows 工作列就會回來，方便你開啟應用程式。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="shortcuts.html"><span>上一篇</span>Dockelo 所有快速鍵一次看</a><a rel="next" href="dock-only-or-full.html"><span>下一篇</span>僅 Dock 或完整：選擇顯示模式</a></nav>

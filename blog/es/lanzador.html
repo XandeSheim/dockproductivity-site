@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/launcher.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/launcher.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Lanzador: abre apps, encuentra archivos y calcula", "description": "La tecla Windows abre la búsqueda de Dockelo: apps, archivos de todos los discos, cuentas, conversiones y búsqueda web.", "image": "https://dockelo.app/img/blog/capa-lancador.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/lanzador.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "Lanzador: abre apps, encuentra archivos y calcula", "item": "https://dockelo.app/blog/es/lanzador.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">Lo esencial</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Lanzador: abre apps, encuentra archivos y calcula</h1>
   <p class="lead">Pulsa la tecla Windows y empieza a escribir. El lanzador encuentra apps, archivos y ajustes, hace cuentas y busca en la web, sin soltar el teclado.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,40 +65,40 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li><strong>Apps:</strong> las que más abres aparecen primero.</li>
-<li><strong>Archivos:</strong> busca por nombre en todos los discos, con un índice propio. Si Everything está abierto, usa el suyo.</li>
-<li><strong>Configuración de Windows:</strong> Bluetooth, pantalla, sonido y más.</li>
-<li><strong>Acciones:</strong> bloquear, suspender, reiniciar y apagar.</li>
-<li><strong>Cuentas y conversiones:</strong> <code>12*(3+4)</code>, <code>10 km -&gt; mi</code>, <code>30 c -&gt; f</code>.</li>
-<li><strong>Web:</strong> <code>?</code> o <code>g</code> y lo que buscas, con sugerencias.</li>
+<li id="t1"><strong>Apps:</strong> las que más abres aparecen primero.</li>
+<li id="t2"><strong>Archivos:</strong> busca por nombre en todos los discos, con un índice propio. Si Everything está abierto, usa el suyo.</li>
+<li id="t3"><strong>Configuración de Windows:</strong> Bluetooth, pantalla, sonido y más.</li>
+<li id="t4"><strong>Acciones:</strong> bloquear, suspender, reiniciar y apagar.</li>
+<li id="t5"><strong>Cuentas y conversiones:</strong> <code>12*(3+4)</code>, <code>10 km -&gt; mi</code>, <code>30 c -&gt; f</code>.</li>
+<li id="t6"><strong>Web:</strong> <code>?</code> o <code>g</code> y lo que buscas, con sugerencias.</li>
 </ul>
 <h2 id="s2">Cómo activarlo</h2>
-<p>El lanzador ya se abre con la tecla Windows. Si prefieres el menú Inicio de Windows, desactiva <strong>La tecla Windows abre el lanzador</strong> en <strong>Lanzador</strong>. El botón Inicio del dock también abre el lanzador.</p>
+<p id="t7">El lanzador ya se abre con la tecla Windows. Si prefieres el menú Inicio de Windows, desactiva <strong>La tecla Windows abre el lanzador</strong> en <strong>Lanzador</strong>. El botón Inicio del dock también abre el lanzador.</p>
 <figure class="foto"><img src="../../img/blog/config-lancador.webp" width="941" height="732" alt="Configuración de Dockelo en la sección Lanzador, con buscador, navegador y búsqueda de archivos" loading="lazy" decoding="async"><figcaption>Elige el buscador, el navegador y la búsqueda de archivos.</figcaption></figure>
 <h2 id="s3">Paso a paso</h2>
 <ol class="passos">
-<li>Pulsa <span class="tec"><kbd>Win</kbd></span> y escribe las primeras letras.</li>
-<li>Recorre la lista con las flechas y pulsa <span class="tec"><kbd>Enter</kbd></span>.</li>
-<li>Para buscar en la web, empieza con <code>?</code>, por ejemplo <code>? receta de pan</code>. <span class="tec"><kbd>Tab</kbd></span> completa la sugerencia.</li>
-<li>Para cambiar el buscador o el navegador, abre <strong>Lanzador</strong> en la Configuración.</li>
+<li id="t8">Pulsa <span class="tec"><kbd>Win</kbd></span> y escribe las primeras letras.</li>
+<li id="t9">Recorre la lista con las flechas y pulsa <span class="tec"><kbd>Enter</kbd></span>.</li>
+<li id="t10">Para buscar en la web, empieza con <code>?</code>, por ejemplo <code>? receta de pan</code>. <span class="tec"><kbd>Tab</kbd></span> completa la sugerencia.</li>
+<li id="t11">Para cambiar el buscador o el navegador, abre <strong>Lanzador</strong> en la Configuración.</li>
 </ol>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Win</kbd></span></th><td>Abre y cierra el lanzador</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>Recorre los resultados</td></tr><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>Abre el elemento o copia el resultado de la cuenta</td></tr><tr><th scope="row"><span class="tec"><kbd>Tab</kbd></span></th><td>Completa la sugerencia</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Cierra</td></tr><tr><th scope="row"><code>?</code> o <code>g</code> y lo que buscas</th><td>Busca en la web</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Esc</kbd></span></th><td>Sigue abriendo el menú Inicio de Windows</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t12"><th scope="row"><span class="tec"><kbd>Win</kbd></span></th><td>Abre y cierra el lanzador</td></tr><tr id="t13"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>Recorre los resultados</td></tr><tr id="t14"><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>Abre el elemento o copia el resultado de la cuenta</td></tr><tr id="t15"><th scope="row"><span class="tec"><kbd>Tab</kbd></span></th><td>Completa la sugerencia</td></tr><tr id="t16"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Cierra</td></tr><tr id="t17"><th scope="row"><code>?</code> o <code>g</code> y lo que buscas</th><td>Busca en la web</td></tr><tr id="t18"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Esc</kbd></span></th><td>Sigue abriendo el menú Inicio de Windows</td></tr></tbody></table></div>
 <h2 id="s5">Filtros para encontrar archivos</h2>
 <ul class="lista">
-<li><code>ext:pdf</code> muestra solo un tipo de archivo.</li>
-<li><code>"frase exacta"</code> busca el nombre con la frase.</li>
-<li><code>!palabra</code> quita los nombres con esa palabra.</li>
-<li><code>a|b</code> acepta uno u otro.</li>
-<li><code>*.jpg</code> usa un comodín.</li>
-<li><code>folder:</code> solo carpetas; <code>file:</code> solo archivos.</li>
-<li><code>\carpeta\</code> busca por la ruta.</li>
+<li id="t19"><code>ext:pdf</code> muestra solo un tipo de archivo.</li>
+<li id="t20"><code>"frase exacta"</code> busca el nombre con la frase.</li>
+<li id="t21"><code>!palabra</code> quita los nombres con esa palabra.</li>
+<li id="t22"><code>a|b</code> acepta uno u otro.</li>
+<li id="t23"><code>*.jpg</code> usa un comodín.</li>
+<li id="t24"><code>folder:</code> solo carpetas; <code>file:</code> solo archivos.</li>
+<li id="t25"><code>\carpeta\</code> busca por la ruta.</li>
 </ul>
 <h2 id="s6">Conviene saber</h2>
 <ul class="lista">
-<li>El clic derecho en una app muestra <strong>Ejecutar como administrador</strong>, <strong>Abrir ubicación del archivo</strong>, <strong>Crear acceso directo en el escritorio</strong> y <strong>Anclar al dock</strong>.</li>
-<li>Los demás atajos de Windows, como <span class="tec"><kbd>Win</kbd>+<kbd>E</kbd></span>, siguen igual.</li>
-<li>Con una ventana de administrador delante, Windows no entrega la tecla a Dockelo y el menú Inicio se abre como siempre.</li>
+<li id="t26">El clic derecho en una app muestra <strong>Ejecutar como administrador</strong>, <strong>Abrir ubicación del archivo</strong>, <strong>Crear acceso directo en el escritorio</strong> y <strong>Anclar al dock</strong>.</li>
+<li id="t27">Los demás atajos de Windows, como <span class="tec"><kbd>Win</kbd>+<kbd>E</kbd></span>, siguen igual.</li>
+<li id="t28">Con una ventana de administrador delante, Windows no entrega la tecla a Dockelo y el menú Inicio se abre como siempre.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="carpetas-y-pilas.html"><span>Anterior</span>Carpetas y pilas en el dock: menos iconos, todo cerca</a><a rel="next" href="ventanas-en-mosaico.html"><span>Siguiente</span>Tails: ventanas lado a lado, sin arrastrar</a></nav>

@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/translator.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/translator.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Traductor con Win+T: traduce sin abrir el navegador", "description": "Pulsa Win+T, escribe o pega el texto y la traducción aparece al lado, con listas y saltos de línea en su sitio.", "image": "https://dockelo.app/img/blog/capa-tradutor.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/traductor.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "Traductor con Win+T: traduce sin abrir el navegador", "item": "https://dockelo.app/blog/es/traductor.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#util">Productividad</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Traductor con Win+T: traduce sin abrir el navegador</h1>
   <p class="lead">El traductor se abre encima de lo que estás haciendo. Escribe de un lado, lee del otro y copia con un atajo.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,26 +65,26 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li>Traduce mientras escribes.</li>
-<li>Reconoce solo el idioma del texto.</li>
-<li>Mantiene listas, sangrías y líneas en blanco como estaban.</li>
-<li><strong>Invertir</strong> cambia los lados, para responder en el otro idioma.</li>
+<li id="t1">Traduce mientras escribes.</li>
+<li id="t2">Reconoce solo el idioma del texto.</li>
+<li id="t3">Mantiene listas, sangrías y líneas en blanco como estaban.</li>
+<li id="t4"><strong>Invertir</strong> cambia los lados, para responder en el otro idioma.</li>
 </ul>
 <h2 id="s2">Cómo activarlo</h2>
-<p>Ya viene activado. La opción <strong>Win+T abre el traductor</strong> está en Configuración &gt; <strong>Lanzador</strong>.</p>
+<p id="t5">Ya viene activado. La opción <strong>Win+T abre el traductor</strong> está en Configuración &gt; <strong>Lanzador</strong>.</p>
 <h2 id="s3">Paso a paso</h2>
 <ol class="passos">
-<li>Pulsa <span class="tec"><kbd>Win</kbd>+<kbd>T</kbd></span>.</li>
-<li>Escribe o pega el texto a la izquierda.</li>
-<li>En <strong>Traducir a</strong>, elige el idioma.</li>
-<li>Pulsa <span class="tec"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span> para copiar la traducción y cerrar.</li>
+<li id="t6">Pulsa <span class="tec"><kbd>Win</kbd>+<kbd>T</kbd></span>.</li>
+<li id="t7">Escribe o pega el texto a la izquierda.</li>
+<li id="t8">En <strong>Traducir a</strong>, elige el idioma.</li>
+<li id="t9">Pulsa <span class="tec"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span> para copiar la traducción y cerrar.</li>
 </ol>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>T</kbd></span></th><td>Abre el traductor</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>V</kbd></span></th><td>Pega el texto con las líneas en su sitio</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span></th><td>Copia la traducción y cierra</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Cierra</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t10"><th scope="row"><span class="tec"><kbd>Win</kbd>+<kbd>T</kbd></span></th><td>Abre el traductor</td></tr><tr id="t11"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>V</kbd></span></th><td>Pega el texto con las líneas en su sitio</td></tr><tr id="t12"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span></th><td>Copia la traducción y cierra</td></tr><tr id="t13"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Cierra</td></tr></tbody></table></div>
 <h2 id="s5">Conviene saber</h2>
 <ul class="lista">
-<li>La traducción la hace Google, así que el texto va a su servicio. Evita pegar datos confidenciales.</li>
-<li>Sin internet, la <a href="ia-local.html">IA local</a> traduce en su lugar, si está activada.</li>
+<li id="t14">La traducción la hace Google, así que el texto va a su servicio. Evita pegar datos confidenciales.</li>
+<li id="t15">Sin internet, la <a href="ia-local.html">IA local</a> traduce en su lugar, si está activada.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="conversor-de-archivos.html"><span>Anterior</span>Conversor: cambia el formato arrastrando el archivo</a><a rel="next" href="descargador-de-videos.html"><span>Siguiente</span>Descargador de vídeos: pega el enlace y listo</a></nav>

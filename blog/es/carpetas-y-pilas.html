@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/folders-and-stacks.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/folders-and-stacks.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Carpetas y pilas en el dock: menos iconos, todo cerca", "description": "Junta apps en una carpeta del dock, abre carpetas de archivos con un clic y ten Descargas y Papelera siempre a mano.", "image": "https://dockelo.app/img/blog/capa-pastas.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/carpetas-y-pilas.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "Carpetas y pilas en el dock: menos iconos, todo cerca", "item": "https://dockelo.app/blog/es/carpetas-y-pilas.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">Lo esencial</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Carpetas y pilas en el dock: menos iconos, todo cerca</h1>
   <p class="lead">Cuando el dock se llena, agrupa. Dockelo tiene carpetas de apps, carpetas de archivos y las pilas de Descargas y Papelera.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,31 +65,31 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li><strong>Carpeta de iconos:</strong> varias apps en un solo icono. Un clic abre un globo con ellas.</li>
-<li><strong>Carpeta de archivos:</strong> muestra los archivos de cualquier carpeta del PC. Puedes soltar archivos encima para moverlos allí.</li>
-<li><strong><strong>Descargas</strong>:</strong> abre los archivos más recientes.</li>
-<li><strong><strong>Papelera</strong>:</strong> muestra si está vacía o llena.</li>
+<li id="t1"><strong>Carpeta de iconos:</strong> varias apps en un solo icono. Un clic abre un globo con ellas.</li>
+<li id="t2"><strong>Carpeta de archivos:</strong> muestra los archivos de cualquier carpeta del PC. Puedes soltar archivos encima para moverlos allí.</li>
+<li id="t3"><strong><strong>Descargas</strong>:</strong> abre los archivos más recientes.</li>
+<li id="t4"><strong><strong>Papelera</strong>:</strong> muestra si está vacía o llena.</li>
 </ul>
 <h2 id="s2">Crea una carpeta de apps</h2>
 <ol class="passos">
-<li>Haz clic derecho en una app del dock.</li>
-<li>En <strong>Mover a la carpeta</strong>, elige <strong>Nueva carpeta con esta app</strong>.</li>
-<li>Repite con las otras apps y elige la carpeta que creaste.</li>
-<li>Abre la carpeta y escribe su nombre en el campo <strong>Nombre de la carpeta</strong>.</li>
+<li id="t5">Haz clic derecho en una app del dock.</li>
+<li id="t6">En <strong>Mover a la carpeta</strong>, elige <strong>Nueva carpeta con esta app</strong>.</li>
+<li id="t7">Repite con las otras apps y elige la carpeta que creaste.</li>
+<li id="t8">Abre la carpeta y escribe su nombre en el campo <strong>Nombre de la carpeta</strong>.</li>
 </ol>
-<p>Para empezar con una carpeta vacía, haz clic derecho en un espacio vacío y elige <strong>Añadir carpeta de iconos</strong>.</p>
+<p id="t9">Para empezar con una carpeta vacía, haz clic derecho en un espacio vacío y elige <strong>Añadir carpeta de iconos</strong>.</p>
 <h2 id="s3">Pon una carpeta de archivos</h2>
 <ol class="passos">
-<li>Clic derecho en un espacio vacío del dock y <strong>Añadir carpeta de archivos…</strong>.</li>
-<li>Elige la carpeta del PC.</li>
-<li>Para distinguirlas, haz clic derecho en ella y elige <strong>Color de la carpeta</strong>.</li>
+<li id="t10">Clic derecho en un espacio vacío del dock y <strong>Añadir carpeta de archivos…</strong>.</li>
+<li id="t11">Elige la carpeta del PC.</li>
+<li id="t12">Para distinguirlas, haz clic derecho en ella y elige <strong>Color de la carpeta</strong>.</li>
 </ol>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row">Clic en la carpeta</th><td>Muestra lo que hay dentro</td></tr><tr><th scope="row">Soltar archivos en la carpeta de archivos</th><td>Mueve los archivos allí</td></tr><tr><th scope="row">Clic derecho en una app de la carpeta</th><td>Abrir, ejecutar como administrador o <strong>Quitar de la carpeta</strong></td></tr><tr><th scope="row">Clic derecho en la Papelera</th><td><strong>Vaciar papelera</strong></td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t13"><th scope="row">Clic en la carpeta</th><td>Muestra lo que hay dentro</td></tr><tr id="t14"><th scope="row">Soltar archivos en la carpeta de archivos</th><td>Mueve los archivos allí</td></tr><tr id="t15"><th scope="row">Clic derecho en una app de la carpeta</th><td>Abrir, ejecutar como administrador o <strong>Quitar de la carpeta</strong></td></tr><tr id="t16"><th scope="row">Clic derecho en la Papelera</th><td><strong>Vaciar papelera</strong></td></tr></tbody></table></div>
 <h2 id="s5">Conviene saber</h2>
 <ul class="lista">
-<li>Al quitar una carpeta de iconos, las apps vuelven al dock. No se desinstala nada.</li>
-<li><strong>Mostrar Descargas</strong> y <strong>Mostrar Papelera</strong> están en la sección <strong>Dock</strong> de la Configuración. Allí también puedes cambiar la carpeta de Descargas.</li>
+<li id="t17">Al quitar una carpeta de iconos, las apps vuelven al dock. No se desinstala nada.</li>
+<li id="t18"><strong>Mostrar Descargas</strong> y <strong>Mostrar Papelera</strong> están en la sección <strong>Dock</strong> de la Configuración. Allí también puedes cambiar la carpeta de Descargas.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="reloj-del-dock.html"><span>Anterior</span>Reloj del dock: 11 esferas para elegir</a><a rel="next" href="lanzador.html"><span>Siguiente</span>Lanzador: abre apps, encuentra archivos y calcula</a></nav>

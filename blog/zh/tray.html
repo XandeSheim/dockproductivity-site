@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/tray.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/tray.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "系統匣：系統圖示井然有序", "description": "在頂端列或 Dock 上查看 Windows 系統匣的所有圖示，並選擇哪些要一直顯示。", "image": "https://dockelo.app/img/blog/capa-bandeja.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/tray.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "系統匣：系統圖示井然有序", "item": "https://dockelo.app/blog/zh/tray.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#topo">螢幕頂端</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>系統匣：系統圖示井然有序</h1>
   <p class="lead">在背景執行的程式依然隨手可用。無論在頂端列還是 Dock，都由你決定顯示哪些圖示。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
@@ -61,25 +65,25 @@
 <div class="texto">
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li>在頂端列顯示 Windows 通知區域的圖示。</li>
-<li>其餘的收在箭頭後面。</li>
-<li>也可以當作 Dock 小工具，以清單顯示所有圖示。</li>
-<li>點擊會直接傳給程式，和 Windows 工作列一樣：單擊、雙擊與右鍵。</li>
+<li id="t1">在頂端列顯示 Windows 通知區域的圖示。</li>
+<li id="t2">其餘的收在箭頭後面。</li>
+<li id="t3">也可以當作 Dock 小工具，以清單顯示所有圖示。</li>
+<li id="t4">點擊會直接傳給程式，和 Windows 工作列一樣：單擊、雙擊與右鍵。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>頂端列的<strong>系統匣</strong>模組預設就是開啟的。想在 Dock 上使用，在空白處按右鍵，選擇<strong>Dock 中的小工具</strong>，再選<strong>系統匣</strong>。</p>
+<p id="t5">頂端列的<strong>系統匣</strong>模組預設就是開啟的。想在 Dock 上使用，在空白處按右鍵，選擇<strong>Dock 中的小工具</strong>，再選<strong>系統匣</strong>。</p>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>打開設定 &gt; <strong>系統匣</strong>。</li>
-<li>在<strong>釘選在列上的圖示</strong>中，開啟想一直看到的圖示。</li>
-<li>用<strong>在列上直接展開系統匣</strong>決定箭頭的行為。開啟時，圖示會出現在箭頭旁；關閉時，會打開清單。</li>
-<li>想要灰階圖示，在<strong>外觀</strong> &gt; <strong>頂端列</strong>關閉<strong>彩色系統匣圖示</strong>。</li>
+<li id="t6">打開設定 &gt; <strong>系統匣</strong>。</li>
+<li id="t7">在<strong>釘選在列上的圖示</strong>中，開啟想一直看到的圖示。</li>
+<li id="t8">用<strong>在列上直接展開系統匣</strong>決定箭頭的行為。開啟時，圖示會出現在箭頭旁；關閉時，會打開清單。</li>
+<li id="t9">想要灰階圖示，在<strong>外觀</strong> &gt; <strong>頂端列</strong>關閉<strong>彩色系統匣圖示</strong>。</li>
 </ol>
 <h2 id="s4">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row">點選箭頭</th><td>顯示收起的圖示</td></tr><tr><th scope="row">點選圖示</th><td>和在 Windows 工作列上一樣</td></tr><tr><th scope="row">在圖示上按右鍵</th><td>打開該程式的選單</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t10"><th scope="row">點選箭頭</th><td>顯示收起的圖示</td></tr><tr id="t11"><th scope="row">點選圖示</th><td>和在 Windows 工作列上一樣</td></tr><tr id="t12"><th scope="row">在圖示上按右鍵</th><td>打開該程式的選單</td></tr></tbody></table></div>
 <h2 id="s5">小提醒</h2>
 <ul class="lista">
-<li>如果關閉頂端列，Dock 上也沒有系統匣，圖示會隱藏，但程式仍會繼續執行。</li>
+<li id="t13">如果關閉頂端列，Dock 上也沒有系統匣，圖示會隱藏，但程式仍會繼續執行。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="top-bar.html"><span>上一篇</span>頂端列：時間、天氣與電腦狀態一目瞭然</a><a rel="next" href="control-center.html"><span>下一篇</span>控制中心與通知，一鍵開啟</a></nav>

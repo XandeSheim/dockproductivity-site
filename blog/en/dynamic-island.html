@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dynamic-island.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dynamic-island.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dynamic Island: music, alerts and AI up top", "description": "Player with lyrics, notifications you can answer, reminders, water, focus, a converter and an assistant on the island.", "image": "https://dockelo.app/img/blog/capa-ilha.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://dockelo.app/blog/en/dynamic-island.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/en/"}, {"@type": "ListItem", "position": 2, "name": "Dynamic Island: music, alerts and AI up top", "item": "https://dockelo.app/blog/en/dynamic-island.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Where you are"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#topo">Top of the screen</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=a487f3a1" data-t="{&quot;um&quot;: &quot;1 result&quot;, &quot;n&quot;: &quot;{n} results&quot;, &quot;nada&quot;: &quot;Nothing found for&quot;, &quot;tente&quot;: &quot;Try other words or see these articles:&quot;, &quot;grupo&quot;: &quot;Ask in the Telegram group&quot;, &quot;erro&quot;: &quot;Search did not load. Check your connection and try again.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Search: hide the top bar" aria-label="Search the blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Clear search" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Dynamic Island: music, alerts and AI up top</h1>
   <p class="lead">The island stays small at the top of the screen and grows when it has something to show. Move the mouse over it to open it.</p>
   <p class="miudo">2 min read · checked on version 2.1.13</p>
@@ -61,35 +65,35 @@
 <div class="texto">
 <h2 id="s1">What it does</h2>
 <ul class="lista">
-<li><strong>Music:</strong> cover, timeline and buttons. With Spotify, YouTube Music or YouTube, the lyrics follow along.</li>
-<li><strong>Notifications:</strong> they arrive with the app's buttons and, when it allows, a reply field.</li>
-<li><strong>Reminders:</strong> calendar events and tasks with a day and time, with <strong>Snooze 10 min</strong> and <strong>Done</strong>. Meetings with a link get <strong>Join</strong>.</li>
-<li><strong>Focus mode:</strong> the Pomodoro time, with pause and reset.</li>
-<li><strong>Water:</strong> today's glasses and the <strong>Drank</strong> button.</li>
-<li><strong>Converter:</strong> drop files on the island and choose the format.</li>
-<li><strong>Claude Code and Antigravity:</strong> permission requests and questions, with the buttons right there.</li>
+<li id="t1"><strong>Music:</strong> cover, timeline and buttons. With Spotify, YouTube Music or YouTube, the lyrics follow along.</li>
+<li id="t2"><strong>Notifications:</strong> they arrive with the app's buttons and, when it allows, a reply field.</li>
+<li id="t3"><strong>Reminders:</strong> calendar events and tasks with a day and time, with <strong>Snooze 10 min</strong> and <strong>Done</strong>. Meetings with a link get <strong>Join</strong>.</li>
+<li id="t4"><strong>Focus mode:</strong> the Pomodoro time, with pause and reset.</li>
+<li id="t5"><strong>Water:</strong> today's glasses and the <strong>Drank</strong> button.</li>
+<li id="t6"><strong>Converter:</strong> drop files on the island and choose the format.</li>
+<li id="t7"><strong>Claude Code and Antigravity:</strong> permission requests and questions, with the buttons right there.</li>
 </ul>
 <h2 id="s2">How to turn it on</h2>
-<p>The island is on from the start. Each feature has its own switch in Settings &gt; <strong>Dynamic Island</strong>.</p>
+<p id="t8">The island is on from the start. Each feature has its own switch in Settings &gt; <strong>Dynamic Island</strong>.</p>
 <figure class="foto"><img src="../../img/blog/config-ilha.webp" width="941" height="732" alt="Dockelo settings on the Dynamic Island page, with a switch for each feature" loading="lazy" decoding="async"><figcaption>Turn on only what makes sense for you.</figcaption></figure>
 <h2 id="s3">Step by step</h2>
 <ol class="passos">
-<li>Play some music and move the mouse over the island to open the player.</li>
-<li>Click a line of the lyrics and the song jumps to it.</li>
-<li>Write a task with a time, such as <code>Call tomorrow 9am</code>. At that time, the reminder drops from the island.</li>
-<li>Drag a file to the island and drop it on the format you want.</li>
-<li>Click the field at the bottom and start with <code>?</code> to search the web. With the <a href="local-ai.html">local AI</a> on, you can also ask it to create tasks and events.</li>
+<li id="t9">Play some music and move the mouse over the island to open the player.</li>
+<li id="t10">Click a line of the lyrics and the song jumps to it.</li>
+<li id="t11">Write a task with a time, such as <code>Call tomorrow 9am</code>. At that time, the reminder drops from the island.</li>
+<li id="t12">Drag a file to the island and drop it on the format you want.</li>
+<li id="t13">Click the field at the bottom and start with <code>?</code> to search the web. With the <a href="local-ai.html">local AI</a> on, you can also ask it to create tasks and events.</li>
 </ol>
 <h2 id="s4">Shortcuts</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Mouse over the island</th><td>Opens it</td></tr><tr><th scope="row">Click a line of the lyrics</th><td>Jumps to that part of the song</td></tr><tr><th scope="row">Drag files to the island</th><td>Opens the converter</td></tr><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span> in the field</th><td>Sends the request</td></tr><tr><th scope="row"><code>?</code> at the start of a request</th><td>Searches the web</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span> in the field</th><td>Switches between Auto, local AI and Claude</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span> in the field</th><td>Stops the answer or clears the text</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr id="t14"><th scope="row">Mouse over the island</th><td>Opens it</td></tr><tr id="t15"><th scope="row">Click a line of the lyrics</th><td>Jumps to that part of the song</td></tr><tr id="t16"><th scope="row">Drag files to the island</th><td>Opens the converter</td></tr><tr id="t17"><th scope="row"><span class="tec"><kbd>Enter</kbd></span> in the field</th><td>Sends the request</td></tr><tr id="t18"><th scope="row"><code>?</code> at the start of a request</th><td>Searches the web</td></tr><tr id="t19"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span> in the field</th><td>Switches between Auto, local AI and Claude</td></tr><tr id="t20"><th scope="row"><span class="tec"><kbd>Esc</kbd></span> in the field</th><td>Stops the answer or clears the text</td></tr></tbody></table></div>
 <h2 id="s5">Change the look</h2>
-<p>In <strong>Appearance</strong> &gt; <strong>Dynamic Island</strong>, choose the <strong>Shape</strong> (<strong>Notch</strong>, attached to the top, or <strong>Pill</strong>, floating), Liquid Glass, widths and corners.</p>
+<p id="t21">In <strong>Appearance</strong> &gt; <strong>Dynamic Island</strong>, choose the <strong>Shape</strong> (<strong>Notch</strong>, attached to the top, or <strong>Pill</strong>, floating), Liquid Glass, widths and corners.</p>
 <h2 id="s6">Good to know</h2>
 <ul class="lista">
-<li><strong>Mini island always visible</strong> keeps a small pill when nothing is playing. With it off, the island disappears.</li>
-<li>During games, the island moves to another screen. With a single screen, it disappears. <strong>Show on the game screen</strong> changes that.</li>
-<li>Requests from Claude Code and Antigravity are never approved on their own.</li>
-<li>Want to know what you can ask in the field? Read about the <a href="local-ai.html">local AI</a>.</li>
+<li id="t22"><strong>Mini island always visible</strong> keeps a small pill when nothing is playing. With it off, the island disappears.</li>
+<li id="t23">During games, the island moves to another screen. With a single screen, it disappears. <strong>Show on the game screen</strong> changes that.</li>
+<li id="t24">Requests from Claude Code and Antigravity are never approved on their own.</li>
+<li id="t25">Want to know what you can ask in the field? Read about the <a href="local-ai.html">local AI</a>.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Keep reading"><a rel="prev" href="control-center.html"><span>Previous</span>Control Center and notifications in one click</a><a rel="next" href="local-ai.html"><span>Next</span>Local AI: ask and Dockelo does it, offline</a></nav>

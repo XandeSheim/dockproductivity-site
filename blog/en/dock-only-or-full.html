@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dock-only-or-full.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dock-only-or-full.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dock only or Full: choose your display mode", "description": "In Dock only, the top bar goes away and the clock, tray and Control Center sit in the dock. In Full, the bar returns.", "image": "https://dockelo.app/img/blog/capa-exibicao.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://dockelo.app/blog/en/dock-only-or-full.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/en/"}, {"@type": "ListItem", "position": 2, "name": "Dock only or Full: choose your display mode", "item": "https://dockelo.app/blog/en/dock-only-or-full.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Where you are"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">The essentials</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=a487f3a1" data-t="{&quot;um&quot;: &quot;1 result&quot;, &quot;n&quot;: &quot;{n} results&quot;, &quot;nada&quot;: &quot;Nothing found for&quot;, &quot;tente&quot;: &quot;Try other words or see these articles:&quot;, &quot;grupo&quot;: &quot;Ask in the Telegram group&quot;, &quot;erro&quot;: &quot;Search did not load. Check your connection and try again.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Search: hide the top bar" aria-label="Search the blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Clear search" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Dock only or Full: choose your display mode</h1>
   <p class="lead">Want the top of the screen clear? One click removes the bar and moves the essentials to the dock. Another click brings it all back.</p>
   <p class="miudo">2 min read · checked on version 2.2.0</p>
@@ -62,30 +66,30 @@
 <div class="destaque"><p>Part of version 2.2.0. You can see your app version in Settings &gt; <strong>General</strong> &gt; <strong>About</strong>. The update on the Microsoft Store is still on its way.</p></div>
 <h2 id="s1">What it does</h2>
 <ul class="lista">
-<li><strong><strong>Dock only</strong>:</strong> the top bar goes away. The clock moves to the center of the dock. Notifications, the tray and the Control Center sit next to the Recycle Bin.</li>
-<li><strong><strong>Full</strong>:</strong> the top bar comes back with those items, and they leave the dock.</li>
-<li>Your pinned apps stay the same in both modes, and the <a href="dynamic-island.html">Dynamic Island</a> stays at the top of the screen.</li>
+<li id="t1"><strong><strong>Dock only</strong>:</strong> the top bar goes away. The clock moves to the center of the dock. Notifications, the tray and the Control Center sit next to the Recycle Bin.</li>
+<li id="t2"><strong><strong>Full</strong>:</strong> the top bar comes back with those items, and they leave the dock.</li>
+<li id="t3">Your pinned apps stay the same in both modes, and the <a href="dynamic-island.html">Dynamic Island</a> stays at the top of the screen.</li>
 </ul>
 <h2 id="s2">How to turn it on</h2>
-<p>Open Settings &gt; <strong>Appearance</strong> &gt; <strong>General</strong>. The choice is under <strong>Display mode</strong> and applies right away.</p>
+<p id="t4">Open Settings &gt; <strong>Appearance</strong> &gt; <strong>General</strong>. The choice is under <strong>Display mode</strong> and applies right away.</p>
 <figure class="foto"><img src="../../img/blog/config-exibicao.webp" width="941" height="623" alt="Dockelo settings on the General tab of Appearance, with the Dock only and Full modes" loading="lazy" decoding="async"><figcaption>Dock only or Full, on the General tab of Appearance.</figcaption></figure>
 <h2 id="s3">Step by step</h2>
 <ol class="passos">
-<li>In <strong>Show</strong>, click <strong>Dock only</strong>.</li>
-<li>For a different order, drag the clock, tray, notifications or Control Center to another place in the dock.</li>
-<li>To go back to the default layout, click <strong>Arrange</strong>.</li>
-<li>To get the bar back, click <strong>Full</strong>.</li>
+<li id="t5">In <strong>Show</strong>, click <strong>Dock only</strong>.</li>
+<li id="t6">For a different order, drag the clock, tray, notifications or Control Center to another place in the dock.</li>
+<li id="t7">To go back to the default layout, click <strong>Arrange</strong>.</li>
+<li id="t8">To get the bar back, click <strong>Full</strong>.</li>
 </ol>
 <h2 id="s4">It remembers your layout</h2>
-<p>If you move those items in <strong>Dock only</strong> and then switch to <strong>Full</strong>, their places are saved. When you go back to <strong>Dock only</strong>, each one returns to where you left it.</p>
+<p id="t9">If you move those items in <strong>Dock only</strong> and then switch to <strong>Full</strong>, their places are saved. When you go back to <strong>Dock only</strong>, each one returns to where you left it.</p>
 <h2 id="s5">Shortcuts</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Click the dock clock</th><td>Opens the calendar</td></tr><tr><th scope="row">Click the dock tray</th><td>Shows the system icons</td></tr><tr><th scope="row">Click the Control Center</th><td>Opens the Control Center</td></tr><tr><th scope="row">Drag an item</th><td>Changes its place in the dock</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr id="t10"><th scope="row">Click the dock clock</th><td>Opens the calendar</td></tr><tr id="t11"><th scope="row">Click the dock tray</th><td>Shows the system icons</td></tr><tr id="t12"><th scope="row">Click the Control Center</th><td>Opens the Control Center</td></tr><tr id="t13"><th scope="row">Drag an item</th><td>Changes its place in the dock</td></tr></tbody></table></div>
 <h2 id="s6">Good to know</h2>
 <ul class="lista">
-<li>The <strong>Arrange</strong> button only shows in <strong>Dock only</strong> mode.</li>
-<li>If you turn the bar on and keep some of these items in the dock, neither mode is selected. That is your own mix, and it keeps working.</li>
-<li>Modules that only exist in the <a href="top-bar.html">top bar</a>, such as the virtual desktops, go away with it.</li>
-<li>You can change how the clock looks too: see the <a href="dock-clock.html">11 faces of the dock clock</a>.</li>
+<li id="t14">The <strong>Arrange</strong> button only shows in <strong>Dock only</strong> mode.</li>
+<li id="t15">If you turn the bar on and keep some of these items in the dock, neither mode is selected. That is your own mix, and it keeps working.</li>
+<li id="t16">Modules that only exist in the <a href="top-bar.html">top bar</a>, such as the virtual desktops, go away with it.</li>
+<li id="t17">You can change how the clock looks too: see the <a href="dock-clock.html">11 faces of the dock clock</a>.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Keep reading"><a rel="prev" href="dock.html"><span>Previous</span>The Dockelo dock: one place for all your apps</a><a rel="next" href="dock-clock.html"><span>Next</span>The dock clock: 11 faces to choose from</a></nav>

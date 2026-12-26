@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/top-bar.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/top-bar.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Barra superior: reloj, clima y PC de un vistazo", "description": "Arma la barra de menús de Dockelo con reloj, clima, CPU, volumen, bandeja y más, y elige el lugar de cada módulo.", "image": "https://dockelo.app/img/blog/capa-barra.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/barra-superior.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "Barra superior: reloj, clima y PC de un vistazo", "item": "https://dockelo.app/blog/es/barra-superior.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#topo">Arriba en la pantalla</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Barra superior: reloj, clima y PC de un vistazo</h1>
   <p class="lead">La barra superior está hecha de módulos. Activa solo los que usas y pon cada uno a la izquierda, en el centro o a la derecha.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,33 +65,33 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li><strong>Reloj</strong>: hora y fecha. El clic abre el calendario, los eventos y las notificaciones.</li>
-<li><strong>CPU y RAM</strong>: uso del PC. El clic abre el panel <strong>Rendimiento</strong>, con procesador, memoria, tarjeta gráfica y temperaturas.</li>
-<li><strong>Clima</strong>: temperatura actual, próximas horas y 7 días.</li>
-<li><strong>Escritorios</strong>: un punto por cada escritorio virtual de Windows.</li>
-<li><strong>Atajos de la app</strong>: el nombre de la app en uso y sus botones más útiles. En Chrome, por ejemplo, Favoritos, Descargas e Historial.</li>
-<li><strong>Volume</strong>, <strong>Wi‑Fi</strong>, <strong>Batería</strong>, <strong>Actualizaciones</strong> y <strong>Accesorios conectados</strong>, con espacio libre y <strong>Expulsar</strong> para memorias USB.</li>
-<li><strong>Uso de Claude</strong>, <strong>Uso de Codex</strong> y <strong>Uso de Antigravity</strong>: cuánto del límite del plan ya se usó.</li>
+<li id="t1"><strong>Reloj</strong>: hora y fecha. El clic abre el calendario, los eventos y las notificaciones.</li>
+<li id="t2"><strong>CPU y RAM</strong>: uso del PC. El clic abre el panel <strong>Rendimiento</strong>, con procesador, memoria, tarjeta gráfica y temperaturas.</li>
+<li id="t3"><strong>Clima</strong>: temperatura actual, próximas horas y 7 días.</li>
+<li id="t4"><strong>Escritorios</strong>: un punto por cada escritorio virtual de Windows.</li>
+<li id="t5"><strong>Atajos de la app</strong>: el nombre de la app en uso y sus botones más útiles. En Chrome, por ejemplo, Favoritos, Descargas e Historial.</li>
+<li id="t6"><strong>Volume</strong>, <strong>Wi‑Fi</strong>, <strong>Batería</strong>, <strong>Actualizaciones</strong> y <strong>Accesorios conectados</strong>, con espacio libre y <strong>Expulsar</strong> para memorias USB.</li>
+<li id="t7"><strong>Uso de Claude</strong>, <strong>Uso de Codex</strong> y <strong>Uso de Antigravity</strong>: cuánto del límite del plan ya se usó.</li>
 </ul>
 <figure class="foto"><img src="../../img/blog/clima.webp" width="860" height="690" alt="Panel del clima abierto con la temperatura, las próximas horas y el pronóstico de 7 días" loading="lazy" decoding="async"><figcaption>El clic en el clima abre las próximas horas y la semana.</figcaption></figure>
 <h2 id="s2">Cómo activarlo</h2>
-<p>La barra ya viene activada en todos los monitores. Los ajustes están en Configuración &gt; <strong>Barra superior</strong>.</p>
+<p id="t8">La barra ya viene activada en todos los monitores. Los ajustes están en Configuración &gt; <strong>Barra superior</strong>.</p>
 <figure class="foto"><img src="../../img/blog/config-barra.webp" width="941" height="732" alt="Configuración de Dockelo en la sección Barra superior, con la lista de módulos y el lugar de cada uno" loading="lazy" decoding="async"><figcaption>Cada módulo tiene lado, orden y un interruptor.</figcaption></figure>
 <h2 id="s3">Paso a paso</h2>
 <ol class="passos">
-<li>Abre <strong>Barra superior</strong> en la Configuración.</li>
-<li>Activa los módulos que quieres ver y desactiva los demás.</li>
-<li>En cada uno, elige <strong>Izquierda</strong>, <strong>Centro</strong> o <strong>Derecha</strong>. Las flechas cambian el orden.</li>
-<li>Ajusta el reloj: <strong>Reloj de 24 horas</strong>, <strong>Mostrar segundos</strong> y <strong>Mostrar la fecha</strong>.</li>
-<li>Para quitar la barra de en medio, activa <strong>Ocultar automáticamente</strong>.</li>
+<li id="t9">Abre <strong>Barra superior</strong> en la Configuración.</li>
+<li id="t10">Activa los módulos que quieres ver y desactiva los demás.</li>
+<li id="t11">En cada uno, elige <strong>Izquierda</strong>, <strong>Centro</strong> o <strong>Derecha</strong>. Las flechas cambian el orden.</li>
+<li id="t12">Ajusta el reloj: <strong>Reloj de 24 horas</strong>, <strong>Mostrar segundos</strong> y <strong>Mostrar la fecha</strong>.</li>
+<li id="t13">Para quitar la barra de en medio, activa <strong>Ocultar automáticamente</strong>.</li>
 </ol>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row">Rueda del ratón en Volumen o en el Centro de control</th><td>Sube o baja el volumen</td></tr><tr><th scope="row">Rueda del ratón en los escritorios</th><td>Pasa al escritorio anterior o al siguiente</td></tr><tr><th scope="row">Clic en un punto de los escritorios</th><td>Va a ese escritorio</td></tr><tr><th scope="row">Clic en la esquina derecha de la barra</th><td>Muestra el escritorio; otro clic trae las ventanas de vuelta</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t14"><th scope="row">Rueda del ratón en Volumen o en el Centro de control</th><td>Sube o baja el volumen</td></tr><tr id="t15"><th scope="row">Rueda del ratón en los escritorios</th><td>Pasa al escritorio anterior o al siguiente</td></tr><tr id="t16"><th scope="row">Clic en un punto de los escritorios</th><td>Va a ese escritorio</td></tr><tr id="t17"><th scope="row">Clic en la esquina derecha de la barra</th><td>Muestra el escritorio; otro clic trae las ventanas de vuelta</td></tr></tbody></table></div>
 <h2 id="s5">Conviene saber</h2>
 <ul class="lista">
-<li>Los colores, el vidrio y los tamaños están en <strong>Apariencia</strong> &gt; <strong>Barra superior</strong>. Con <strong>Fondo del color de la ventana maximizada</strong>, la barra toma el color de la app.</li>
-<li>Cuando falta espacio, los iconos de la <a href="bandeja.html">bandeja</a> se recogen solos en la flecha.</li>
-<li>La temperatura depende del hardware. Lo que el PC no informa aparece con un guion.</li>
+<li id="t18">Los colores, el vidrio y los tamaños están en <strong>Apariencia</strong> &gt; <strong>Barra superior</strong>. Con <strong>Fondo del color de la ventana maximizada</strong>, la barra toma el color de la app.</li>
+<li id="t19">Cuando falta espacio, los iconos de la <a href="bandeja.html">bandeja</a> se recogen solos en la flecha.</li>
+<li id="t20">La temperatura depende del hardware. Lo que el PC no informa aparece con un guion.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="ventanas-en-mosaico.html"><span>Anterior</span>Tails: ventanas lado a lado, sin arrastrar</a><a rel="next" href="bandeja.html"><span>Siguiente</span>Bandeja: los iconos del sistema, sin desorden</a></nav>

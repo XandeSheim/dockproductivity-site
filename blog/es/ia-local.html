@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/local-ai.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/local-ai.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "IA local: pide y Dockelo lo hace, sin internet", "description": "Crea tareas, eventos y recordatorios escribiendo en la isla. La IA local funciona en tu PC, sin cuenta.", "image": "https://dockelo.app/img/blog/capa-ia.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "es", "mainEntityOfPage": "https://dockelo.app/blog/es/ia-local.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/es/"}, {"@type": "ListItem", "position": 2, "name": "IA local: pide y Dockelo lo hace, sin internet", "item": "https://dockelo.app/blog/es/ia-local.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Dónde estás"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#topo">Arriba en la pantalla</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=dd058adb" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;No se encontró nada para&quot;, &quot;tente&quot;: &quot;Prueba con otras palabras o mira estos artículos:&quot;, &quot;grupo&quot;: &quot;Preguntar en el grupo de Telegram&quot;, &quot;erro&quot;: &quot;La búsqueda no se cargó. Revisa la conexión e inténtalo de nuevo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar la barra superior" aria-label="Buscar en el blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Borrar la búsqueda" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>IA local: pide y Dockelo lo hace, sin internet</h1>
   <p class="lead">Con la IA local activada, el campo de la isla entiende peticiones escritas como hablas y responde preguntas sencillas, sin salir de tu PC.</p>
   <p class="miudo">Lectura de 2 min · comprobado en la versión 2.1.13</p>
@@ -61,37 +65,37 @@
 <div class="texto">
 <h2 id="s1">Qué hace</h2>
 <ul class="lista">
-<li>Crea tareas, eventos, notas, tarjetas del tablero y recordatorios.</li>
-<li>Completa, cambia de fecha y borra según lo que quieres decir, sin comandos fijos.</li>
-<li>Responde sobre tu agenda, tus tareas y el clima.</li>
-<li>Inicia, pausa y reinicia el Pomodoro.</li>
-<li>Con la IA local, responde preguntas sencillas sin internet.</li>
+<li id="t1">Crea tareas, eventos, notas, tarjetas del tablero y recordatorios.</li>
+<li id="t2">Completa, cambia de fecha y borra según lo que quieres decir, sin comandos fijos.</li>
+<li id="t3">Responde sobre tu agenda, tus tareas y el clima.</li>
+<li id="t4">Inicia, pausa y reinicia el Pomodoro.</li>
+<li id="t5">Con la IA local, responde preguntas sencillas sin internet.</li>
 </ul>
 <h2 id="s2">Cómo activarlo</h2>
-<p>El campo de la isla ya viene activado. Sin IA solo entiende peticiones en portugués, así que en español activa la IA local:</p>
+<p id="t6">El campo de la isla ya viene activado. Sin IA solo entiende peticiones en portugués, así que en español activa la IA local:</p>
 <ol class="passos">
-<li>Abre Configuración &gt; <strong>IA local</strong>.</li>
-<li>Activa <strong>Activar IA local (Qwen 3.5)</strong>. El modelo se descarga una sola vez, unos 1,3 GB.</li>
-<li>Espera a que <strong>Estado</strong> indique que está lista.</li>
+<li id="t7">Abre Configuración &gt; <strong>IA local</strong>.</li>
+<li id="t8">Activa <strong>Activar IA local (Qwen 3.5)</strong>. El modelo se descarga una sola vez, unos 1,3 GB.</li>
+<li id="t9">Espera a que <strong>Estado</strong> indique que está lista.</li>
 </ol>
 <figure class="foto"><img src="../../img/blog/config-ia.webp" width="941" height="732" alt="Configuración de Dockelo en la sección IA local, con el modelo sin conexión y el asistente en la isla" loading="lazy" decoding="async"><figcaption>La sección IA local.</figcaption></figure>
 <h2 id="s3">Ejemplos de peticiones</h2>
-<p>Con la IA local o Claude Code activados, escribe como hablas:</p>
+<p id="t10">Con la IA local o Claude Code activados, escribe como hablas:</p>
 <ul class="lista">
-<li><code>crea una tarea para pagar la luz mañana</code></li>
-<li><code>agenda una reunión el viernes a las 10</code></li>
-<li><code>recuérdame llamar al cliente mañana a las 9</code></li>
-<li><code>¿qué tengo hoy?</code></li>
-<li><code>pasa el dentista al lunes a las 15</code></li>
+<li id="t11"><code>crea una tarea para pagar la luz mañana</code></li>
+<li id="t12"><code>agenda una reunión el viernes a las 10</code></li>
+<li id="t13"><code>recuérdame llamar al cliente mañana a las 9</code></li>
+<li id="t14"><code>¿qué tengo hoy?</code></li>
+<li id="t15"><code>pasa el dentista al lunes a las 15</code></li>
 </ul>
 <h2 id="s4">Atajos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>Envía la petición</td></tr><tr><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>Cambia entre Auto, IA local y Claude</td></tr><tr><th scope="row"><code>?</code> y lo que buscas</th><td>Busca en la web</td></tr><tr><th scope="row"><code>/local</code> y la pregunta</th><td>Usa la IA local en esa pregunta</td></tr><tr><th scope="row"><code>/claude</code> y la pregunta</th><td>Usa Claude Code en esa pregunta</td></tr><tr><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>C</kbd></span> con el campo vacío</th><td>Copia la última respuesta</td></tr><tr><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Detiene la respuesta, borra el texto y cierra la conversación</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atajo o gesto</th><th scope="col">Qué hace</th></tr></thead><tbody><tr id="t16"><th scope="row"><span class="tec"><kbd>Enter</kbd></span></th><td>Envía la petición</td></tr><tr id="t17"><th scope="row"><span class="tec"><kbd>↑</kbd></span> <span class="tec"><kbd>↓</kbd></span></th><td>Cambia entre Auto, IA local y Claude</td></tr><tr id="t18"><th scope="row"><code>?</code> y lo que buscas</th><td>Busca en la web</td></tr><tr id="t19"><th scope="row"><code>/local</code> y la pregunta</th><td>Usa la IA local en esa pregunta</td></tr><tr id="t20"><th scope="row"><code>/claude</code> y la pregunta</th><td>Usa Claude Code en esa pregunta</td></tr><tr id="t21"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>C</kbd></span> con el campo vacío</th><td>Copia la última respuesta</td></tr><tr id="t22"><th scope="row"><span class="tec"><kbd>Esc</kbd></span></th><td>Detiene la respuesta, borra el texto y cierra la conversación</td></tr></tbody></table></div>
 <h2 id="s5">Conviene saber</h2>
 <ul class="lista">
-<li>Si usas Ollama o LM Studio, Dockelo los encuentra solo.</li>
-<li>Claude solo entra si tienes Claude Code instalado y eliges Claude o Auto.</li>
-<li>La IA local se apaga sola tras 10 minutos sin uso y durante los juegos, para no ocupar memoria.</li>
-<li>En PCs más potentes hay un modelo mayor, de unos 2,7 GB, con mejores respuestas.</li>
+<li id="t23">Si usas Ollama o LM Studio, Dockelo los encuentra solo.</li>
+<li id="t24">Claude solo entra si tienes Claude Code instalado y eliges Claude o Auto.</li>
+<li id="t25">La IA local se apaga sola tras 10 minutos sin uso y durante los juegos, para no ocupar memoria.</li>
+<li id="t26">En PCs más potentes hay un modelo mayor, de unos 2,7 GB, con mejores respuestas.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Sigue leyendo"><a rel="prev" href="isla-dinamica.html"><span>Anterior</span>Isla dinámica: música, avisos e IA en lo alto</a><a rel="next" href="widgets.html"><span>Siguiente</span>Widgets en el escritorio de Windows</a></nav>

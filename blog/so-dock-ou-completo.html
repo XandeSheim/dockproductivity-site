@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dock-only-or-full.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dock-only-or-full.html">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="../style.css?v=11">
+<link rel="stylesheet" href="../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../site.js?v=4" defer></script>
+<script src="../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Só dock ou Completo: escolha o modo de exibição", "description": "No modo Só dock, a barra do topo sai e o relógio, a bandeja e a Central ficam no dock. No Completo, a barra volta.", "image": "https://dockelo.app/img/blog/capa-exibicao.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dockelo.app/blog/so-dock-ou-completo.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/"}, {"@type": "ListItem", "position": 2, "name": "Só dock ou Completo: escolha o modo de exibição", "item": "https://dockelo.app/blog/so-dock-ou-completo.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Onde você está"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">O essencial</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=5607b52f" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;Nada encontrado para&quot;, &quot;tente&quot;: &quot;Tente outras palavras ou veja estas matérias:&quot;, &quot;grupo&quot;: &quot;Perguntar no grupo do Telegram&quot;, &quot;erro&quot;: &quot;A busca não carregou. Confira a internet e tente de novo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar a barra do topo" aria-label="Buscar no blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Limpar a busca" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Só dock ou Completo: escolha o modo de exibição</h1>
   <p class="lead">Prefere o topo da tela livre? Um clique tira a barra e leva o essencial para o dock. Outro clique traz tudo de volta.</p>
   <p class="miudo">Leitura de 2 min · conferido na versão 2.2.0</p>
@@ -62,30 +66,30 @@
 <div class="destaque"><p>Faz parte da versão 2.2.0. A versão do seu app aparece em Configurações &gt; <strong>Geral</strong> &gt; <strong>Sobre</strong>. A atualização na Microsoft Store ainda está a caminho.</p></div>
 <h2 id="s1">O que faz</h2>
 <ul class="lista">
-<li><strong><strong>Só dock</strong>:</strong> a barra do topo sai. O relógio vai para o centro do dock. Notificações, bandeja e Central de Controle ficam ao lado da Lixeira.</li>
-<li><strong><strong>Completo</strong>:</strong> a barra do topo volta com esses itens, e eles saem do dock.</li>
-<li>Os apps fixados continuam os mesmos nos dois modos, e a <a href="ilha-dinamica.html">ilha dinâmica</a> segue no alto da tela.</li>
+<li id="t1"><strong><strong>Só dock</strong>:</strong> a barra do topo sai. O relógio vai para o centro do dock. Notificações, bandeja e Central de Controle ficam ao lado da Lixeira.</li>
+<li id="t2"><strong><strong>Completo</strong>:</strong> a barra do topo volta com esses itens, e eles saem do dock.</li>
+<li id="t3">Os apps fixados continuam os mesmos nos dois modos, e a <a href="ilha-dinamica.html">ilha dinâmica</a> segue no alto da tela.</li>
 </ul>
 <h2 id="s2">Como ligar</h2>
-<p>Abra Configurações &gt; <strong>Aparência</strong> &gt; <strong>Geral</strong>. A escolha fica em <strong>Modo de exibição</strong> e vale na hora.</p>
+<p id="t4">Abra Configurações &gt; <strong>Aparência</strong> &gt; <strong>Geral</strong>. A escolha fica em <strong>Modo de exibição</strong> e vale na hora.</p>
 <figure class="foto"><img src="../img/blog/config-exibicao.webp" width="941" height="623" alt="Configurações do Dockelo na aba Geral da Aparência, com os modos Só dock e Completo" loading="lazy" decoding="async"><figcaption>Só dock ou Completo, na aba Geral da Aparência.</figcaption></figure>
 <h2 id="s3">Passo a passo</h2>
 <ol class="passos">
-<li>Em <strong>Mostrar</strong>, clique em <strong>Só dock</strong>.</li>
-<li>Se quiser outra ordem, arraste o relógio, a bandeja, as notificações ou a Central para outro lugar do dock.</li>
-<li>Para voltar à posição padrão, clique em <strong>Arrumar</strong>.</li>
-<li>Para ter a barra de volta, clique em <strong>Completo</strong>.</li>
+<li id="t5">Em <strong>Mostrar</strong>, clique em <strong>Só dock</strong>.</li>
+<li id="t6">Se quiser outra ordem, arraste o relógio, a bandeja, as notificações ou a Central para outro lugar do dock.</li>
+<li id="t7">Para voltar à posição padrão, clique em <strong>Arrumar</strong>.</li>
+<li id="t8">Para ter a barra de volta, clique em <strong>Completo</strong>.</li>
 </ol>
 <h2 id="s4">Ele lembra a sua arrumação</h2>
-<p>Se você mudar os itens de lugar no <strong>Só dock</strong> e passar para o <strong>Completo</strong>, a posição fica guardada. Quando voltar ao <strong>Só dock</strong>, cada um retorna para onde você deixou.</p>
+<p id="t9">Se você mudar os itens de lugar no <strong>Só dock</strong> e passar para o <strong>Completo</strong>, a posição fica guardada. Quando voltar ao <strong>Só dock</strong>, cada um retorna para onde você deixou.</p>
 <h2 id="s5">Atalhos</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atalho ou gesto</th><th scope="col">O que faz</th></tr></thead><tbody><tr><th scope="row">Clique no relógio do dock</th><td>Abre o calendário</td></tr><tr><th scope="row">Clique na bandeja do dock</th><td>Mostra os ícones do sistema</td></tr><tr><th scope="row">Clique na Central</th><td>Abre a Central de Controle</td></tr><tr><th scope="row">Arrastar um item</th><td>Muda a posição dele no dock</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Atalho ou gesto</th><th scope="col">O que faz</th></tr></thead><tbody><tr id="t10"><th scope="row">Clique no relógio do dock</th><td>Abre o calendário</td></tr><tr id="t11"><th scope="row">Clique na bandeja do dock</th><td>Mostra os ícones do sistema</td></tr><tr id="t12"><th scope="row">Clique na Central</th><td>Abre a Central de Controle</td></tr><tr id="t13"><th scope="row">Arrastar um item</th><td>Muda a posição dele no dock</td></tr></tbody></table></div>
 <h2 id="s6">Vale saber</h2>
 <ul class="lista">
-<li>O botão <strong>Arrumar</strong> só aparece no modo <strong>Só dock</strong>.</li>
-<li>Se você ligar a barra e deixar alguns desses itens no dock, nenhum dos dois modos fica marcado. É a sua própria mistura, e ela continua valendo.</li>
-<li>Os módulos que só existem na <a href="barra-do-topo.html">barra do topo</a>, como as áreas de trabalho, saem junto com ela.</li>
-<li>O visual do relógio também muda: veja os <a href="relogio-do-dock.html">11 mostradores do relógio do dock</a>.</li>
+<li id="t14">O botão <strong>Arrumar</strong> só aparece no modo <strong>Só dock</strong>.</li>
+<li id="t15">Se você ligar a barra e deixar alguns desses itens no dock, nenhum dos dois modos fica marcado. É a sua própria mistura, e ela continua valendo.</li>
+<li id="t16">Os módulos que só existem na <a href="barra-do-topo.html">barra do topo</a>, como as áreas de trabalho, saem junto com ela.</li>
+<li id="t17">O visual do relógio também muda: veja os <a href="relogio-do-dock.html">11 mostradores do relógio do dock</a>.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Continue lendo"><a rel="prev" href="dock.html"><span>Anterior</span>O dock do Dockelo: um lugar só para seus apps</a><a rel="next" href="relogio-do-dock.html"><span>Próxima</span>Relógio do dock: 11 mostradores para escolher</a></nav>

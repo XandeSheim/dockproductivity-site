@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/color-themes.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/color-themes.html">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="../style.css?v=11">
+<link rel="stylesheet" href="../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../site.js?v=4" defer></script>
+<script src="../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Temas de cor: o dock, a ilha e os widgets na sua cor", "description": "Pinte os ícones, o dock, a barra do topo, a ilha e os widgets com uma cor só ou cada parte com a sua. Veja como.", "image": "https://dockelo.app/img/blog/capa-cores.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dockelo.app/blog/temas-de-cor.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/"}, {"@type": "ListItem", "position": 2, "name": "Temas de cor: o dock, a ilha e os widgets na sua cor", "item": "https://dockelo.app/blog/temas-de-cor.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="Onde você está"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#mesa">Área de trabalho</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=5607b52f" data-t="{&quot;um&quot;: &quot;1 resultado&quot;, &quot;n&quot;: &quot;{n} resultados&quot;, &quot;nada&quot;: &quot;Nada encontrado para&quot;, &quot;tente&quot;: &quot;Tente outras palavras ou veja estas matérias:&quot;, &quot;grupo&quot;: &quot;Perguntar no grupo do Telegram&quot;, &quot;erro&quot;: &quot;A busca não carregou. Confira a internet e tente de novo.&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="Buscar: ocultar a barra do topo" aria-label="Buscar no blog" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="Limpar a busca" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>Temas de cor: o dock, a ilha e os widgets na sua cor</h1>
   <p class="lead">Escolha uma cor e o Dockelo inteiro acompanha. Ou pinte cada parte de um jeito, até um widget por vez.</p>
   <p class="miudo">Leitura de 2 min · conferido na versão 2.2.0</p>
@@ -62,42 +66,42 @@
 <div class="destaque"><p>Faz parte da versão 2.2.0. A versão do seu app aparece em Configurações &gt; <strong>Geral</strong> &gt; <strong>Sobre</strong>. A atualização na Microsoft Store ainda está a caminho.</p></div>
 <h2 id="s1">O que faz</h2>
 <ul class="lista">
-<li>Pinta cinco partes: os ícones do dock, o dock, a barra do topo, a ilha e os widgets.</li>
-<li>Usa a mesma cor em tudo ou uma cor para cada parte.</li>
-<li>Traz 8 cores prontas: <strong>Verde</strong>, <strong>Azul</strong>, <strong>Vermelho</strong>, <strong>Laranja</strong>, <strong>Amarelo</strong>, <strong>Rosa</strong>, <strong>Roxo</strong> e <strong>Grafite</strong>. O botão + abre a cor livre.</li>
-<li>Ajusta a força da cor em cada parte.</li>
-<li>Deixa cada widget com a própria cor de vidro.</li>
+<li id="t1">Pinta cinco partes: os ícones do dock, o dock, a barra do topo, a ilha e os widgets.</li>
+<li id="t2">Usa a mesma cor em tudo ou uma cor para cada parte.</li>
+<li id="t3">Traz 8 cores prontas: <strong>Verde</strong>, <strong>Azul</strong>, <strong>Vermelho</strong>, <strong>Laranja</strong>, <strong>Amarelo</strong>, <strong>Rosa</strong>, <strong>Roxo</strong> e <strong>Grafite</strong>. O botão + abre a cor livre.</li>
+<li id="t4">Ajusta a força da cor em cada parte.</li>
+<li id="t5">Deixa cada widget com a própria cor de vidro.</li>
 </ul>
 <h2 id="s2">Como ligar</h2>
-<p>Os temas vêm desligados: sem cor escolhida, tudo fica como sempre foi. Abra Configurações &gt; <strong>Aparência</strong> &gt; <strong>Cores</strong>.</p>
+<p id="t6">Os temas vêm desligados: sem cor escolhida, tudo fica como sempre foi. Abra Configurações &gt; <strong>Aparência</strong> &gt; <strong>Cores</strong>.</p>
 <figure class="foto"><img src="../img/blog/config-cores.webp" width="941" height="731" alt="Configurações do Dockelo na aba Cores da Aparência, com as cores prontas e as partes em que a cor vale" loading="lazy" decoding="async"><figcaption>A aba Cores: tudo de uma vez ou parte por parte.</figcaption></figure>
 <h2 id="s3">Uma cor em tudo</h2>
 <ol class="passos">
-<li>Abra <strong>Aparência</strong> &gt; <strong>Cores</strong>.</li>
-<li>Na linha <strong>Mesma cor em tudo</strong>, clique numa cor pronta ou no + para escolher a sua.</li>
-<li>Em <strong>Aplicar em</strong>, tire as partes que devem ficar de fora.</li>
-<li>Para voltar, clique em <strong>Original</strong>.</li>
+<li id="t7">Abra <strong>Aparência</strong> &gt; <strong>Cores</strong>.</li>
+<li id="t8">Na linha <strong>Mesma cor em tudo</strong>, clique numa cor pronta ou no + para escolher a sua.</li>
+<li id="t9">Em <strong>Aplicar em</strong>, tire as partes que devem ficar de fora.</li>
+<li id="t10">Para voltar, clique em <strong>Original</strong>.</li>
 </ol>
 <h2 id="s4">Uma cor em cada parte</h2>
 <ol class="passos">
-<li>Desça até a parte que quer mudar, como <strong>Ícones do dock</strong> ou <strong>Ilha dinâmica</strong>.</li>
-<li>Escolha a cor daquela parte.</li>
-<li>Ajuste a <strong>Intensidade da cor</strong>. Nos ícones, uma força menor ajuda a reconhecer cada app.</li>
+<li id="t11">Desça até a parte que quer mudar, como <strong>Ícones do dock</strong> ou <strong>Ilha dinâmica</strong>.</li>
+<li id="t12">Escolha a cor daquela parte.</li>
+<li id="t13">Ajuste a <strong>Intensidade da cor</strong>. Nos ícones, uma força menor ajuda a reconhecer cada app.</li>
 </ol>
 <h2 id="s5">Um widget de cada cor</h2>
 <ol class="passos">
-<li>Ainda em <strong>Cores</strong>, procure <strong>Cada widget de uma cor</strong>.</li>
-<li>Escolha a cor na linha do widget. <strong>Padrão</strong> faz ele seguir a cor dos outros.</li>
+<li id="t14">Ainda em <strong>Cores</strong>, procure <strong>Cada widget de uma cor</strong>.</li>
+<li id="t15">Escolha a cor na linha do widget. <strong>Padrão</strong> faz ele seguir a cor dos outros.</li>
 </ol>
-<p>O mesmo ajuste aparece com o botão direito num widget, em <strong>Personalizar este widget…</strong>, na linha <strong>Cor do vidro</strong>.</p>
+<p id="t16">O mesmo ajuste aparece com o botão direito num widget, em <strong>Personalizar este widget…</strong>, na linha <strong>Cor do vidro</strong>.</p>
 <h2 id="s6">Vale saber</h2>
 <ul class="lista">
-<li>O ícone do Windows não muda de cor.</li>
-<li>Para deixar um app nas cores dele, clique com o botão direito no ícone e escolha <strong>Usar o ícone original</strong>.</li>
-<li>O dock com fundo <strong>Invisível</strong> ou <strong>Cute</strong> não mostra a cor do tema. Troque por um vidro ou por uma cor sólida.</li>
-<li>Fotos e Jogos não têm cor própria, para não mudar as imagens.</li>
-<li>Escolher uma cor em <strong>Mesma cor em tudo</strong> troca as cores que você deu a cada widget e ao relógio do dock. Para mantê-las, tire antes <strong>Widgets</strong> e <strong>Ícones</strong> de <strong>Aplicar em</strong>.</li>
-<li>O <a href="relogio-do-dock.html">relógio do dock</a> segue a cor dos ícones, a não ser que tenha uma cor própria.</li>
+<li id="t17">O ícone do Windows não muda de cor.</li>
+<li id="t18">Para deixar um app nas cores dele, clique com o botão direito no ícone e escolha <strong>Usar o ícone original</strong>.</li>
+<li id="t19">O dock com fundo <strong>Invisível</strong> ou <strong>Cute</strong> não mostra a cor do tema. Troque por um vidro ou por uma cor sólida.</li>
+<li id="t20">Fotos e Jogos não têm cor própria, para não mudar as imagens.</li>
+<li id="t21">Escolher uma cor em <strong>Mesma cor em tudo</strong> troca as cores que você deu a cada widget e ao relógio do dock. Para mantê-las, tire antes <strong>Widgets</strong> e <strong>Ícones</strong> de <strong>Aplicar em</strong>.</li>
+<li id="t22">O <a href="relogio-do-dock.html">relógio do dock</a> segue a cor dos ícones, a não ser que tenha uma cor própria.</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="Continue lendo"><a rel="prev" href="widgets.html"><span>Anterior</span>Widgets na área de trabalho do Windows</a><a rel="next" href="papel-de-parede-vivo.html"><span>Próxima</span>Papel de parede vivo: vídeo no fundo do Windows</a></nav>

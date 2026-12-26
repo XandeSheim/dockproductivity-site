@@ -23,9 +23,10 @@
 <link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/dock-only-or-full.html">
 <link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/dock-only-or-full.html">
 <link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="stylesheet" href="../../style.css?v=11">
+<link rel="stylesheet" href="../../style.css?v=12">
 <script>document.documentElement.className="js"</script>
 <script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "僅 Dock 或完整：選擇顯示模式", "description": "在僅 Dock 模式中，頂端列會隱藏，時鐘、系統匣與控制中心移到 Dock；在完整模式中，頂端列會回來。", "image": "https://dockelo.app/img/blog/capa-exibicao.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/dock-only-or-full.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "僅 Dock 或完整：選擇顯示模式", "item": "https://dockelo.app/blog/zh/dock-only-or-full.html"}]}]</script>
 </head>
 <body class="home pag-blog">
@@ -51,7 +52,10 @@
 <main>
 <article class="materia">
 <header class="mat-cab">
+  <div class="mat-topo">
   <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#essencial">基本功能</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=61472417" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
   <h1>僅 Dock 或完整：選擇顯示模式</h1>
   <p class="lead">想讓螢幕上方保持淨空？點一下就能移除頂端列，把常用項目移到 Dock。再點一下就全部恢復。</p>
   <p class="miudo">閱讀時間 2 分鐘 · 已於 2.2.0 版確認</p>
@@ -62,30 +66,30 @@
 <div class="destaque"><p>這是 2.2.0 版的功能。你可以在設定 &gt; <strong>一般</strong> &gt; <strong>關於</strong>查看應用程式版本。Microsoft Store 的更新仍在準備中。</p></div>
 <h2 id="s1">用途</h2>
 <ul class="lista">
-<li><strong><strong>僅 Dock</strong>：</strong> 頂端列會隱藏，時鐘移到 Dock 中央，通知、系統匣與控制中心位於資源回收筒旁。</li>
-<li><strong><strong>完整</strong>：</strong> 頂端列帶著這些項目回來，並從 Dock 移除它們。</li>
-<li>兩種模式的已釘選應用程式都相同，<a href="dynamic-island.html">動態島</a>也會繼續留在螢幕上方。</li>
+<li id="t1"><strong><strong>僅 Dock</strong>：</strong> 頂端列會隱藏，時鐘移到 Dock 中央，通知、系統匣與控制中心位於資源回收筒旁。</li>
+<li id="t2"><strong><strong>完整</strong>：</strong> 頂端列帶著這些項目回來，並從 Dock 移除它們。</li>
+<li id="t3">兩種模式的已釘選應用程式都相同，<a href="dynamic-island.html">動態島</a>也會繼續留在螢幕上方。</li>
 </ul>
 <h2 id="s2">如何開啟</h2>
-<p>打開設定 &gt; <strong>外觀</strong> &gt; <strong>一般</strong>。選項在<strong>顯示模式</strong>，選擇後立即生效。</p>
+<p id="t4">打開設定 &gt; <strong>外觀</strong> &gt; <strong>一般</strong>。選項在<strong>顯示模式</strong>，選擇後立即生效。</p>
 <figure class="foto"><img src="../../img/blog/config-exibicao.webp" width="941" height="623" alt="Dockelo 設定中外觀的一般分頁，顯示僅 Dock 與完整模式" loading="lazy" decoding="async"><figcaption>在外觀的一般分頁選擇僅 Dock 或完整。</figcaption></figure>
 <h2 id="s3">操作步驟</h2>
 <ol class="passos">
-<li>在<strong>顯示</strong>點選<strong>僅 Dock</strong>。</li>
-<li>想換順序時，把時鐘、系統匣、通知或控制中心拖到 Dock 的其他位置。</li>
-<li>想恢復預設位置，點選<strong>整理</strong>。</li>
-<li>想讓頂端列回來，點選<strong>完整</strong>。</li>
+<li id="t5">在<strong>顯示</strong>點選<strong>僅 Dock</strong>。</li>
+<li id="t6">想換順序時，把時鐘、系統匣、通知或控制中心拖到 Dock 的其他位置。</li>
+<li id="t7">想恢復預設位置，點選<strong>整理</strong>。</li>
+<li id="t8">想讓頂端列回來，點選<strong>完整</strong>。</li>
 </ol>
 <h2 id="s4">記得你的排列方式</h2>
-<p>在<strong>僅 Dock</strong>移動這些項目後，再切換到<strong>完整</strong>，位置會保留。回到<strong>僅 Dock</strong>時，每個項目都會回到你放的地方。</p>
+<p id="t9">在<strong>僅 Dock</strong>移動這些項目後，再切換到<strong>完整</strong>，位置會保留。回到<strong>僅 Dock</strong>時，每個項目都會回到你放的地方。</p>
 <h2 id="s5">快速鍵</h2>
-<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr><th scope="row">點選 Dock 時鐘</th><td>打開日曆</td></tr><tr><th scope="row">點選 Dock 系統匣</th><td>顯示系統圖示</td></tr><tr><th scope="row">點選控制中心</th><td>打開控制中心</td></tr><tr><th scope="row">拖曳項目</th><td>變更它在 Dock 的位置</td></tr></tbody></table></div>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t10"><th scope="row">點選 Dock 時鐘</th><td>打開日曆</td></tr><tr id="t11"><th scope="row">點選 Dock 系統匣</th><td>顯示系統圖示</td></tr><tr id="t12"><th scope="row">點選控制中心</th><td>打開控制中心</td></tr><tr id="t13"><th scope="row">拖曳項目</th><td>變更它在 Dock 的位置</td></tr></tbody></table></div>
 <h2 id="s6">小提醒</h2>
 <ul class="lista">
-<li><strong>整理</strong>按鈕只會在<strong>僅 Dock</strong>模式中出現。</li>
-<li>如果開啟頂端列，同時在 Dock 保留部分項目，兩種模式都不會被選取。這是你的自訂組合，會繼續保留。</li>
-<li>只存在於<a href="top-bar.html">頂端列</a>的模組，例如虛擬桌面，會隨頂端列一起隱藏。</li>
-<li>時鐘的外觀也能變更：請看 <a href="dock-clock.html">Dock 時鐘的 11 種錶面</a>。</li>
+<li id="t14"><strong>整理</strong>按鈕只會在<strong>僅 Dock</strong>模式中出現。</li>
+<li id="t15">如果開啟頂端列，同時在 Dock 保留部分項目，兩種模式都不會被選取。這是你的自訂組合，會繼續保留。</li>
+<li id="t16">只存在於<a href="top-bar.html">頂端列</a>的模組，例如虛擬桌面，會隨頂端列一起隱藏。</li>
+<li id="t17">時鐘的外觀也能變更：請看 <a href="dock-clock.html">Dock 時鐘的 11 種錶面</a>。</li>
 </ul>
 </div>
 <nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="dock.html"><span>上一篇</span>Dockelo 的 Dock：所有應用程式都在一個地方</a><a rel="next" href="dock-clock.html"><span>下一篇</span>Dock 時鐘：11 種錶面任你選</a></nav>
