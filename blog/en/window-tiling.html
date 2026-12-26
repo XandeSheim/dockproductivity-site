@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tails: windows side by side, no dragging | Dockelo</title>
+<meta name="description" content="Tails arranges the windows on each screen in tiles that never overlap. See the 8 layouts and every shortcut.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dockelo">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Tails: windows side by side, no dragging | Dockelo">
+<meta property="og:description" content="Tails arranges the windows on each screen in tiles that never overlap. See the 8 layouts and every shortcut.">
+<meta property="og:url" content="https://dockelo.app/blog/en/window-tiling.html">
+<meta property="og:image" content="https://dockelo.app/img/blog/capa-tails.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dockelo.app/blog/en/window-tiling.html">
+<link rel="alternate" hreflang="pt-BR" href="https://dockelo.app/blog/janelas-lado-a-lado.html">
+<link rel="alternate" hreflang="en" href="https://dockelo.app/blog/en/window-tiling.html">
+<link rel="alternate" hreflang="es" href="https://dockelo.app/blog/es/ventanas-en-mosaico.html">
+<link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/window-tiling.html">
+<link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/window-tiling.html">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>document.documentElement.className="js"</script>
+<script src="../../site.js?v=4" defer></script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Tails: windows side by side, no dragging", "description": "Tails arranges the windows on each screen in tiles that never overlap. See the 8 layouts and every shortcut.", "image": "https://dockelo.app/img/blog/capa-tails.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://dockelo.app/blog/en/window-tiling.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://dockelo.app/blog/en/"}, {"@type": "ListItem", "position": 2, "name": "Tails: windows side by side, no dragging", "item": "https://dockelo.app/blog/en/window-tiling.html"}]}]</script>
+</head>
+<body class="home pag-blog">
+
+<header class="topo" id="inicio">
+  <a class="marca" href="../../index.html?lang=en"><img src="../../icone.png" alt="" width="30" height="30">Dockelo</a>
+  <div class="topo-dir">
+    <select class="idioma" id="idioma" aria-label="Language"><option value="../../blog/janelas-lado-a-lado.html" data-l="pt" lang="pt-BR">Português</option><option value="../../blog/en/window-tiling.html" data-l="en" lang="en" selected>English</option><option value="../../blog/es/ventanas-en-mosaico.html" data-l="es" lang="es">Español</option><option value="../../blog/zh/window-tiling.html" data-l="zh" lang="zh-TW">中文</option></select>
+    <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Try it free</a>
+  </div>
+</header>
+
+<nav class="abas" aria-label="Sections">
+  <a href="../../index.html?lang=en">Home</a>
+  <a href="../../index.html?lang=en#recursos">Features</a>
+  <a href="../../index.html?lang=en#ilha">Island</a>
+  <a href="../../index.html?lang=en#widgets">Widgets</a>
+  <a href="../../index.html?lang=en#personalizar">Custom</a>
+  <a href="../../index.html?lang=en#perguntas">FAQ</a>
+  <a href="./" class="on">Blog</a>
+</nav>
+
+<main>
+<article class="materia">
+<header class="mat-cab">
+  <nav class="migalhas" aria-label="Where you are"><a href="./">Blog</a><span aria-hidden="true">/</span><a href="./#essencial">The essentials</a></nav>
+  <h1>Tails: windows side by side, no dragging</h1>
+  <p class="lead">Tails divides the screen among your open windows and redoes it when one opens, closes or is minimized. You move everything with the keyboard.</p>
+  <p class="miudo">2 min read · checked on version 2.1.13</p>
+</header>
+<figure class="foto"><img src="../../img/blog/config-tails.webp" width="941" height="732" alt="Dockelo settings on the Tails page, with the eight ways to arrange windows" fetchpriority="high"><figcaption>The eight layouts.</figcaption></figure>
+<nav class="indice" aria-label="In this article"><span>In this article</span><a href="#s1">What it does</a><a href="#s2">How to turn it on</a><a href="#s3">Step by step</a><a href="#s4">Shortcuts</a><a href="#s5">Good to know</a></nav>
+<div class="texto">
+<h2 id="s1">What it does</h2>
+<ul class="lista">
+<li>Puts the windows on each monitor in tiles, with none covering another.</li>
+<li>Has 8 layouts: <strong>Spiral</strong>, <strong>Columns</strong>, <strong>Rows</strong>, <strong>Vertical stack</strong>, <strong>Flipped stack</strong>, <strong>Horizontal stack</strong>, <strong>Ultrawide</strong> and <strong>Grid</strong>.</li>
+<li>When you turn it off, each window goes back to where it was.</li>
+</ul>
+<h2 id="s2">How to turn it on</h2>
+<p>It is off by default. Press <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span> or turn it on in Settings &gt; <strong>Tails</strong>.</p>
+<h2 id="s3">Step by step</h2>
+<ol class="passos">
+<li>Press <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span>. Your windows line up right away.</li>
+<li>Change the layout with <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd></span> until you find the best one for your monitor.</li>
+<li>Swap two windows by dragging one onto the other, even across monitors.</li>
+<li>Under <strong>Tails</strong>, adjust <strong>Main window size</strong> (30 to 70%), <strong>Gap between windows</strong> and <strong>Screen edge margin</strong>.</li>
+<li>With more than one monitor, choose where it works in <strong>Screens</strong>.</li>
+</ol>
+<h2 id="s4">Shortcuts</h2>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">Shortcut or gesture</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span></th><td><strong>Turn Tails on or off</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd></span></th><td><strong>Next layout</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd></span></th><td><strong>Make it the main window</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>H</kbd></span></th><td><strong>Go to the window on the left</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>J</kbd></span></th><td><strong>Go to the window below</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>K</kbd></span></th><td><strong>Go to the window above</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>L</kbd></span></th><td><strong>Go to the window on the right</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd></span></th><td><strong>Move the window left</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd></span></th><td><strong>Move the window down</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></span></th><td><strong>Move the window up</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd></span></th><td><strong>Move the window right</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>W</kbd></span></th><td><strong>Minimize the window</strong></td></tr><tr><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>Q</kbd></span></th><td><strong>Close the window</strong></td></tr></tbody></table></div>
+<h2 id="s5">Good to know</h2>
+<ul class="lista">
+<li>Every shortcut can change. Under <strong>Tails</strong>, click a shortcut and press the new combination. <span class="tec"><kbd>Esc</kbd></span> cancels and <span class="tec"><kbd>Backspace</kbd></span> removes it.</li>
+<li>With Tails off, only <span class="tec"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></span> stays reserved. The others remain free for your programs.</li>
+<li>During a game, nothing moves.</li>
+</ul>
+</div>
+<nav class="vizinhas" aria-label="Keep reading"><a rel="prev" href="launcher.html"><span>Previous</span>Launcher: open apps, find files and do the math</a><a rel="next" href="top-bar.html"><span>Next</span>Top bar: clock, weather and your PC at a glance</a></nav>
+</article>
+<section class="sec sec-blog"><h2 class="h2-menor">Read next</h2><div class="grade-blog"><a class="cartao " href="dock.html"><span class="cartao-img"><img src="../../img/blog/capa-dock.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>The Dockelo dock: one place for all your apps</h3><span class="cartao-p">Pin apps, add dividers, preview windows and choose how the dock shows up on Windows 10 and 11.</span></span></a><a class="cartao " href="shortcuts.html"><span class="cartao-img"><img src="../../img/blog/capa-atalhos.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>Every Dockelo shortcut in one place</h3><span class="cartao-p">The full list of Dockelo shortcuts: launcher, clipboard, translator, Tails, island, dock and top bar.</span></span></a><a class="cartao " href="game-mode.html"><span class="cartao-img"><img src="../../img/blog/capa-jogo.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>Game mode: Dockelo steps aside when you play</h3><span class="cartao-p">With a full-screen game, Dockelo hides the dock and uses as little as possible. See what it turns off and how to adjust it.</span></span></a></div></section>
+<section class="sec fim">
+  <img src="../../icone.png" alt="" width="84" height="84" class="fim-icone">
+  <h2 class="h2-menor">Try it on your PC.</h2>
+  <p class="lead">Dockelo has a 7-day free trial. After that, you buy it through the Microsoft Store itself.</p>
+  <div class="acoes"><a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Try it free on the Microsoft Store</a></div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="../../index.html?lang=en"><img src="../../icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="Footer">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a href="./">Blog</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram group</a>
+    </nav>
+  </div>
+  <nav class="idiomas" aria-label="This page in other languages"><a href="../../blog/janelas-lado-a-lado.html" lang="pt-BR">Português</a><a href="../../blog/en/window-tiling.html" lang="en" aria-current="page">English</a><a href="../../blog/es/ventanas-en-mosaico.html" lang="es">Español</a><a href="../../blog/zh/window-tiling.html" lang="zh-TW">中文</a></nav>
+  <p class="assina">Dockelo, by Alexandre Bett Solutions.</p>
+</footer>
+
+<script>
+(function(){var s=document.getElementById('idioma');if(!s)return;var a=s.value;
+s.addEventListener('change',function(){try{localStorage.setItem('dockelo-idioma',s.options[s.selectedIndex].getAttribute('data-l'))}catch(e){}location.href=s.value});
+addEventListener('pageshow',function(){s.value=a})})();
+</script>
+</body>
+</html>

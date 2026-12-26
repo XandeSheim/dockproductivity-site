@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遊戲模式：玩遊戲時 Dockelo 自動退到一旁 | Dockelo</title>
+<meta name="description" content="玩全螢幕遊戲時，Dockelo 會隱藏 Dock 並盡量減少資源用量。看看它會關閉什麼，以及如何調整。">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dockelo">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="遊戲模式：玩遊戲時 Dockelo 自動退到一旁 | Dockelo">
+<meta property="og:description" content="玩全螢幕遊戲時，Dockelo 會隱藏 Dock 並盡量減少資源用量。看看它會關閉什麼，以及如何調整。">
+<meta property="og:url" content="https://dockelo.app/blog/zh/game-mode.html">
+<meta property="og:image" content="https://dockelo.app/img/blog/capa-jogo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dockelo.app/blog/zh/game-mode.html">
+<link rel="alternate" hreflang="pt-BR" href="https://dockelo.app/blog/modo-jogo.html">
+<link rel="alternate" hreflang="en" href="https://dockelo.app/blog/en/game-mode.html">
+<link rel="alternate" hreflang="es" href="https://dockelo.app/blog/es/modo-juego.html">
+<link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/game-mode.html">
+<link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/game-mode.html">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<link rel="stylesheet" href="../../style.css?v=11">
+<script>document.documentElement.className="js"</script>
+<script src="../../site.js?v=4" defer></script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "遊戲模式：玩遊戲時 Dockelo 自動退到一旁", "description": "玩全螢幕遊戲時，Dockelo 會隱藏 Dock 並盡量減少資源用量。看看它會關閉什麼，以及如何調整。", "image": "https://dockelo.app/img/blog/capa-jogo.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/game-mode.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "遊戲模式：玩遊戲時 Dockelo 自動退到一旁", "item": "https://dockelo.app/blog/zh/game-mode.html"}]}]</script>
+</head>
+<body class="home pag-blog">
+
+<header class="topo" id="inicio">
+  <a class="marca" href="../../index.html?lang=zh"><img src="../../icone.png" alt="" width="30" height="30">Dockelo</a>
+  <div class="topo-dir">
+    <select class="idioma" id="idioma" aria-label="語言"><option value="../../blog/modo-jogo.html" data-l="pt" lang="pt-BR">Português</option><option value="../../blog/en/game-mode.html" data-l="en" lang="en">English</option><option value="../../blog/es/modo-juego.html" data-l="es" lang="es">Español</option><option value="../../blog/zh/game-mode.html" data-l="zh" lang="zh-TW" selected>中文</option></select>
+    <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">免費試用</a>
+  </div>
+</header>
+
+<nav class="abas" aria-label="頁面導覽">
+  <a href="../../index.html?lang=zh">首頁</a>
+  <a href="../../index.html?lang=zh#recursos">功能</a>
+  <a href="../../index.html?lang=zh#ilha">動態島</a>
+  <a href="../../index.html?lang=zh#widgets">Widgets</a>
+  <a href="../../index.html?lang=zh#personalizar">個人化</a>
+  <a href="../../index.html?lang=zh#perguntas">常見問題</a>
+  <a href="./" class="on">部落格</a>
+</nav>
+
+<main>
+<article class="materia">
+<header class="mat-cab">
+  <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#mais">效能與快速鍵</a></nav>
+  <h1>遊戲模式：玩遊戲時 Dockelo 自動退到一旁</h1>
+  <p class="lead">打開全螢幕遊戲後，Dock 與頂端列會從遊戲螢幕消失，應用程式也會把資源用量降到最低，直到你離開遊戲。</p>
+  <p class="miudo">閱讀時間 2 分鐘 · 已於 2.1.13 版確認</p>
+</header>
+<figure class="foto"><img src="../../img/blog/config-jogo.webp" width="941" height="732" alt="Dockelo 設定的一般頁面，顯示遊戲模式選項" fetchpriority="high"><figcaption>遊戲模式在一般頁面。</figcaption></figure>
+<nav class="indice" aria-label="本文內容"><span>本文內容</span><a href="#s1">用途</a><a href="#s2">如何開啟</a><a href="#s3">操作步驟</a><a href="#s4">不玩遊戲時也更輕巧</a><a href="#s5">快速鍵</a><a href="#s6">小提醒</a></nav>
+<div class="texto">
+<h2 id="s1">用途</h2>
+<ul class="lista">
+<li>隱藏遊戲螢幕上的 Dock 與頂端列。</li>
+<li>將 Dockelo 設為低優先順序並釋出記憶體。</li>
+<li>關閉即時模糊、介面動畫與背景讀取。</li>
+<li>暫停動態桌布、小工具、小貓與節慶模式。</li>
+<li>遊戲關閉後，一切恢復原狀。</li>
+</ul>
+<h2 id="s2">如何開啟</h2>
+<p>預設就是開啟的，遇到全螢幕或無邊框視窗的遊戲會自動啟用。選項在設定 &gt; <strong>一般</strong> &gt; <strong>遊戲模式</strong>。</p>
+<h2 id="s3">操作步驟</h2>
+<ol class="passos">
+<li>有多個螢幕時，用<strong>只在遊戲螢幕隱藏</strong>讓 Dock 留在其他螢幕上。</li>
+<li>想在玩遊戲時也用 Windows 鍵開啟啟動器，請開啟<strong>遊戲時使用啟動器</strong>。</li>
+<li>想在遊戲執行時轉換檔案，請開啟<strong>遊戲時使用轉換器</strong>。</li>
+<li>想讓動態島留在遊戲螢幕上，請在<strong>動態島</strong>使用<strong>在遊戲畫面上顯示</strong>。</li>
+</ol>
+<h2 id="s4">不玩遊戲時也更輕巧</h2>
+<ul class="lista">
+<li>在<strong>外觀</strong> &gt; <strong>動畫</strong>關閉<strong>介面動畫</strong>。</li>
+<li>選擇純色或隱形背景，不使用玻璃效果。</li>
+<li>使用動態桌布時，關閉<strong>每秒 60 格</strong>並開啟<strong>使用電池時暫停</strong>。</li>
+<li>關閉頂端列上用不到的模組。</li>
+</ul>
+<h2 id="s5">快速鍵</h2>
+<p>遊戲模式沒有快速鍵：遊戲或應用程式佔滿整個螢幕時自動開啟，離開後自動關閉。</p>
+<h2 id="s6">小提醒</h2>
+<ul class="lista">
+<li>玩遊戲時，除非開啟上面的選項，否則不會攔截 Windows 鍵，也不會啟用轉檔器。</li>
+<li>如果螢幕解析度改變，Dock 會等遊戲關閉後再調整。</li>
+</ul>
+</div>
+<nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="translator.html"><span>上一篇</span>Win+T 翻譯：不必開啟瀏覽器</a><a rel="next" href="shortcuts.html"><span>下一篇</span>Dockelo 所有快速鍵一次看</a></nav>
+</article>
+<section class="sec sec-blog"><h2 class="h2-menor">延伸閱讀</h2><div class="grade-blog"><a class="cartao " href="live-wallpaper.html"><span class="cartao-img"><img src="../../img/blog/capa-papel.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>動態桌布：讓影片成為 Windows 桌面背景</h3><span class="cartao-p">用 Dockelo 把影片設為 Windows 桌布：每個螢幕可用不同影片，循環播放，玩遊戲時自動暫停。</span></span></a><a class="cartao " href="window-tiling.html"><span class="cartao-img"><img src="../../img/blog/capa-tails.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>Tails：視窗並排，不必拖曳</h3><span class="cartao-p">Tails 會把每個螢幕上的視窗排成區塊，互不重疊。看看 8 種排列方式與所有快速鍵。</span></span></a><a class="cartao " href="dock.html"><span class="cartao-img"><img src="../../img/blog/capa-dock.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>Dockelo 的 Dock：所有應用程式都在一個地方</h3><span class="cartao-p">釘選應用程式、加入分隔線、預覽視窗，並決定 Dock 在 Windows 10 與 11 上的顯示方式。</span></span></a></div></section>
+<section class="sec fim">
+  <img src="../../icone.png" alt="" width="84" height="84" class="fim-icone">
+  <h2 class="h2-menor">在你的電腦上試試看。</h2>
+  <p class="lead">Dockelo 提供 7 天免費試用，之後可直接在 Microsoft Store 購買。</p>
+  <div class="acoes"><a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">在 Microsoft Store 免費試用</a></div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="../../index.html?lang=zh"><img src="../../icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="頁尾">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a href="./">部落格</a>
+      <a href="../../privacy-zh.html">隱私權</a>
+      <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram 群組</a>
+    </nav>
+  </div>
+  <nav class="idiomas" aria-label="本頁的其他語言版本"><a href="../../blog/modo-jogo.html" lang="pt-BR">Português</a><a href="../../blog/en/game-mode.html" lang="en">English</a><a href="../../blog/es/modo-juego.html" lang="es">Español</a><a href="../../blog/zh/game-mode.html" lang="zh-TW" aria-current="page">中文</a></nav>
+  <p class="assina">Dockelo，由 Alexandre Bett Solutions 製作。</p>
+</footer>
+
+<script>
+(function(){var s=document.getElementById('idioma');if(!s)return;var a=s.value;
+s.addEventListener('change',function(){try{localStorage.setItem('dockelo-idioma',s.options[s.selectedIndex].getAttribute('data-l'))}catch(e){}location.href=s.value});
+addEventListener('pageshow',function(){s.value=a})})();
+</script>
+</body>
+</html>

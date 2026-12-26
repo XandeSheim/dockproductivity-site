@@ -7,7 +7,7 @@
       _desc: 'Dockelo replaces the taskbar with a glass dock, adds a menu bar to the top and brings productivity widgets to Windows 10 and 11. 7-day free trial on the Microsoft Store.',
       lang_label: 'Language', nav_label: 'Sections', rodape_label: 'Footer',
       cta_top: 'Try it free',
-      nav_inicio: 'Home', nav_recursos: 'Features', nav_ilha: 'Island', nav_widgets: 'Widgets', nav_jeito: 'Custom', nav_perguntas: 'FAQ',
+      nav_inicio: 'Home', nav_recursos: 'Features', nav_ilha: 'Island', nav_widgets: 'Widgets', nav_jeito: 'Custom', nav_perguntas: 'FAQ', nav_blog: 'Blog',
       selo: 'For Windows 10 and 11 · 7-day free trial',
       h1: 'Everything at hand.<br><span class="cinza">Nothing in the way.</span>',
       lead: '<strong>Dockelo</strong> replaces the taskbar with a glass dock, adds a menu bar to the top of the screen and brings widgets that help with your day. Light, good-looking and your way.',
@@ -168,7 +168,7 @@
       _desc: 'Dockelo cambia la barra de tareas por un dock de vidrio, añade una barra de menús arriba y trae widgets de productividad a Windows 10 y 11. Prueba gratis de 7 días en Microsoft Store.',
       lang_label: 'Idioma', nav_label: 'Secciones', rodape_label: 'Pie de página',
       cta_top: 'Probar gratis',
-      nav_inicio: 'Inicio', nav_recursos: 'Funciones', nav_ilha: 'Isla', nav_widgets: 'Widgets', nav_jeito: 'Custom', nav_perguntas: 'Preguntas',
+      nav_inicio: 'Inicio', nav_recursos: 'Funciones', nav_ilha: 'Isla', nav_widgets: 'Widgets', nav_jeito: 'Custom', nav_perguntas: 'Preguntas', nav_blog: 'Blog',
       selo: 'Para Windows 10 y 11 · prueba gratis de 7 días',
       h1: 'Todo a mano.<br><span class="cinza">Nada en el camino.</span>',
       lead: '<strong>Dockelo</strong> cambia la barra de tareas por un dock de vidrio, pone una barra de menús en la parte superior de la pantalla y trae widgets que te ayudan en el día a día. Ligero, bonito y a tu manera.',
@@ -329,7 +329,7 @@
       _desc: 'Dockelo 以玻璃質感的 Dock 取代工作列，在螢幕頂端加上選單列，並為 Windows 10 和 11 帶來實用的小工具。Microsoft Store 提供 7 天免費試用。',
       lang_label: '語言', nav_label: '頁面導覽', rodape_label: '頁尾',
       cta_top: '免費試用',
-      nav_inicio: '首頁', nav_recursos: '功能', nav_ilha: '動態島', nav_widgets: '小工具', nav_jeito: '個人化', nav_perguntas: '常見問題',
+      nav_inicio: '首頁', nav_recursos: '功能', nav_ilha: '動態島', nav_widgets: '小工具', nav_jeito: '個人化', nav_perguntas: '常見問題', nav_blog: '部落格',
       selo: '適用於 Windows 10 和 11 · 7 天免費試用',
       h1: '一切隨手可得。<br><span class="cinza">從不礙事。</span>',
       lead: '<strong>Dockelo</strong> 以玻璃質感的 Dock 取代工作列，在螢幕頂端加上選單列，還帶來幫你處理日常大小事的小工具。輕巧、美觀，隨你設定。',
@@ -487,10 +487,10 @@
   };
 
   var INFO = {
-    pt: { html: 'pt-BR', priv: 'privacidade.html' },
-    en: { html: 'en', priv: 'privacy.html' },
-    es: { html: 'es', priv: 'privacidad.html' },
-    zh: { html: 'zh-TW', priv: 'privacy-zh.html' }
+    pt: { html: 'pt-BR', priv: 'privacidade.html', blog: 'blog/' },
+    en: { html: 'en', priv: 'privacy.html', blog: 'blog/en/' },
+    es: { html: 'es', priv: 'privacidad.html', blog: 'blog/es/' },
+    zh: { html: 'zh-TW', priv: 'privacy-zh.html', blog: 'blog/zh/' }
   };
   var CHAVE = 'dockelo-idioma';
   var d = document;
@@ -544,6 +544,7 @@
       if (t[k] != null) el.setAttribute('aria-label', t[k]);
     });
     d.querySelectorAll('a.priv').forEach(function (a) { a.href = INFO[lg].priv; });
+    d.querySelectorAll('a.blog').forEach(function (a) { a.href = INFO[lg].blog; });
     var en = d.getElementById('em-ingles');
     if (en) en.hidden = lg !== 'pt';
     var sel = d.getElementById('idioma');
