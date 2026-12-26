@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>檔案：Dockelo 自己的檔案管理員 | Dockelo</title>
+<meta name="description" content="分頁、雙窗格、搜尋、zip，還有按空白鍵快速預覽：認識 Dockelo 的檔案管理員，以及開啟的方法。">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dockelo">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="檔案：Dockelo 自己的檔案管理員 | Dockelo">
+<meta property="og:description" content="分頁、雙窗格、搜尋、zip，還有按空白鍵快速預覽：認識 Dockelo 的檔案管理員，以及開啟的方法。">
+<meta property="og:url" content="https://dockelo.app/blog/zh/file-manager.html">
+<meta property="og:image" content="https://dockelo.app/img/blog/capa-arquivos.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dockelo.app/blog/zh/file-manager.html">
+<link rel="alternate" hreflang="pt-BR" href="https://dockelo.app/blog/gerenciador-de-arquivos.html">
+<link rel="alternate" hreflang="en" href="https://dockelo.app/blog/en/file-manager.html">
+<link rel="alternate" hreflang="es" href="https://dockelo.app/blog/es/gestor-de-archivos.html">
+<link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/blog/zh/file-manager.html">
+<link rel="alternate" hreflang="x-default" href="https://dockelo.app/blog/en/file-manager.html">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<link rel="stylesheet" href="../../style.css?v=12">
+<script>document.documentElement.className="js"</script>
+<script src="../../site.js?v=4" defer></script>
+<script src="../../blog/busca.js?v=1" defer></script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "檔案：Dockelo 自己的檔案管理員", "description": "分頁、雙窗格、搜尋、zip，還有按空白鍵快速預覽：認識 Dockelo 的檔案管理員，以及開啟的方法。", "image": "https://dockelo.app/img/blog/capa-arquivos.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-TW", "mainEntityOfPage": "https://dockelo.app/blog/zh/file-manager.html", "author": {"@type": "Organization", "name": "Alexandre Bett Solutions"}, "publisher": {"@type": "Organization", "name": "Dockelo", "logo": {"@type": "ImageObject", "url": "https://dockelo.app/icone.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "部落格", "item": "https://dockelo.app/blog/zh/"}, {"@type": "ListItem", "position": 2, "name": "檔案：Dockelo 自己的檔案管理員", "item": "https://dockelo.app/blog/zh/file-manager.html"}]}]</script>
+</head>
+<body class="home pag-blog">
+
+<header class="topo" id="inicio">
+  <a class="marca" href="../../index.html?lang=zh"><img src="../../icone.png" alt="" width="30" height="30">Dockelo</a>
+  <div class="topo-dir">
+    <select class="idioma" id="idioma" aria-label="語言"><option value="../../blog/gerenciador-de-arquivos.html" data-l="pt" lang="pt-BR">Português</option><option value="../../blog/en/file-manager.html" data-l="en" lang="en">English</option><option value="../../blog/es/gestor-de-archivos.html" data-l="es" lang="es">Español</option><option value="../../blog/zh/file-manager.html" data-l="zh" lang="zh-TW" selected>中文</option></select>
+    <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">免費試用</a>
+  </div>
+</header>
+
+<nav class="abas" aria-label="頁面導覽">
+  <a href="../../index.html?lang=zh">首頁</a>
+  <a href="../../index.html?lang=zh#recursos">功能</a>
+  <a href="../../index.html?lang=zh#ilha">動態島</a>
+  <a href="../../index.html?lang=zh#widgets">Widgets</a>
+  <a href="../../index.html?lang=zh#personalizar">個人化</a>
+  <a href="../../index.html?lang=zh#perguntas">常見問題</a>
+  <a href="./" class="on">部落格</a>
+</nav>
+
+<main>
+<article class="materia">
+<header class="mat-cab">
+  <div class="mat-topo">
+  <nav class="migalhas" aria-label="目前位置"><a href="./">部落格</a><span aria-hidden="true">/</span><a href="./#util">生產力</a></nav>
+  <form class="busca" role="search" action="./" data-i="busca.json?v=fa1da773" data-t="{&quot;um&quot;: &quot;1 筆結果&quot;, &quot;n&quot;: &quot;{n} 筆結果&quot;, &quot;nada&quot;: &quot;找不到相關內容：&quot;, &quot;tente&quot;: &quot;試試其他字詞，或看看這些文章：&quot;, &quot;grupo&quot;: &quot;到 Telegram 群組提問&quot;, &quot;erro&quot;: &quot;搜尋無法載入。請檢查網路連線後再試一次。&quot;}" data-g="https://t.me/+w2-54C8pIbZiZWUx"><input type="search" name="q" placeholder="搜尋：隱藏頂端列" aria-label="搜尋部落格" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" aria-controls="achados"><button type="button" class="limpa" aria-label="清除搜尋" hidden></button><div class="achados" id="achados" hidden><p class="conta" role="status"></p><ul></ul></div></form>
+  </div>
+  <h1>檔案：Dockelo 自己的檔案管理員</h1>
+  <p class="lead">「檔案」以 Dockelo 的玻璃視窗顯示你的資料夾，有分頁、雙窗格與快速預覽，不必打開其他程式。</p>
+  <p class="miudo">閱讀時間 5 分鐘 · 已於 2.4 版確認</p>
+</header>
+<figure class="foto"><img src="../../img/blog/arquivos.webp" srcset="../../img/blog/arquivos-800.webp 800w, ../../img/blog/arquivos.webp 1600w" sizes="(min-width: 860px) 780px, 94vw" width="1600" height="1023" alt="「檔案」視窗以格狀顯示照片資料夾，上方是分頁，側邊欄有資料夾與磁碟機" fetchpriority="high"><figcaption>分頁在上方，資料夾、資源回收筒與磁碟機在側邊。</figcaption></figure>
+<nav class="indice" aria-label="本文內容"><span>本文內容</span><a href="#s1">用途</a><a href="#s2">如何開啟</a><a href="#s3">在兩個資料夾之間複製</a><a href="#s4">不打開也能預覽</a><a href="#s5">尋找檔案</a><a href="#s6">使用 zip</a><a href="#s7">快速鍵</a><a href="#s8">小提醒</a></nav>
+<div class="texto">
+<div class="destaque"><p>這是 2.4 版的功能。你可以在設定 &gt; <strong>一般</strong> &gt; <strong>關於</strong>查看應用程式版本。Microsoft Store 的更新仍在準備中。</p></div>
+<h2 id="s1">用途</h2>
+<ul class="lista">
+<li id="t1">在同一個視窗中，用分頁打開每個資料夾。</li>
+<li id="t2">並排顯示兩個資料夾，方便互相複製與移動。</li>
+<li id="t3">按空白鍵即可預覽照片、文字與其他檔案。</li>
+<li id="t4">搜尋目前的資料夾，或搜尋整台電腦。</li>
+<li id="t5">像資料夾一樣打開 zip，也能壓縮與解壓縮。</li>
+<li id="t6">可以復原複製、移動、重新命名與刪除。</li>
+</ul>
+<h2 id="s2">如何開啟</h2>
+<p id="t7">「檔案」預設為關閉。要使用時，打開設定 &gt; <strong>檔案</strong>，開啟<strong>檔案管理員</strong>。想把圖示放在 Dock 上，請在<strong>Dock 圖示</strong>那一行按<strong>釘選</strong>。</p>
+<figure class="foto"><img src="../../img/blog/config-arquivos.webp" srcset="../../img/blog/config-arquivos-800.webp 800w, ../../img/blog/config-arquivos.webp 1600w" sizes="(min-width: 860px) 780px, 94vw" width="1600" height="1204" alt="Dockelo 設定中的「檔案」頁面，檔案管理員已開啟，下方是開啟方式的選項" loading="lazy" decoding="async"><figcaption>設定中的「檔案」頁面。</figcaption></figure>
+<ul class="lista">
+<li id="t8"><strong><strong>資源回收筒和 Dock 資料夾用「檔案」開啟</strong>：</strong> 開啟檔案管理員時就已啟用。</li>
+<li id="t9"><strong><strong>Win+E 開啟檔案</strong>：</strong> 這個快速鍵不再打開 Windows 檔案總管。</li>
+<li id="t10"><strong><strong>Windows 預設檔案管理員</strong>：</strong> 從桌面與其他程式打開的資料夾會改用「檔案」。Microsoft Store 版本沒有這個選項。</li>
+<li id="t11"><strong><strong>與 Dock 相同的圓角</strong>：</strong> 視窗採用與 Dock 相同的圓角。</li>
+</ul>
+<h2 id="s3">在兩個資料夾之間複製</h2>
+<figure class="foto"><img src="../../img/blog/arquivos-dois.webp" srcset="../../img/blog/arquivos-dois-800.webp 800w, ../../img/blog/arquivos-dois.webp 1600w" sizes="(min-width: 860px) 780px, 94vw" width="1600" height="1023" alt="雙窗格的「檔案」：左邊是旅行資料夾，選取了兩張照片，右邊是要列印的照片資料夾" loading="lazy" decoding="async"><figcaption>兩個窗格，各自顯示一個資料夾。</figcaption></figure>
+<ol class="passos">
+<li id="t12">按 <span class="tec"><kbd>F8</kbd></span>，或點選搜尋框右側的最後一個按鈕。</li>
+<li id="t13">在另一個窗格打開目標資料夾。</li>
+<li id="t14">拖曳檔案。你也可以在檔案上按右鍵，選擇<strong>複製到另一個窗格</strong>或<strong>移動到另一個窗格</strong>。</li>
+<li id="t15">再按一次 <span class="tec"><kbd>F8</kbd></span> 即可回到單一窗格。</li>
+</ol>
+<p id="t16">拖曳到同一個磁碟的資料夾時，檔案會移動；拖曳到其他磁碟時，則會複製。按住 <span class="tec"><kbd>Ctrl</kbd></span> 一律複製，按住 <span class="tec"><kbd>Shift</kbd></span> 一律移動。</p>
+<h2 id="s4">不打開也能預覽</h2>
+<figure class="foto"><img src="../../img/blog/arquivos-espiar.webp" srcset="../../img/blog/arquivos-espiar-800.webp 800w, ../../img/blog/arquivos-espiar.webp 1600w" sizes="(min-width: 860px) 780px, 94vw" width="1600" height="1023" alt="在「檔案」視窗上方顯示湖泊照片的大型預覽" loading="lazy" decoding="async"><figcaption>預覽會顯示在清單上方，並標出名稱、大小與日期。</figcaption></figure>
+<ol class="passos">
+<li id="t17">點選檔案，然後按 <span class="tec"><kbd>空白鍵</kbd></span>。</li>
+<li id="t18">用方向鍵查看下一個。</li>
+<li id="t19">按 <span class="tec"><kbd>Enter</kbd></span> 打開，或按 <span class="tec"><kbd>Esc</kbd></span> 關閉。</li>
+</ol>
+<p id="t20">照片會放大顯示，文字檔會顯示內容。影片與 PDF 在 Windows 有縮圖時會顯示圖片。資料夾會顯示項目數量與佔用空間。</p>
+<h2 id="s5">尋找檔案</h2>
+<figure class="foto"><img src="../../img/blog/arquivos-busca.webp" srcset="../../img/blog/arquivos-busca-800.webp 800w, ../../img/blog/arquivos-busca.webp 1600w" sizes="(min-width: 860px) 780px, 94vw" width="1600" height="1023" alt="在「檔案」中搜尋 lago，顯示結果，並可選擇此資料夾或整台電腦" loading="lazy" decoding="async"><figcaption>搜尋結果。可在下方選擇目前的資料夾或整台電腦。</figcaption></figure>
+<ol class="passos">
+<li id="t21">按 <span class="tec"><kbd>Ctrl</kbd>+<kbd>F</kbd></span>，輸入名稱的一部分。</li>
+<li id="t22">搜尋會查看目前的資料夾與其中的子資料夾。</li>
+<li id="t23">想搜尋所有磁碟，請點選<strong>整台電腦</strong>。Dockelo 必須正在執行，並在<strong>啟動器</strong>中開啟<strong>搜尋所有磁碟中的檔案</strong>。</li>
+</ol>
+<h2 id="s6">使用 zip</h2>
+<ul class="lista">
+<li id="t24">按兩下 zip，就能查看內容，只複製需要的檔案。</li>
+<li id="t25">要建立 zip，請選取檔案，按右鍵並選擇<strong>壓縮成 zip</strong>。</li>
+<li id="t26">要全部解開，請在 zip 上按右鍵並選擇<strong>解壓縮到這裡</strong>。</li>
+</ul>
+<h2 id="s7">快速鍵</h2>
+<div class="tab-rolo"><table class="atalhos"><thead><tr><th scope="col">快速鍵或手勢</th><th scope="col">作用</th></tr></thead><tbody><tr id="t27"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>T</kbd></span></th><td>開啟分頁</td></tr><tr id="t28"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>W</kbd></span></th><td>關閉分頁</td></tr><tr id="t29"><th scope="row">在資料夾上按滑鼠中鍵</th><td>在另一個分頁打開資料夾</td></tr><tr id="t30"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>F</kbd></span></th><td>搜尋</td></tr><tr id="t31"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>L</kbd></span></th><td>輸入路徑</td></tr><tr id="t32"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>↑</kbd></span></th><td>回到上一層資料夾</td></tr><tr id="t33"><th scope="row"><span class="tec"><kbd>Alt</kbd>+<kbd>←</kbd></span></th><td>返回</td></tr><tr id="t34"><th scope="row"><span class="tec"><kbd>F8</kbd></span></th><td>開啟或關閉雙窗格</td></tr><tr id="t35"><th scope="row"><span class="tec"><kbd>空白鍵</kbd></span></th><td>預覽檔案</td></tr><tr id="t36"><th scope="row"><span class="tec"><kbd>F2</kbd></span></th><td>重新命名</td></tr><tr id="t37"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></span></th><td>建立資料夾</td></tr><tr id="t38"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span></th><td>復原</td></tr><tr id="t39"><th scope="row"><span class="tec"><kbd>Ctrl</kbd>+<kbd>H</kbd></span></th><td>顯示隱藏的項目</td></tr></tbody></table></div>
+<h2 id="s8">小提醒</h2>
+<ul class="lista">
+<li id="t40"><span class="tec"><kbd>Delete</kbd></span> 會把檔案移到資源回收筒。永久刪除一定會先詢問，而且無法復原。</li>
+<li id="t41">資源回收筒會在同一個視窗中打開。在項目上按右鍵，選擇<strong>還原</strong>。</li>
+<li id="t42">想讓資料夾隨時在手邊，請按右鍵並選擇<strong>釘選到側邊欄</strong>。</li>
+<li id="t43">Windows 檔案總管仍會保留。其他程式的開啟與儲存視窗不會改變。</li>
+<li id="t44">「檔案」只在視窗開啟時使用記憶體。</li>
+</ul>
+</div>
+<nav class="vizinhas" aria-label="繼續閱讀"><a rel="prev" href="themed-modes.html"><span>上一篇</span>聖誕、小貓與新年：Dock 的節慶模式</a><a rel="next" href="tasks-notes-focus.html"><span>下一篇</span>Dock 上的工作、筆記、看板與番茄鐘</a></nav>
+</article>
+<section class="sec sec-blog"><h2 class="h2-menor">延伸閱讀</h2><div class="grade-blog"><a class="cartao " href="folders-and-stacks.html"><span class="cartao-img"><img src="../../img/blog/capa-pastas.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>Dock 資料夾與堆疊：圖示更少，東西都在手邊</h3><span class="cartao-p">把應用程式集中到 Dock 資料夾，一鍵打開檔案資料夾，並讓下載項目與資源回收筒隨手可用。</span></span></a><a class="cartao " href="launcher.html"><span class="cartao-img"><img src="../../img/blog/capa-lancador.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>啟動器：開啟應用程式、找檔案、做計算</h3><span class="cartao-p">按 Windows 鍵打開 Dockelo 搜尋：應用程式、所有磁碟的檔案、計算、單位換算與網路搜尋。</span></span></a><a class="cartao " href="file-converter.html"><span class="cartao-img"><img src="../../img/blog/capa-conversor.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></span><span class="cartao-txt"><h3>轉檔器：拖曳檔案就能轉換格式</h3><span class="cartao-p">在 Windows 上拖曳檔案就能轉換圖片、PDF、影片、音訊與文件，不會把任何內容傳到網路。</span></span></a></div></section>
+<section class="sec fim">
+  <img src="../../icone.png" alt="" width="84" height="84" class="fim-icone">
+  <h2 class="h2-menor">在你的電腦上試試看。</h2>
+  <p class="lead">Dockelo 提供 7 天免費試用，之後可直接在 Microsoft Store 購買。</p>
+  <div class="acoes"><a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">在 Microsoft Store 免費試用</a></div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="../../index.html?lang=zh"><img src="../../icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="頁尾">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a href="./">部落格</a>
+      <a href="../../privacy-zh.html">隱私權</a>
+      <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram 群組</a>
+    </nav>
+  </div>
+  <nav class="idiomas" aria-label="本頁的其他語言版本"><a href="../../blog/gerenciador-de-arquivos.html" lang="pt-BR">Português</a><a href="../../blog/en/file-manager.html" lang="en">English</a><a href="../../blog/es/gestor-de-archivos.html" lang="es">Español</a><a href="../../blog/zh/file-manager.html" lang="zh-TW" aria-current="page">中文</a></nav>
+  <p class="assina">Dockelo，由 Alexandre Bett Solutions 製作。</p>
+</footer>
+
+<script>
+(function(){var s=document.getElementById('idioma');if(!s)return;var a=s.value;
+s.addEventListener('change',function(){try{localStorage.setItem('dockelo-idioma',s.options[s.selectedIndex].getAttribute('data-l'))}catch(e){}location.href=s.value});
+addEventListener('pageshow',function(){s.value=a})})();
+</script>
+</body>
+</html>
