@@ -1,9 +1,9 @@
 {
  "autor": "Alexandre Bett Hillesheim",
- "mais_recente": 23,
+ "mais_recente": 22,
  "materias": [
   {
-   "n": 23,
+   "n": 22,
    "publicada": "2026-12-26T16:02:00-03:00",
    "atualizada": "2026-12-26T16:02:00-03:00",
    "titulo": {
@@ -21,7 +21,7 @@
    "capa": "https://dockelo.app/img/blog/capa-arquivos.webp"
   },
   {
-   "n": 22,
+   "n": 21,
    "publicada": "2026-12-26T09:36:40-03:00",
    "atualizada": "2026-12-26T09:36:40-03:00",
    "titulo": {
@@ -39,7 +39,7 @@
    "capa": "https://dockelo.app/img/blog/capa-cores.webp"
   },
   {
-   "n": 21,
+   "n": 20,
    "publicada": "2026-12-26T09:36:40-03:00",
    "atualizada": "2026-12-26T09:36:40-03:00",
    "titulo": {
@@ -57,7 +57,7 @@
    "capa": "https://dockelo.app/img/blog/capa-relogio.webp"
   },
   {
-   "n": 20,
+   "n": 19,
    "publicada": "2026-12-26T09:36:40-03:00",
    "atualizada": "2026-12-26T09:36:40-03:00",
    "titulo": {
@@ -73,24 +73,6 @@
     "zh": "https://dockelo.app/blog/zh/dock-only-or-full.html"
    },
    "capa": "https://dockelo.app/img/blog/capa-exibicao.webp"
-  },
-  {
-   "n": 19,
-   "publicada": "2026-12-26T00:53:12-03:00",
-   "atualizada": "2026-12-26T00:53:12-03:00",
-   "titulo": {
-    "pt": "Baixador de vídeos: cole o link e escolha a qualidade",
-    "en": "Video downloader: paste the link, pick the quality",
-    "es": "Descargador de vídeos: pega el enlace y listo",
-    "zh": "影片下載：貼上連結，選擇畫質"
-   },
-   "url": {
-    "pt": "https://dockelo.app/blog/baixador-de-videos.html",
-    "en": "https://dockelo.app/blog/en/video-downloader.html",
-    "es": "https://dockelo.app/blog/es/descargador-de-videos.html",
-    "zh": "https://dockelo.app/blog/zh/video-downloader.html"
-   },
-   "capa": "https://dockelo.app/img/blog/capa-baixador.webp"
   },
   {
    "n": 18,
