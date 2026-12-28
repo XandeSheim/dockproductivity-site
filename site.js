@@ -1,6 +1,7 @@
 // Dockelo: entrada das seções, tela que troca com o texto e aba ativa no menu.
 (function () {
   var d = document;
+  var raiz = d.currentScript ? d.currentScript.src.replace(/site\.js.*$/, '') : '';
   d.documentElement.classList.add('js');
   if (!('IntersectionObserver' in window)) {
     d.querySelectorAll('.revela').forEach(function (el) { el.classList.add('in'); });
@@ -64,7 +65,7 @@
       : [['img/promo.webm', 'video/webm; codecs="av01.0.09M.08"'], ['img/promo.mp4', 'video/mp4']];
     fontes.forEach(function (f) {
       var s = d.createElement('source');
-      s.src = f[0]; s.type = f[1];
+      s.src = raiz + f[0]; s.type = f[1];
       video.appendChild(s);
     });
     video.muted = true;

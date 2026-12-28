@@ -1,10 +1,11 @@
 // Dockelo: textos em português (no HTML), inglês, espanhol e chinês.
-// O idioma vem da escolha salva, de ?lang= no endereço ou do idioma do navegador.
+// O idioma vem da escolha salva ou do idioma do navegador. Cada língua também tem página própria (pt/, en/, es/, zh/).
 (function () {
   var T = {
     en: {
-      _title: 'Dockelo: dock, top bar and widgets for Windows 10 and 11',
-      _desc: 'Dockelo replaces the taskbar with a glass dock, adds a menu bar to the top and brings productivity widgets to Windows 10 and 11. 7-day free trial on the Microsoft Store.',
+      _title: 'Dockelo: dock for Windows 10 and 11, with top bar and widgets',
+      _desc: 'Replace the Windows 10 and 11 taskbar with a glass dock, plus a top menu bar, an island and widgets. 7-day free trial on the Microsoft Store.',
+      idiomas_label: 'This page in other languages',
       lang_label: 'Language', nav_label: 'Sections', rodape_label: 'Footer',
       cta_top: 'Try it free',
       nav_inicio: 'Home', nav_recursos: 'Features', nav_ilha: 'Island', nav_widgets: 'Widgets', nav_jeito: 'Custom', nav_perguntas: 'FAQ', nav_blog: 'Blog',
@@ -162,8 +163,9 @@
     },
 
     es: {
-      _title: 'Dockelo: dock, barra superior y widgets para Windows 10 y 11',
-      _desc: 'Dockelo cambia la barra de tareas por un dock de vidrio, añade una barra de menús arriba y trae widgets de productividad a Windows 10 y 11. Prueba gratis de 7 días en Microsoft Store.',
+      _title: 'Dockelo: dock para Windows 10 y 11, con barra superior y widgets',
+      _desc: 'Cambia la barra de tareas de Windows 10 y 11 por un dock de vidrio, con barra de menús arriba, isla y widgets. Prueba gratis de 7 días en Microsoft Store.',
+      idiomas_label: 'Esta página en otros idiomas',
       lang_label: 'Idioma', nav_label: 'Secciones', rodape_label: 'Pie de página',
       cta_top: 'Probar gratis',
       nav_inicio: 'Inicio', nav_recursos: 'Funciones', nav_ilha: 'Isla', nav_widgets: 'Widgets', nav_jeito: 'Custom', nav_perguntas: 'Preguntas', nav_blog: 'Blog',
@@ -321,8 +323,9 @@
     },
 
     zh: {
-      _title: 'Dockelo：適用於 Windows 10 和 11 的 Dock、頂端列與小工具',
-      _desc: 'Dockelo 以玻璃質感的 Dock 取代工作列，在螢幕頂端加上選單列，並為 Windows 10 和 11 帶來實用的小工具。Microsoft Store 提供 7 天免費試用。',
+      _title: 'Dockelo：Windows 10 和 11 的 Dock、頂端列與小工具',
+      _desc: '以玻璃質感的 Dock 取代 Windows 10 和 11 的工作列，並加上頂端選單列、動態島與小工具。Microsoft Store 提供 7 天免費試用。',
+      idiomas_label: '本頁的其他語言版本',
       lang_label: '語言', nav_label: '頁面導覽', rodape_label: '頁尾',
       cta_top: '免費試用',
       nav_inicio: '首頁', nav_recursos: '功能', nav_ilha: '動態島', nav_widgets: '小工具', nav_jeito: '個人化', nav_perguntas: '常見問題', nav_blog: '部落格',
@@ -486,6 +489,8 @@
     es: { html: 'es', priv: 'privacidad.html', blog: 'blog/es/' },
     zh: { html: 'zh-TW', priv: 'privacy-zh.html', blog: 'blog/zh/' }
   };
+  // Endereço de cada matéria por língua (gravado pelo home.py)
+  var M = /*MATERIAS*/{"atalhos":{"pt":"blog/atalhos.html","en":"blog/en/shortcuts.html","es":"blog/es/atajos.html","zh":"blog/zh/shortcuts.html"},"barra":{"pt":"blog/barra-do-topo.html","en":"blog/en/top-bar.html","es":"blog/es/barra-superior.html","zh":"blog/zh/top-bar.html"},"conversor":{"pt":"blog/conversor-de-arquivos.html","en":"blog/en/file-converter.html","es":"blog/es/conversor-de-archivos.html","zh":"blog/zh/file-converter.html"},"copias":{"pt":"blog/area-de-transferencia.html","en":"blog/en/clipboard-history.html","es":"blog/es/portapapeles.html","zh":"blog/zh/clipboard-history.html"},"dock":{"pt":"blog/dock.html","en":"blog/en/dock.html","es":"blog/es/dock.html","zh":"blog/zh/dock.html"},"ia":{"pt":"blog/ia-local.html","en":"blog/en/local-ai.html","es":"blog/es/ia-local.html","zh":"blog/zh/local-ai.html"},"ilha":{"pt":"blog/ilha-dinamica.html","en":"blog/en/dynamic-island.html","es":"blog/es/isla-dinamica.html","zh":"blog/zh/dynamic-island.html"},"jogo":{"pt":"blog/modo-jogo.html","en":"blog/en/game-mode.html","es":"blog/es/modo-juego.html","zh":"blog/zh/game-mode.html"},"lancador":{"pt":"blog/lancador.html","en":"blog/en/launcher.html","es":"blog/es/lanzador.html","zh":"blog/zh/launcher.html"},"modos":{"pt":"blog/natal-gatinho-ano-novo.html","en":"blog/en/themed-modes.html","es":"blog/es/modos-tematicos.html","zh":"blog/zh/themed-modes.html"},"papel":{"pt":"blog/papel-de-parede-vivo.html","en":"blog/en/live-wallpaper.html","es":"blog/es/fondo-animado.html","zh":"blog/zh/live-wallpaper.html"},"pastas":{"pt":"blog/pastas-e-pilhas.html","en":"blog/en/folders-and-stacks.html","es":"blog/es/carpetas-y-pilas.html","zh":"blog/zh/folders-and-stacks.html"},"tarefas":{"pt":"blog/tarefas-notas-e-foco.html","en":"blog/en/tasks-notes-focus.html","es":"blog/es/tareas-notas-y-enfoque.html","zh":"blog/zh/tasks-notes-focus.html"},"tradutor":{"pt":"blog/tradutor.html","en":"blog/en/translator.html","es":"blog/es/traductor.html","zh":"blog/zh/translator.html"},"widgets":{"pt":"blog/widgets.html","en":"blog/en/widgets.html","es":"blog/es/widgets.html","zh":"blog/zh/widgets.html"}}/*FIM*/;
   var CHAVE = 'dockelo-idioma';
   var d = document;
   var meta = d.querySelector('meta[name="description"]');
@@ -507,9 +512,7 @@
   }
 
   function escolhe() {
-    var m = /[?&]lang=([a-zA-Z-]+)/.exec(location.search);
-    var v = m && normaliza(m[1]);
-    if (v) return v;
+    var v = null;
     try { v = normaliza(localStorage.getItem(CHAVE)); } catch (e) {}
     if (v) return v;
     var lista = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
@@ -538,12 +541,18 @@
       if (t[k] != null) el.setAttribute('aria-label', t[k]);
     });
     d.querySelectorAll('a.priv').forEach(function (a) { a.href = INFO[lg].priv; });
+    d.querySelectorAll('a.mat').forEach(function (a) { var m = M[a.getAttribute('data-m')]; if (m) a.href = m[lg]; });
     d.querySelectorAll('a.blog').forEach(function (a) { a.href = INFO[lg].blog; });
     var en = d.getElementById('em-ingles');
     if (en) en.hidden = lg !== 'pt';
     var sel = d.getElementById('idioma');
     if (sel) sel.value = lg;
   }
+
+  // Endereços antigos com ?lang= vão para a página própria da língua
+  var pedida = /[?&]lang=([a-zA-Z-]+)/.exec(location.search);
+  pedida = pedida && normaliza(pedida[1]);
+  if (pedida) { location.replace(pedida + '/' + location.hash); return; }
 
   aplica(escolhe());
 

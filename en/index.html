@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dockelo: dock for Windows 10 and 11, with top bar and widgets</title>
+<meta name="description" content="Replace the Windows 10 and 11 taskbar with a glass dock, plus a top menu bar, an island and widgets. 7-day free trial on the Microsoft Store.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dockelo">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Dockelo: dock for Windows 10 and 11, with top bar and widgets">
+<meta property="og:description" content="Replace the Windows 10 and 11 taskbar with a glass dock, plus a top menu bar, an island and widgets. 7-day free trial on the Microsoft Store.">
+<meta property="og:url" content="https://dockelo.app/en/">
+<meta property="og:image" content="https://dockelo.app/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dockelo.app/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://dockelo.app/pt/">
+<link rel="alternate" hreflang="en" href="https://dockelo.app/en/">
+<link rel="alternate" hreflang="es" href="https://dockelo.app/es/">
+<link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/zh/">
+<link rel="alternate" hreflang="x-default" href="https://dockelo.app/">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css?v=14">
+<script>document.documentElement.className="js"</script>
+<script src="../site.js?v=6" defer></script>
+</head>
+<body class="home">
+
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="../icone.png" alt="" width="30" height="30">Dockelo</a>
+  <div class="topo-dir">
+    <select class="idioma" id="idioma" aria-label="Language">
+      <option value="../pt/" data-l="pt" lang="pt-BR">Português</option>
+      <option value="../en/" data-l="en" lang="en" selected>English</option>
+      <option value="../es/" data-l="es" lang="es">Español</option>
+      <option value="../zh/" data-l="zh" lang="zh-TW">中文</option>
+    </select>
+    <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Try it free</a>
+  </div>
+</header>
+
+<nav class="abas" aria-label="Sections">
+  <a href="#inicio">Home</a>
+  <a href="#recursos">Features</a>
+  <a href="#ilha">Island</a>
+  <a href="#widgets">Widgets</a>
+  <a href="#personalizar">Custom</a>
+  <a href="#perguntas">FAQ</a>
+  <a class="blog" href="../blog/en/">Blog</a>
+</nav>
+
+<main>
+
+<section class="hero" id="inicio">
+  <p class="selo"><span class="ponto"></span><span>For Windows 10 and 11 · 7-day free trial</span></p>
+  <h1>Everything at hand.<br><span class="cinza">Nothing in the way.</span></h1>
+  <p class="lead"><strong>Dockelo</strong> replaces the taskbar with a glass dock, adds a menu bar to the top of the screen and brings widgets that help with your day. Light, good-looking and your way.</p>
+  <div class="acoes">
+    <a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg><span>Try it free on the Microsoft Store</span></a>
+    <a class="btn btn-escuro" href="#recursos">See what it does</a>
+  </div>
+  <p class="miudo">7 days to use it as much as you like. After that, you buy it through the Microsoft Store itself.</p>
+  <p class="aviso-nome">DockProductivity is now called Dockelo. Same app, new name.</p>
+
+  <figure class="tela tela-hero revela">
+    <img src="../img/promo-1200.webp" srcset="../img/promo-800.webp 800w, ../img/promo-1200.webp 1200w, ../img/promo.webp 1920w" sizes="(min-width: 1200px) 1120px, 94vw" width="1920" height="1080" alt="Dockelo presentation video: the app icon in the center, surrounded by music, clocks, weather, board, headphone battery, note, calendar and tasks widgets" fetchpriority="high">
+    <video id="video-topo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <button id="botao-topo" class="botao-topo" type="button" hidden aria-label="Play or pause the video"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path class="ic-play" fill="currentColor" d="M4 2l10 6-10 6z"/><path class="ic-pausa" fill="currentColor" d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"/></svg></button>
+  </figure>
+</section>
+
+<section class="sec camadas" id="recursos">
+  <div class="cab revela">
+    <p class="rotulo">Four layers</p>
+    <h2>A calmer Windows. <span class="cinza">Everything in its place.</span></h2>
+  </div>
+
+  <div class="camadas-grade">
+    <div class="caps">
+      <article class="cap on" data-i="0">
+        <span class="num">01</span>
+        <h3><a class="mat" href="../blog/en/dock.html">The dock</a></h3>
+        <p>Your apps in a glass dock, with icons that grow when you hover and smooth animations. Pin programs and shortcuts, add dividers, change any app’s icon and group everything into folders. Downloads and the Recycle Bin are always at hand.</p>
+        <p class="nota">It can hide itself or work as a taskbar, on one monitor or on all of them.</p>
+        <img class="cap-img" src="../img/desktop-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Dockelo’s dock at the bottom of the screen, with the menu bar at the top">
+      </article>
+      <article class="cap" data-i="1">
+        <span class="num">02</span>
+        <h3><a class="mat" href="../blog/en/top-bar.html">The top bar</a></h3>
+        <p>Clock with calendar and notifications, processor and memory usage, weather and the tray icons. One click opens the Control Center, with Wi-Fi, Bluetooth, sound, brightness for each screen and night light.</p>
+        <p class="nota">Arrange the modules on the left, in the center or on the right.</p>
+        <img class="cap-img alto" src="../img/barra-paineis.webp" width="768" height="880" loading="lazy" decoding="async" alt="Control Center with Wi-Fi, Bluetooth, screen brightness, sound, keyboard and power, next to the notification center">
+      </article>
+      <article class="cap" data-i="2">
+        <span class="num">03</span>
+        <h3><a class="mat" href="../blog/en/dynamic-island.html">The island</a></h3>
+        <p>An island at the top of the screen shows the music, notifications, reminders and requests from AI. It opens when needed and shrinks back when you get on with your work.</p>
+        <p class="nota">It also reminds you to drink water, keeps track of focus mode and converts files.</p>
+        <img class="cap-img" src="../img/ilha-agua.webp?v=3" width="652" height="313" loading="lazy" decoding="async" alt="Dynamic island open with the music player and the water reminder, 3 of 8 glasses">
+      </article>
+      <article class="cap" data-i="3">
+        <span class="num">04</span>
+        <h3><a class="mat" href="../blog/en/widgets.html">The widgets</a></h3>
+        <p>Calendar, tasks, notes, board, weather and much more, on the desktop and in the dock itself. Drag them to move them around and pick only the ones that make sense to you.</p>
+        <p class="nota">The Pomodoro shows the time left even on its dock icon.</p>
+        <img class="cap-img" src="../img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="Pomodoro widget with 24:54 of focus and settings for focus, break and long break">
+      </article>
+    </div>
+
+    <div class="palco" aria-hidden="true">
+      <div class="palco-tela">
+        <img class="on" src="../img/desktop-1200.webp" width="1200" height="675" loading="lazy" decoding="async" alt="">
+        <img class="alto" src="../img/barra-paineis.webp" width="768" height="880" loading="lazy" decoding="async" alt="">
+        <img src="../img/ilha-agua.webp?v=3" width="652" height="313" loading="lazy" decoding="async" alt="">
+        <img class="alto" src="../img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="palco-pontos"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ilha">
+  <div class="cab revela">
+    <p class="rotulo">Dynamic island</p>
+    <h2>Much more than music. <span class="cinza">It all happens at the top of the screen.</span></h2>
+    <p class="lead-sec">The island shows the music, notifications, reminders and requests from AI, and you answer everything right there, without switching windows. You can also ask it for things: create tasks, schedule events, check the weather. It grows when needed and shrinks back when you get on with your work.</p>
+  </div>
+
+  <div class="bento">
+    <article class="card largo revela">
+      <div class="card-txt">
+        <h3>Lyrics follow the music</h3>
+        <p>With Spotify, YouTube Music or YouTube playing, the lyrics appear next to the player, line by line. Click a line and the song jumps straight to it.</p>
+      </div>
+      <div class="card-img"><img src="../img/ilha-letra.webp?v=3" width="1000" height="313" loading="lazy" decoding="async" alt="Notch-style island coming down from the top of the screen, with the music player and the lyrics next to it"></div>
+    </article>
+    <article class="card revela">
+      <div class="card-txt">
+        <h3>Reply without switching windows</h3>
+        <p>Windows notifications drop from the island with the app's own buttons. Got a message? Type the reply right there and send it.</p>
+      </div>
+      <div class="card-img"><img src="../img/ilha-resposta.webp?v=3" width="572" height="201" loading="lazy" decoding="async" alt="Sample message alert in the island, with a reply field and a Send button"></div>
+    </article>
+    <article class="card revela">
+      <div class="card-txt">
+        <h3>Convert by dropping on the island</h3>
+        <p>Drag files to the island and pick the format that fits: video, audio or archive. No key to hold.</p>
+      </div>
+      <div class="card-img"><img src="../img/conversor-ilha.webp?v=3" width="498" height="265" loading="lazy" decoding="async" alt="Converter options in the island: HD video, video, M4A audio, MP3, WAV, ZIP and 7Z"></div>
+    </article>
+    <article class="card largo revela">
+      <div class="card-txt">
+        <h3>Ask and the island does it</h3>
+        <p>A field below the open island understands requests the way you say them. Create tasks, events, notes and reminders, and complete, reschedule or delete them by intent, like "move the dentist to Monday 3pm". Ask about the weather or start with ? to search the web. Widgets update right away.</p>
+      </div>
+      <div class="card-img"><img src="../img/ilha-assistente.webp?v=3" width="760" height="255" loading="lazy" decoding="async" alt="Chat on the island: a request to create a task, the reply confirming it and the text field with the Auto selector, next to the water reminder"></div>
+    </article>
+  </div>
+
+  <div class="grade-ilha">
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Full player</h3>
+      <p>Cover, title, artist, timeline and the previous, play and next buttons. The bars dance to the actual sound.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Answer the AI</h3>
+      <p>When Claude Code or Antigravity asks to run a command, the island shows the request with Allow and Deny. If the AI asks a question, you pick the answer right there, even several options at once. Nothing is approved on its own.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Reminders on time</h3>
+      <p>Calendar events and tasks with a day and time, like "Call tomorrow 9am", arrive with Snooze 10 min and Done. Meetings with a link get a Join button.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3><a class="mat" href="../blog/en/tasks-notes-focus.html">Focus mode</a></h3>
+      <p>While the timer runs, the ring and the time stay on the island, next to the music. Hover to pause or reset.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Water goal</h3>
+      <p>Today's glasses and a Drank button, without opening any app.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Windows alarms</h3>
+      <p>Alarms and timers from the Windows Clock stay on the island for up to two hours, or until you clear them.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3><a class="mat" href="../blog/en/local-ai.html">AI on your PC, or Claude</a></h3>
+      <p>In the field, pick Auto, Local AI or Claude. Local AI uses Ollama, LM Studio or an optional offline model and runs only on your computer. In Auto, anything it cannot handle goes to the Claude Code installed on your PC.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Works even without AI</h3>
+      <p>Common requests in Portuguese are understood by Dockelo itself, with no AI: tasks, calendar, notes, weather, focus and water. In other languages, the local AI or Claude takes care of them.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Claude Code replies</h3>
+      <p>When Claude Code finishes replying in a session, the reply shows up in an island card, with a Copy button.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="widgets">
+  <div class="cab revela">
+    <p class="rotulo">Widgets</p>
+    <h2>A desktop <span class="cinza">that works for you.</span></h2>
+  </div>
+
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <p class="lead-sec">Put on the desktop only what you want to see. Adjust the size and the spacing between widgets, customize each one and drag them to move them around.</p>
+      <ul class="fichas"><li>Calendar</li><li>Tasks</li><li>Notes</li><li>Board</li><li>Weather</li><li>Stocks</li><li>Screen Time</li><li>Music, Podcasts and TV</li><li>World clocks</li><li>Photos</li><li>Games</li><li>Batteries</li></ul>
+      <p class="nota">The board has To do, Waiting and Done columns: create a task and drag it.</p>
+    </div>
+    <figure class="tela revela"><img src="../img/config-widgets.webp" width="936" height="696" loading="lazy" decoding="async" alt="Dockelo settings on the Widgets tab: widget size, spacing between them and the choice of widget to customize"></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="cab revela">
+    <p class="rotulo">And there is more</p>
+    <h2>The little things <span class="cinza">you miss every day.</span></h2>
+  </div>
+
+  <div class="grade-mais">
+    <article class="mini revela">
+      <div class="mini-img"><img src="../img/conversor-roda.webp" width="296" height="292" loading="lazy" decoding="async" alt="Converter wheel with the formats PNG, BMP, GIF, TIFF, ICO, PDF, ZIP, 7Z, grayscale and shrink"></div>
+      <h3><a class="mat" href="../blog/en/file-converter.html">Converter wheel</a></h3>
+      <p>Hold the key while dragging files and drop them on a slice of the wheel: PNG, PDF, ICO, ZIP and more. It uses what Windows already has, with nothing to download.</p>
+    </article>
+    <article class="mini revela">
+      <div class="mini-img"><img src="../img/pasta.webp" width="500" height="259" loading="lazy" decoding="async" alt="AI folder open in the dock with three apps"></div>
+      <h3><a class="mat" href="../blog/en/folders-and-stacks.html">Folders in the dock</a></h3>
+      <p>Group similar apps into a folder and keep the dock tidy.</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador verde"></span>
+      <h3><a class="mat" href="../blog/en/translator.html">Translator</a></h3>
+      <p>Press Win+T, type or paste the text and the translation shows up beside it, with the language detected automatically. Lists and line breaks stay in place.</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador azul"></span>
+      <h3><a class="mat" href="../blog/en/launcher.html">Launcher</a></h3>
+      <p>Open apps, find files, do math and search the web without taking your hands off the keyboard.</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3><a class="mat" href="../blog/en/clipboard-history.html">Clipboard</a></h3>
+      <p>A history of what you copied, with text, files and images. Turn it on or off in settings.</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador verde"></span>
+      <h3><a class="mat" href="../blog/en/game-mode.html">Game mode</a></h3>
+      <p>With a game in full screen, Dockelo turns off the glass and the background readings until you close the game.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Multiple monitors</h3>
+      <p>The dock on one screen or on all of them, and the brightness of each monitor in the Control Center.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Backup</h3>
+      <p>Save and restore your settings, tasks and notes to a file or to Google Drive.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Four languages</h3>
+      <p>Portuguese, English, Spanish and Chinese.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="personalizar">
+  <div class="cab revela">
+    <p class="rotulo">Customization</p>
+    <h2>Customize almost everything. <span class="cinza">From the dock to the last widget.</span></h2>
+    <p class="lead-sec">Every part of Dockelo has its own appearance options. Change only what you want, your way.</p>
+  </div>
+
+  <div class="grade-jeito">
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Backgrounds</h3>
+      <p>Liquid Glass, glass, Cute, solid color or invisible, chosen separately for the dock, the top bar and the panels. Adjust the opacity and blur of each one.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Liquid Glass</h3>
+      <p>Tune the frost, edge light, reflection and light direction. The lens follows your wallpaper, even an animated one from Wallpaper Engine, and works even without Windows transparency.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Dock</h3>
+      <p>At the bottom, left or right; always visible, as a taskbar or hiding on its own; on the monitor you choose. Icon size, magnification, corners, spacing and distance from the edge.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Top bar</h3>
+      <p>Pick the modules, like CPU and RAM, weather, battery, accessories and Claude, Codex and Antigravity usage, and place each one on the left, center or right. The bar can take the color of the maximized window, and icons can be in color or gray.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Dynamic island</h3>
+      <p>A notch attached to the top or a floating pill, black or Liquid Glass. Adjust the width of the player and notifications and the corners, and turn each feature on separately.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Widgets</h3>
+      <p>Each widget has its own size, background (glass, color, gradient, Cute or none), corners, border, opacity, font and colors. Like a look? Apply it to all of them with one click.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>Animations</h3>
+      <p>The Genie effect when minimizing, windows coming out of the icon when opening and the interface animations, at the speed you prefer. Or none at all.</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3><a class="mat" href="../blog/en/shortcuts.html">Shortcuts</a></h3>
+      <p>Change any keyboard shortcut. The Windows key can open the launcher, and Win+V the dock's clipboard history.</p>
+    </article>
+  </div>
+
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <h2 class="h2-menor"><a class="mat" href="../blog/en/live-wallpaper.html">Live wallpaper. <span class="cinza">Your video in the background.</span></a></h2>
+      <p class="lead-sec">Pick a video from your PC and it loops, with no sound, behind your desktop icons. Use the same one on every monitor or a different one on each. Dockelo’s glass follows the motion.</p>
+      <p class="nota">It comes with four videos ready to use. Adjust the speed, dim the picture and smooth out the loop. The video pauses by itself in games, in full screen and when the screen is locked, and on a laptop it can pause on battery.</p>
+    </div>
+    <figure class="tela revela"><img src="../img/papel-vivo-800.webp" srcset="../img/papel-vivo-800.webp 800w, ../img/papel-vivo.webp 1180w" sizes="(min-width: 900px) 600px, 94vw" width="1180" height="856" loading="lazy" decoding="async" alt="Dockelo settings on the Wallpaper tab: video as wallpaper turned on, video picker, speed, dimming and smooth transition, with a black hole video in the background"></figure>
+  </div>
+  <div class="dupla inversa">
+    <figure class="tela revela"><img src="../img/natal-800.webp" srcset="../img/natal-800.webp 800w, ../img/natal.webp 1499w" sizes="(min-width: 900px) 560px, 94vw" width="1499" height="1079" loading="lazy" decoding="async" alt="Christmas mode: snow falling on the desktop, Santa on the top bar and a hat on the dock"></figure>
+    <div class="dupla-txt revela">
+      <p class="lead-sec">And a bit of fun, whenever you feel like it:</p>
+      <p class="lead-sec"><strong>Christmas mode:</strong> Santa rides his sleigh across the top bar, the dock gets a Santa hat and snow falls on the dock and the widgets.</p>
+    </div>
+  </div>
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <h2 class="h2-menor">New Year mode. <span class="cinza">Fireworks on your wallpaper.</span></h2>
+      <p class="lead-sec">Santa climbs onto the dock, opens a beach chair and sets off the fireworks. They burst on the wallpaper, behind your windows, on every monitor, with a Happy New Year sign.</p>
+      <p class="nota">The party lasts 10 minutes, rests for 15 and starts again. It waits while a game, a full-screen app or Do not disturb is on. Christmas, New Year and the kitten are in Settings, "Appearance", one at a time.</p>
+    </div>
+    <figure class="tela revela"><img src="../img/ano-novo-800.webp" srcset="../img/ano-novo-800.webp 800w, ../img/ano-novo.webp 1254w" sizes="(min-width: 900px) 600px, 94vw" width="1254" height="1043" loading="lazy" decoding="async" alt="New Year mode: Happy New Year 2027 sign and fireworks on the wallpaper, with Santa sitting in a beach chair on top of the dock"></figure>
+  </div>
+  <div class="bloco-gato revela">
+    <h2 class="h2-menor"><a class="mat" href="../blog/en/themed-modes.html">Kitten on the dock. <span class="cinza">Now in any style.</span></a></h2>
+    <p class="lead-sec">Liquid Glass, glass, Cute, solid color or invisible: the kitten lives on all of them. It strolls from side to side, plays with a ball of yarn and takes naps. With a dock on each monitor, it sometimes jumps from one to the other.</p>
+  </div>
+  <figure class="faixa revela"><img src="../img/gatinho.webp" srcset="../img/gatinho-800.webp 800w, ../img/gatinho.webp 1550w" sizes="(min-width: 1200px) 1120px, 94vw" width="1550" height="109" loading="lazy" decoding="async" alt="Kitten sitting on top of the dock"></figure>
+</section>
+
+<section class="sec" id="google">
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <p class="rotulo">Google account · coming soon</p>
+      <h2 class="h2-menor">Coming soon: <span class="cinza">connect your Google account.</span></h2>
+      <p class="lead-sec">Google account sign-in is not available in the app yet and is coming soon in an upcoming update. When it arrives, signing in with Google will be optional, and each part can be turned on or off separately:</p>
+      <ul class="lista"><li><strong>Google Drive:</strong> save and restore Dockelo’s backup in your account. The app only accesses the files it creates itself, not the rest of your Drive.</li><li><strong>Google Calendar:</strong> view, create, edit and delete your events in the app’s calendar.</li><li><strong>Google Tasks:</strong> view, create, edit, complete and delete your tasks in the app.</li></ul>
+      <p class="nota">Data goes directly between your PC and Google. See what the app uses and where it goes in the <a class="priv" href="../privacy.html">Privacy Policy</a>.</p>
+    </div>
+    <figure class="tela revela"><img src="../img/config-google.webp" width="936" height="696" loading="lazy" decoding="async" alt="Dockelo settings in the Google Account section, with the buttons to sign in with Google"></figure>
+  </div>
+</section>
+
+<section class="sec fim revela">
+  <img src="../icone.png" alt="" width="84" height="84" class="fim-icone">
+  <h2>Try it for 7 days. <span class="cinza">Without paying anything.</span></h2>
+  <p class="lead">Install it from the Microsoft Store and use Dockelo for 7 days. If you like it, buy it through the Store itself and keep everything just as it is.</p>
+  <div class="acoes">
+    <a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg><span>Open in the Microsoft Store</span></a>
+  </div>
+</section>
+
+<section class="sec perguntas" id="perguntas">
+  <div class="cab revela">
+    <p class="rotulo">Questions</p>
+    <h2>Before you install.</h2>
+  </div>
+  <div class="faq revela">
+    <details>
+      <summary>Is Dockelo free?</summary>
+      <p>No. It is sold on the Microsoft Store and has a 7-day free trial. During the trial you use the app as much as you like; after that, you buy it through the Store itself.</p>
+    </details>
+    <details>
+      <summary>Which version of Windows does it run on?</summary>
+      <p>Dockelo runs on Windows 10 and Windows 11 and is installed from the Microsoft Store.</p>
+    </details>
+    <details>
+      <summary>Does it slow down my PC?</summary>
+      <p>It was made to be light. With a game in full screen, game mode turns off the glass and the background readings until the game closes.</p>
+    </details>
+    <details>
+      <summary>Do I need an account to use it?</summary>
+      <p>No. The Google account, coming soon, will be optional and only for the Drive backup, Calendar and Tasks. Without it, everything stays on your computer.</p>
+    </details>
+    <details>
+      <summary>Do I need to pay for an AI to use the island assistant?</summary>
+      <p>No. The local AI is free and runs only on your computer, and common requests in Portuguese are understood by Dockelo itself. Claude is used only if you have Claude Code installed and choose Claude or Auto. Your Google events and tasks are never sent to Claude.</p>
+    </details>
+    <details>
+      <summary>What happens to my data?</summary>
+      <p>Dockelo has no servers of its own, collects no usage statistics and shows no ads. Your data stays on your computer. The details are in the <a class="priv" href="../privacy.html">Privacy Policy</a>.</p>
+    </details>
+    <details>
+      <summary>Did DockProductivity become Dockelo?</summary>
+      <p>Yes. It is the same app, now called Dockelo.</p>
+    </details>
+    <details>
+      <summary>I found a problem. How do I reach you?</summary>
+      <p>Join the <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Dockelo group on Telegram</a>. That is where I answer questions, problems and suggestions.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="#inicio"><img src="../icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="Footer">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a class="blog" href="../blog/en/">Blog</a>
+      <a class="priv" href="../privacy.html">Privacy</a>
+      <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram group</a>
+    </nav>
+  </div>
+  <nav class="idiomas" aria-label="This page in other languages"><a href="../pt/" lang="pt-BR">Português</a><a href="../en/" lang="en" aria-current="page">English</a><a href="../es/" lang="es">Español</a><a href="../zh/" lang="zh-TW">中文</a></nav>
+  <p class="assina">Dockelo, by Alexandre Bett Solutions.</p>
+</footer>
+
+<script>
+(function(){var s=document.getElementById('idioma');if(!s)return;var a=s.value;
+s.addEventListener('change',function(){try{localStorage.setItem('dockelo-idioma',s.options[s.selectedIndex].getAttribute('data-l'))}catch(e){}location.href=s.value});
+addEventListener('pageshow',function(){s.value=a})})();
+</script>
+</body>
+</html>

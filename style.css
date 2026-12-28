@@ -448,3 +448,9 @@ kbd{display:inline-block;min-width:1.9em;padding:2px 8px;border:1px solid var(--
   .recentes a{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}
   .recentes time{grid-column:2}
 }
+
+/* Título da home que leva à matéria */
+.mat{color:inherit;text-decoration:none}
+.mat::after{content:"";display:inline-block;width:.38em;height:.38em;margin-left:.42em;border:solid var(--dim2);border-width:.1em .1em 0 0;transform:translateY(-.12em) rotate(45deg);transition:transform .2s,border-color .2s}
+.mat:hover::after,.mat:focus-visible::after{border-color:var(--ink);transform:translate(.14em,-.12em) rotate(45deg)}
+@media (prefers-reduced-motion:reduce){.mat::after{transition:none}}

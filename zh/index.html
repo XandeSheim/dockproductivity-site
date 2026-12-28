@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dockelo：Windows 10 和 11 的 Dock、頂端列與小工具</title>
+<meta name="description" content="以玻璃質感的 Dock 取代 Windows 10 和 11 的工作列，並加上頂端選單列、動態島與小工具。Microsoft Store 提供 7 天免費試用。">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dockelo">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="Dockelo：Windows 10 和 11 的 Dock、頂端列與小工具">
+<meta property="og:description" content="以玻璃質感的 Dock 取代 Windows 10 和 11 的工作列，並加上頂端選單列、動態島與小工具。Microsoft Store 提供 7 天免費試用。">
+<meta property="og:url" content="https://dockelo.app/zh/">
+<meta property="og:image" content="https://dockelo.app/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dockelo.app/zh/">
+<link rel="alternate" hreflang="pt-BR" href="https://dockelo.app/pt/">
+<link rel="alternate" hreflang="en" href="https://dockelo.app/en/">
+<link rel="alternate" hreflang="es" href="https://dockelo.app/es/">
+<link rel="alternate" hreflang="zh-TW" href="https://dockelo.app/zh/">
+<link rel="alternate" hreflang="x-default" href="https://dockelo.app/">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css?v=14">
+<script>document.documentElement.className="js"</script>
+<script src="../site.js?v=6" defer></script>
+</head>
+<body class="home">
+
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="../icone.png" alt="" width="30" height="30">Dockelo</a>
+  <div class="topo-dir">
+    <select class="idioma" id="idioma" aria-label="語言">
+      <option value="../pt/" data-l="pt" lang="pt-BR">Português</option>
+      <option value="../en/" data-l="en" lang="en">English</option>
+      <option value="../es/" data-l="es" lang="es">Español</option>
+      <option value="../zh/" data-l="zh" lang="zh-TW" selected>中文</option>
+    </select>
+    <a class="btn btn-claro btn-p" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">免費試用</a>
+  </div>
+</header>
+
+<nav class="abas" aria-label="頁面導覽">
+  <a href="#inicio">首頁</a>
+  <a href="#recursos">功能</a>
+  <a href="#ilha">動態島</a>
+  <a href="#widgets">小工具</a>
+  <a href="#personalizar">個人化</a>
+  <a href="#perguntas">常見問題</a>
+  <a class="blog" href="../blog/zh/">部落格</a>
+</nav>
+
+<main>
+
+<section class="hero" id="inicio">
+  <p class="selo"><span class="ponto"></span><span>適用於 Windows 10 和 11 · 7 天免費試用</span></p>
+  <h1>一切隨手可得。<br><span class="cinza">從不礙事。</span></h1>
+  <p class="lead"><strong>Dockelo</strong> 以玻璃質感的 Dock 取代工作列，在螢幕頂端加上選單列，還帶來幫你處理日常大小事的小工具。輕巧、美觀，隨你設定。</p>
+  <div class="acoes">
+    <a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg><span>在 Microsoft Store 免費試用</span></a>
+    <a class="btn btn-escuro" href="#recursos">看看它能做什麼</a>
+  </div>
+  <p class="miudo">7 天內盡情使用。之後可直接在 Microsoft Store 購買。</p>
+  <p class="aviso-nome">DockProductivity 現已更名為 Dockelo。同一款應用程式，換了新名字。</p>
+
+  <figure class="tela tela-hero revela">
+    <img src="../img/promo-1200.webp" srcset="../img/promo-800.webp 800w, ../img/promo-1200.webp 1200w, ../img/promo.webp 1920w" sizes="(min-width: 1200px) 1120px, 94vw" width="1920" height="1080" alt="Dockelo 介紹影片：App 圖示位於中央，四周是音樂、時鐘、天氣、看板、耳機電量、筆記、行事曆和工作小工具" fetchpriority="high">
+    <video id="video-topo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <button id="botao-topo" class="botao-topo" type="button" hidden aria-label="播放或暫停影片"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path class="ic-play" fill="currentColor" d="M4 2l10 6-10 6z"/><path class="ic-pausa" fill="currentColor" d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"/></svg></button>
+  </figure>
+</section>
+
+<section class="sec camadas" id="recursos">
+  <div class="cab revela">
+    <p class="rotulo">四個層次</p>
+    <h2>更安靜的 Windows。<span class="cinza">一切各就各位。</span></h2>
+  </div>
+
+  <div class="camadas-grade">
+    <div class="caps">
+      <article class="cap on" data-i="0">
+        <span class="num">01</span>
+        <h3><a class="mat" href="../blog/zh/dock.html">Dock</a></h3>
+        <p>你的應用程式放在玻璃質感的 Dock 裡，滑鼠移過時圖示會放大，動畫流暢。可以釘選程式和捷徑、加入分隔線、更換任何應用程式的圖示，並把它們整理進資料夾。「下載項目」和「資源回收筒」隨時都在手邊。</p>
+        <p class="nota">可以自動隱藏，也可以當作工作列使用，顯示在一台或所有螢幕上。</p>
+        <img class="cap-img" src="../img/desktop-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="螢幕底部的 Dockelo Dock，頂端是選單列">
+      </article>
+      <article class="cap" data-i="1">
+        <span class="num">02</span>
+        <h3><a class="mat" href="../blog/zh/top-bar.html">頂端列</a></h3>
+        <p>附行事曆和通知的時鐘、處理器與記憶體使用量、天氣以及系統匣圖示。按一下就能開啟控制中心，裡面有 Wi-Fi、藍牙、音量、每個螢幕的亮度和夜間光線。</p>
+        <p class="nota">可以把各個模組放在左側、中間或右側。</p>
+        <img class="cap-img alto" src="../img/barra-paineis.webp" width="768" height="880" loading="lazy" decoding="async" alt="控制中心，包含 Wi-Fi、藍牙、螢幕亮度、音量、鍵盤和電源，旁邊是通知中心">
+      </article>
+      <article class="cap" data-i="2">
+        <span class="num">03</span>
+        <h3><a class="mat" href="../blog/zh/dynamic-island.html">動態島</a></h3>
+        <p>螢幕頂端的動態島會顯示音樂、通知、提醒和 AI 的請求。需要時展開，你繼續工作時又縮回原樣。</p>
+        <p class="nota">它也會提醒你喝水、配合專注模式，還能轉檔。</p>
+        <img class="cap-img" src="../img/ilha-agua.webp?v=3" width="652" height="313" loading="lazy" decoding="async" alt="展開的動態島，顯示音樂播放器和喝水提醒，已喝 3 杯，共 8 杯">
+      </article>
+      <article class="cap" data-i="3">
+        <span class="num">04</span>
+        <h3><a class="mat" href="../blog/zh/widgets.html">小工具</a></h3>
+        <p>行事曆、工作、筆記、看板、天氣等等，可以放在桌面上，也可以放在 Dock 裡。拖曳就能調整位置，只挑你需要的就好。</p>
+        <p class="nota">番茄鐘甚至會在 Dock 圖示上顯示剩餘時間。</p>
+        <img class="cap-img" src="../img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="番茄鐘小工具，專注剩餘 24:54，可設定專注、休息和長休息">
+      </article>
+    </div>
+
+    <div class="palco" aria-hidden="true">
+      <div class="palco-tela">
+        <img class="on" src="../img/desktop-1200.webp" width="1200" height="675" loading="lazy" decoding="async" alt="">
+        <img class="alto" src="../img/barra-paineis.webp" width="768" height="880" loading="lazy" decoding="async" alt="">
+        <img src="../img/ilha-agua.webp?v=3" width="652" height="313" loading="lazy" decoding="async" alt="">
+        <img class="alto" src="../img/pomodoro.webp" width="336" height="446" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="palco-pontos"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ilha">
+  <div class="cab revela">
+    <p class="rotulo">動態島</p>
+    <h2>不只是音樂，<span class="cinza">一切都在螢幕頂端。</span></h2>
+    <p class="lead-sec">動態島會顯示音樂、通知、提醒和 AI 的請求，你直接在上面回覆，不必切換視窗。你也可以請它幫忙：建立工作、安排活動、查詢天氣。需要時展開，你繼續工作時又縮回原樣。</p>
+  </div>
+
+  <div class="bento">
+    <article class="card largo revela">
+      <div class="card-txt">
+        <h3>歌詞跟著音樂走</h3>
+        <p>播放 Spotify、YouTube Music 或 YouTube 時，歌詞會逐行顯示在播放器旁邊。點一下某句歌詞，音樂就會跳到那裡。</p>
+      </div>
+      <div class="card-img"><img src="../img/ilha-letra.webp?v=3" width="1000" height="313" loading="lazy" decoding="async" alt="瀏海造型的動態島從螢幕頂端延伸而出，左邊是音樂播放器，右邊是歌詞"></div>
+    </article>
+    <article class="card revela">
+      <div class="card-txt">
+        <h3>不必切換視窗就能回覆</h3>
+        <p>Windows 通知會從動態島落下，並帶有應用程式自己的按鈕。收到訊息了？直接在上面輸入回覆並送出。</p>
+      </div>
+      <div class="card-img"><img src="../img/ilha-resposta.webp?v=3" width="572" height="201" loading="lazy" decoding="async" alt="動態島中的範例訊息通知，附有回覆欄位和傳送按鈕"></div>
+    </article>
+    <article class="card revela">
+      <div class="card-txt">
+        <h3>拖到動態島就能轉檔</h3>
+        <p>把檔案拖到動態島，選擇適合的格式：影片、音訊或壓縮檔。不必按住任何按鍵。</p>
+      </div>
+      <div class="card-img"><img src="../img/conversor-ilha.webp?v=3" width="498" height="265" loading="lazy" decoding="async" alt="動態島中的轉檔選項：HD 影片、影片、M4A 音訊、MP3、WAV、ZIP 和 7Z"></div>
+    </article>
+    <article class="card largo revela">
+      <div class="card-txt">
+        <h3>說一聲，動態島就幫你做</h3>
+        <p>展開的動態島下方有一個輸入框，能聽懂你平常的說法。建立工作、活動、筆記和提醒，也能依你的意思完成、改期或刪除，例如「把牙醫改到星期一下午 3 點」。也可以問天氣，或以 ? 開頭在網路上搜尋。小工具會立即更新。</p>
+      </div>
+      <div class="card-img"><img src="../img/ilha-assistente.webp?v=3" width="760" height="255" loading="lazy" decoding="async" alt="動態島上的對話：請它建立一項工作、確認的回覆，以及帶有 Auto 選擇器的文字欄位，旁邊是喝水提醒"></div>
+    </article>
+  </div>
+
+  <div class="grade-ilha">
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>完整播放器</h3>
+      <p>封面、標題、演出者、時間軸，以及上一首、播放和下一首按鈕。小長條會跟著真正的聲音跳動。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>回覆 AI</h3>
+      <p>Claude Code 或 Antigravity 要求執行指令時，動態島會顯示請求，並提供「允許」和「拒絕」。AI 提出問題時，你可以直接在上面選擇答案，甚至一次選好幾個。不會自動核准任何事。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>準時提醒</h3>
+      <p>行事曆活動和有日期時間的工作，例如「明天 9 點打電話」，會附上「延後 10 分鐘」和「完成」。有連結的會議還會有「加入」按鈕。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3><a class="mat" href="../blog/zh/tasks-notes-focus.html">專注模式</a></h3>
+      <p>計時器執行時，圓環和時間會留在動態島上，就在音樂旁邊。把滑鼠移上去就能暫停或歸零。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>喝水目標</h3>
+      <p>今天喝了幾杯和「喝了」按鈕，不必打開任何應用程式。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Windows 鬧鐘</h3>
+      <p>Windows 時鐘的鬧鐘和計時器會留在動態島上最多兩小時，或直到你清除為止。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3><a class="mat" href="../blog/zh/local-ai.html">電腦上的 AI 或 Claude</a></h3>
+      <p>在輸入框中選擇 Auto、本機 AI 或 Claude。本機 AI 使用 Ollama、LM Studio 或選用的離線模型，只在你的電腦上執行。在 Auto 模式下，它處理不了的請求會交給電腦上安裝的 Claude Code。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>不用 AI 也能用</h3>
+      <p>常見的葡萄牙文請求由 Dockelo 自己理解，不需要 AI：工作、日曆、筆記、天氣、專注和喝水。其他語言則由本機 AI 或 Claude 處理。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Claude Code 的回覆</h3>
+      <p>Claude Code 在某個工作階段回覆完畢時，回覆會出現在動態島的卡片上，並附有「複製」按鈕。</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="widgets">
+  <div class="cab revela">
+    <p class="rotulo">小工具</p>
+    <h2>讓桌面<span class="cinza">為你工作。</span></h2>
+  </div>
+
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <p class="lead-sec">桌面上只放你想看的內容。調整小工具的大小和間距，逐一自訂，拖曳就能調整位置。</p>
+      <ul class="fichas"><li>行事曆</li><li>工作</li><li>筆記</li><li>看板</li><li>天氣</li><li>股市</li><li>螢幕使用時間</li><li>音樂、Podcast 與 TV</li><li>世界時鐘</li><li>照片</li><li>遊戲</li><li>電池</li></ul>
+      <p class="nota">看板有「待辦」、「等待中」和「已完成」三欄：建立工作後拖過去就好。</p>
+    </div>
+    <figure class="tela revela"><img src="../img/config-widgets.webp" width="936" height="696" loading="lazy" decoding="async" alt="Dockelo 設定中的小工具分頁：小工具大小、間距以及要自訂的小工具"></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="cab revela">
+    <p class="rotulo">還有更多</p>
+    <h2>那些細節，<span class="cinza">每天都用得上。</span></h2>
+  </div>
+
+  <div class="grade-mais">
+    <article class="mini revela">
+      <div class="mini-img"><img src="../img/conversor-roda.webp" width="296" height="292" loading="lazy" decoding="async" alt="轉檔轉盤，包含 PNG、BMP、GIF、TIFF、ICO、PDF、ZIP、7Z、灰階和縮小"></div>
+      <h3><a class="mat" href="../blog/zh/file-converter.html">轉檔轉盤</a></h3>
+      <p>拖曳檔案時按住按鍵，再放到轉盤的其中一格：PNG、PDF、ICO、ZIP 等等。使用 Windows 內建的功能，什麼都不用下載。</p>
+    </article>
+    <article class="mini revela">
+      <div class="mini-img"><img src="../img/pasta.webp" width="500" height="259" loading="lazy" decoding="async" alt="Dock 中開啟的 AI 資料夾，裡面有三個應用程式"></div>
+      <h3><a class="mat" href="../blog/zh/folders-and-stacks.html">Dock 資料夾</a></h3>
+      <p>把同類的應用程式放進一個資料夾，讓 Dock 保持整潔。</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador verde"></span>
+      <h3><a class="mat" href="../blog/zh/translator.html">翻譯</a></h3>
+      <p>按下 Win+T，輸入或貼上文字，譯文就會出現在旁邊，並自動偵測語言。清單和換行都會保留原樣。</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador azul"></span>
+      <h3><a class="mat" href="../blog/zh/launcher.html">啟動器</a></h3>
+      <p>開啟應用程式、尋找檔案、計算和網頁搜尋，雙手不必離開鍵盤。</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3><a class="mat" href="../blog/zh/clipboard-history.html">剪貼簿</a></h3>
+      <p>保留你複製過的文字、檔案和圖片。可以在設定中開啟或關閉。</p>
+    </article>
+    <article class="mini meia sem-img revela">
+      <span class="marcador verde"></span>
+      <h3><a class="mat" href="../blog/zh/game-mode.html">遊戲模式</a></h3>
+      <p>全螢幕玩遊戲時，Dockelo 會關閉玻璃效果和背景讀取，直到你關閉遊戲。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>多螢幕</h3>
+      <p>Dock 可以只顯示在一個螢幕上，也可以顯示在所有螢幕上；在控制中心裡可以調整每台螢幕的亮度。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>備份</h3>
+      <p>把設定、工作和筆記儲存到檔案或 Google 雲端硬碟，並隨時還原。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>四種語言</h3>
+      <p>葡萄牙文、英文、西班牙文和中文。</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="personalizar">
+  <div class="cab revela">
+    <p class="rotulo">個人化</p>
+    <h2>幾乎一切都能自訂，<span class="cinza">從 Dock 到每個小工具。</span></h2>
+    <p class="lead-sec">Dockelo 的每個部分都有自己的外觀選項。只改你想改的，照你的方式。</p>
+  </div>
+
+  <div class="grade-jeito">
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>背景</h3>
+      <p>Liquid Glass、玻璃、Cute、純色或隱形，Dock、頂端列和面板可以分別選擇。每個都能調整不透明度和模糊。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>Liquid Glass</h3>
+      <p>調整霧面、邊緣光、反光和光線方向。鏡頭效果會跟著桌布，連 Wallpaper Engine 的動態桌布也可以，即使 Windows 沒有開啟透明效果也能用。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>Dock</h3>
+      <p>放在下方、左側或右側；一直顯示、當作工作列，或自動隱藏；放在你選的螢幕上。圖示大小、放大效果、圓角、間距和與邊緣的距離都能調。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>頂端列</h3>
+      <p>挑選模組，例如 CPU 和記憶體、天氣、電池、配件，以及 Claude、Codex 和 Antigravity 的用量，並把每個放在左邊、中間或右邊。頂端列可以套用最大化視窗的顏色，圖示可以是彩色或灰色。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3>動態島</h3>
+      <p>貼在頂端的瀏海或浮動的膠囊，黑色或 Liquid Glass。調整播放器和通知的寬度與圓角，每項功能也能分別開關。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador verde"></span>
+      <h3>小工具</h3>
+      <p>每個小工具都有自己的大小、背景（玻璃、純色、漸層、Cute 或無）、圓角、邊框、不透明度、字型和顏色。喜歡某個樣式？按一下就能套用到全部。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador azul"></span>
+      <h3>動畫</h3>
+      <p>最小化時的神奇效果、開啟時視窗從圖示飛出，以及介面動畫，速度隨你調整。也可以全部關掉。</p>
+    </article>
+    <article class="mini sem-img revela">
+      <span class="marcador laranja"></span>
+      <h3><a class="mat" href="../blog/zh/shortcuts.html">快速鍵</a></h3>
+      <p>任何鍵盤快速鍵都能更改。Windows 鍵可以開啟啟動器，Win+V 可以開啟 Dock 的剪貼簿歷史記錄。</p>
+    </article>
+  </div>
+
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <h2 class="h2-menor"><a class="mat" href="../blog/zh/live-wallpaper.html">動態桌布。<span class="cinza">讓影片成為背景。</span></a></h2>
+      <p class="lead-sec">從電腦選一段影片，它就會在桌面圖示後方靜音循環播放。所有螢幕可以用同一段，也可以每個螢幕各用一段。Dockelo 的玻璃效果會跟著畫面變化。</p>
+      <p class="nota">內建四段現成影片。可以調整速度、調暗畫面，並讓循環銜接更平順。玩遊戲、全螢幕或鎖定螢幕時，影片會自動暫停，筆電使用電池時也可以設定暫停。</p>
+    </div>
+    <figure class="tela revela"><img src="../img/papel-vivo-800.webp" srcset="../img/papel-vivo-800.webp 800w, ../img/papel-vivo.webp 1180w" sizes="(min-width: 900px) 600px, 94vw" width="1180" height="856" loading="lazy" decoding="async" alt="Dockelo 設定的桌布分頁：已開啟影片桌布，可選擇影片、調整速度、調暗和平順轉場，背景是黑洞影片"></figure>
+  </div>
+  <div class="dupla inversa">
+    <figure class="tela revela"><img src="../img/natal-800.webp" srcset="../img/natal-800.webp 800w, ../img/natal.webp 1499w" sizes="(min-width: 900px) 560px, 94vw" width="1499" height="1079" loading="lazy" decoding="async" alt="聖誕模式：桌面上飄著雪，頂端列有聖誕老人，Dock 戴著帽子"></figure>
+    <div class="dupla-txt revela">
+      <p class="lead-sec">還有一點趣味，想要時就打開：</p>
+      <p class="lead-sec"><strong>聖誕模式：</strong>聖誕老人駕著雪橇從頂端列經過，Dock 戴上聖誕帽，雪花飄落在 Dock 和小工具上。</p>
+    </div>
+  </div>
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <h2 class="h2-menor">新年模式。<span class="cinza">桌布上的煙火。</span></h2>
+      <p class="lead-sec">聖誕老人爬上 Dock，打開沙灘椅，然後施放煙火。煙火會在每個螢幕的桌布上、你的視窗後方綻放，還有新年快樂的字樣。</p>
+      <p class="nota">慶祝持續 10 分鐘，休息 15 分鐘後再次開始。玩遊戲、全螢幕或開啟「勿擾」時會先暫停。聖誕、新年和小貓都在「設定」的「外觀」中，一次只能選一個。</p>
+    </div>
+    <figure class="tela revela"><img src="../img/ano-novo-800.webp" srcset="../img/ano-novo-800.webp 800w, ../img/ano-novo.webp 1254w" sizes="(min-width: 900px) 600px, 94vw" width="1254" height="1043" loading="lazy" decoding="async" alt="新年模式：桌布上有 Happy New Year 2027 字樣和煙火，聖誕老人坐在 Dock 上的沙灘椅"></figure>
+  </div>
+  <div class="bloco-gato revela">
+    <h2 class="h2-menor"><a class="mat" href="../blog/zh/themed-modes.html">Dock 上的小貓。<span class="cinza">現在適用於任何樣式。</span></a></h2>
+    <p class="lead-sec">Liquid Glass、玻璃、Cute、純色或隱形，小貓都能住在上面。牠會來回散步、玩毛線球，還會打個盹。如果每個螢幕都有 Dock，牠有時會從一個跳到另一個。</p>
+  </div>
+  <figure class="faixa revela"><img src="../img/gatinho.webp" srcset="../img/gatinho-800.webp 800w, ../img/gatinho.webp 1550w" sizes="(min-width: 1200px) 1120px, 94vw" width="1550" height="109" loading="lazy" decoding="async" alt="坐在 Dock 上的小貓"></figure>
+</section>
+
+<section class="sec" id="google">
+  <div class="dupla">
+    <div class="dupla-txt revela">
+      <p class="rotulo">Google 帳戶 · 即將推出</p>
+      <h2 class="h2-menor">即將推出：<span class="cinza">連結你的 Google 帳戶。</span></h2>
+      <p class="lead-sec">應用程式目前尚未提供 Google 帳戶連結，將在近期的更新中推出。推出後，使用 Google 登入是選用的，每個部分都可以分別開啟或關閉：</p>
+      <ul class="lista"><li><strong>Google 雲端硬碟：</strong>在你的帳戶中儲存和還原 Dockelo 的備份。應用程式只能存取它自己建立的檔案，無法存取雲端硬碟中的其他內容。</li><li><strong>Google 日曆：</strong>在應用程式的行事曆中檢視、建立、編輯和刪除你的活動。</li><li><strong>Google 工作：</strong>在應用程式中檢視、建立、編輯、完成和刪除你的工作。</li></ul>
+      <p class="nota">資料直接在你的電腦和 Google 之間傳輸。應用程式使用了哪些資料、傳送到哪裡，請參閱<a class="priv" href="../privacy-zh.html">隱私權政策</a>。</p>
+    </div>
+    <figure class="tela revela"><img src="../img/config-google.webp" width="936" height="696" loading="lazy" decoding="async" alt="Dockelo 設定中的 Google 帳戶區段，附有使用 Google 登入的按鈕"></figure>
+  </div>
+</section>
+
+<section class="sec fim revela">
+  <img src="../icone.png" alt="" width="84" height="84" class="fim-icone">
+  <h2>免費試用 7 天。<span class="cinza">完全不用付費。</span></h2>
+  <p class="lead">從 Microsoft Store 安裝，免費使用 Dockelo 7 天。喜歡的話，直接在 Store 購買，一切照舊。</p>
+  <div class="acoes">
+    <a class="btn btn-claro" href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg><span>在 Microsoft Store 中開啟</span></a>
+  </div>
+</section>
+
+<section class="sec perguntas" id="perguntas">
+  <div class="cab revela">
+    <p class="rotulo">常見問題</p>
+    <h2>安裝之前。</h2>
+  </div>
+  <div class="faq revela">
+    <details>
+      <summary>Dockelo 是免費的嗎？</summary>
+      <p>不是。它在 Microsoft Store 販售，提供 7 天免費試用。試用期間可以盡情使用；之後可直接在 Store 購買。</p>
+    </details>
+    <details>
+      <summary>支援哪些 Windows 版本？</summary>
+      <p>Dockelo 支援 Windows 10 和 Windows 11，透過 Microsoft Store 安裝。</p>
+    </details>
+    <details>
+      <summary>會讓電腦變慢嗎？</summary>
+      <p>它在設計上就很輕巧。全螢幕玩遊戲時，遊戲模式會關閉玻璃效果和背景讀取，直到遊戲關閉。</p>
+    </details>
+    <details>
+      <summary>需要帳戶才能使用嗎？</summary>
+      <p>不需要。即將推出的 Google 帳戶是選用的，只用於雲端硬碟備份、日曆和工作。不登入時，所有資料都保存在你的電腦上。</p>
+    </details>
+    <details>
+      <summary>使用動態島助理需要付費購買 AI 嗎？</summary>
+      <p>不需要。本機 AI 免費，只在你的電腦上執行；常見的葡萄牙文請求則由 Dockelo 自己理解。只有在你安裝了 Claude Code 並選擇 Claude 或 Auto 時才會用到 Claude。你的 Google 活動和工作永遠不會傳送給 Claude。</p>
+    </details>
+    <details>
+      <summary>我的資料會怎麼處理？</summary>
+      <p>Dockelo 沒有自己的伺服器，不收集使用統計，也不顯示廣告。你的資料保存在你的電腦上。詳情請參閱<a class="priv" href="../privacy-zh.html">隱私權政策</a>。</p>
+    </details>
+    <details>
+      <summary>DockProductivity 改名為 Dockelo 了嗎？</summary>
+      <p>是的。還是同一款應用程式，現在叫 Dockelo。</p>
+    </details>
+    <details>
+      <summary>發現問題了，要怎麼聯絡你？</summary>
+      <p>請加入 <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Dockelo 的 Telegram 群組</a>。我會在那裡回覆疑問、問題回報和建議。</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-linha">
+    <a class="marca" href="#inicio"><img src="../icone.png" alt="" width="26" height="26">Dockelo</a>
+    <nav aria-label="頁尾">
+      <a href="https://apps.microsoft.com/detail/9NKN5P7B4V4Z" rel="noopener">Microsoft Store</a>
+      <a class="blog" href="../blog/zh/">部落格</a>
+      <a class="priv" href="../privacy-zh.html">隱私權</a>
+      <a href="https://t.me/+w2-54C8pIbZiZWUx" rel="noopener">Telegram 群組</a>
+    </nav>
+  </div>
+  <nav class="idiomas" aria-label="本頁的其他語言版本"><a href="../pt/" lang="pt-BR">Português</a><a href="../en/" lang="en">English</a><a href="../es/" lang="es">Español</a><a href="../zh/" lang="zh-TW" aria-current="page">中文</a></nav>
+  <p class="assina">Dockelo，由 Alexandre Bett Solutions 製作。</p>
+</footer>
+
+<script>
+(function(){var s=document.getElementById('idioma');if(!s)return;var a=s.value;
+s.addEventListener('change',function(){try{localStorage.setItem('dockelo-idioma',s.options[s.selectedIndex].getAttribute('data-l'))}catch(e){}location.href=s.value});
+addEventListener('pageshow',function(){s.value=a})})();
+</script>
+</body>
+</html>
