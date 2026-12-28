@@ -1,7 +1,25 @@
 {
  "autor": "Alexandre Bett Hillesheim",
- "mais_recente": 22,
+ "mais_recente": 23,
  "materias": [
+  {
+   "n": 23,
+   "publicada": "2026-12-28T10:42:00-03:00",
+   "atualizada": "2026-12-28T10:42:00-03:00",
+   "titulo": {
+    "pt": "Novidades do Dockelo: o que mudou da 2.1.2 à 2.7.1",
+    "en": "What's new in Dockelo: from 2.1.2 to 2.7.1",
+    "es": "Novedades de Dockelo: de la 2.1.2 a la 2.7.1",
+    "zh": "Dockelo 新功能：從 2.1.2 到 2.7.1"
+   },
+   "url": {
+    "pt": "https://dockelo.app/blog/novidades-2-7-1.html",
+    "en": "https://dockelo.app/blog/en/whats-new-2-7-1.html",
+    "es": "https://dockelo.app/blog/es/novedades-2-7-1.html",
+    "zh": "https://dockelo.app/blog/zh/whats-new-2-7-1.html"
+   },
+   "capa": "https://dockelo.app/img/blog/capa-novidades.webp"
+  },
   {
    "n": 22,
    "publicada": "2026-12-26T16:02:00-03:00",
