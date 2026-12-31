@@ -48,7 +48,7 @@
 <main>
 
 <section class="hero hero-priv" id="resumo">
-  <p class="selo"><span class="ponto"></span><span>Política de privacidad · actualizada el 21 de diciembre de 2026</span></p>
+  <p class="selo"><span class="ponto"></span><span>Política de privacidad · actualizada el 31 de diciembre de 2026</span></p>
   <h1>Tus datos se quedan<br><span class="cinza">en tu computadora.</span></h1>
   <p class="lead"><strong>Dockelo</strong> no tiene servidores propios, no recopila estadísticas de uso, no muestra anuncios y no vende tus datos. La app solo usa internet para las funciones descritas aquí, hablando directamente con cada servicio.</p>
   <p class="miudo">Dockelo es publicado por Alexandre Bett Solutions ("nosotros"). Esta política se aplica a la app para Windows y a este sitio, dockelo.app.</p>
@@ -70,7 +70,7 @@
 <li>configuración, apps fijadas, carpetas e iconos personalizados;</li>
 <li>tareas, notas, tablero, eventos creados en la app y tiempos del Pomodoro;</li>
 <li>historial del portapapeles (textos, archivos e imágenes copiados), si esa función está activada. Lo que los gestores de contraseñas marcan como "no guardar" queda fuera;</li>
-<li>tiempo de uso de las apps, si agregas el widget Tiempo de uso (hasta 30 días).</li>
+<li>tiempo de uso de las apps y de los sitios abiertos en el navegador (solo el dominio, y nunca de ventanas privadas), si agregas el widget Tiempo de uso (hasta 30 días).</li>
 </ul>
 <p>Solo para mostrarlo en pantalla, la app también lee de Windows las notificaciones, lo que se está reproduciendo, las citas del calendario, las fotos de la carpeta Imágenes, los iconos de la bandeja y el estado del PC (batería, procesador, memoria, red). El widget Juegos lee los juegos recientes de Steam instalado en el PC.</p>
   </div>
@@ -84,7 +84,7 @@
   <div class="prosa revela">
 <p>Cada servicio recibe la solicitud y, como en cualquier acceso a internet, la dirección IP de tu computadora.</p>
 <ul class="lista">
-<li><strong>Clima:</strong> el nombre de la ciudad que escribas o, sin ciudad, la ubicación de Windows (si la permitiste) va a <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, que devuelve el pronóstico.</li>
+<li><strong>Clima:</strong> el nombre de la ciudad que escribas o, sin ciudad, la ubicación de Windows (si la permitiste) va a <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, que devuelve el pronóstico. Si Open-Meteo no encuentra la ciudad, el nombre va a OpenStreetMap (Nominatim); si no está disponible, las coordenadas van a MET Norway. Sin ciudad escrita y sin la ubicación de Windows, la app estima dónde estás por la dirección IP, con GeoJS o ipwho.is. Para evitarlo, escribe una ciudad.</li>
 <li><strong>Sugerencias de búsqueda web:</strong> lo que escribes en la búsqueda web del lanzador va a Google o DuckDuckGo para sugerir términos. Puedes desactivarlo en la configuración. Al buscar, el término se abre en el buscador que elegiste.</li>
 <li><strong>Traductor (Win+T):</strong> el texto que escribes o pegas en el traductor va a Google Traductor, que devuelve la traducción y el idioma detectado. El texto solo se envía con el traductor abierto y mientras escribes en él; Dockelo no lo guarda después de cerrar el panel. Puedes desactivar el traductor en Configuración, "Lanzador", "Traductor". Consulta la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a>.</li>
 <li><strong>Uso de Claude y Codex:</strong> la app usa el inicio de sesión que esos programas ya guardaron en el PC para consultar los límites de tu plan en <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> u <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. Tus conversaciones y archivos no se envían.</li>
@@ -94,7 +94,9 @@
 <li><strong>Widget Bolsa:</strong> los símbolos y nombres de acciones que sigues o buscas van a Yahoo Finance.</li>
 <li><strong>Widget Música, Podcasts y TV:</strong> el país configurado en Windows va a Apple, que devuelve las listas de lo más popular.</li>
 <li><strong>Letra de la canción en la isla dinámica:</strong> con Spotify o YouTube Music sonando, el título, el artista y la duración de la pista van a <a href="https://lrclib.net">LRCLIB</a>, que devuelve la letra. Puedes desactivarlo en Configuración, "Isla dinámica", "Con letra".</li>
-<li><strong>Widget Juegos:</strong> los códigos de los juegos mostrados van a la tienda de Steam, que devuelve portada, precio y descripción.</li>
+<li><strong>Portada del vídeo en la isla dinámica:</strong> con YouTube sonando en el navegador, la app lee la dirección de la pestaña para encontrar el código del vídeo y descarga la miniatura del propio YouTube.</li>
+<li><strong>Widget Juegos:</strong> los códigos de los juegos mostrados van a la tienda de Steam, que devuelve portada, precio y descripción. La lista de juegos de consola viene de Wikidata y Wikipedia.</li>
+<li><strong>Widget Novedades de Dockelo:</strong> la app descarga la lista de artículos del blog en dockelo.app, alojado en GitHub Pages.</li>
 <li><strong>Actualizaciones:</strong> la app consulta la Microsoft Store o GitHub para saber si hay una versión nueva. El módulo de actualizaciones de programas usa winget, de Windows.</li>
 </ul>
   </div>

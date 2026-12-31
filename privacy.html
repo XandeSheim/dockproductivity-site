@@ -48,7 +48,7 @@
 <main>
 
 <section class="hero hero-priv" id="resumo">
-  <p class="selo"><span class="ponto"></span><span>Privacy Policy · updated December 21, 2026</span></p>
+  <p class="selo"><span class="ponto"></span><span>Privacy Policy · updated December 31, 2026</span></p>
   <h1>Your data stays<br><span class="cinza">on your computer.</span></h1>
   <p class="lead"><strong>Dockelo</strong> has no servers of its own, collects no usage statistics, shows no ads and does not sell your data. The app uses the internet only for the features described here, talking directly to each service.</p>
   <p class="miudo">Dockelo is published by Alexandre Bett Solutions ("we"). This policy covers the Windows app and this website, dockelo.app.</p>
@@ -70,7 +70,7 @@
 <li>settings, pinned apps, folders and custom icons;</li>
 <li>tasks, notes, board cards, events created in the app and Pomodoro times;</li>
 <li>clipboard history (copied text, files and images), if that feature is on. Anything password managers mark as "do not store" is left out;</li>
-<li>app usage time, if you add the Screen Time widget (up to 30 days).</li>
+<li>usage time of apps and of sites open in the browser (domain only, never from private windows), if you add the Screen Time widget (up to 30 days).</li>
 </ul>
 <p>Only to show it on screen, the app also reads from Windows your notifications, the media playing, calendar appointments, photos in your Pictures folder, tray icons and PC status (battery, processor, memory, network). The Games widget reads your recent games from Steam installed on the PC.</p>
   </div>
@@ -84,7 +84,7 @@
   <div class="prosa revela">
 <p>Each service receives the request and, as with any internet access, your computer's IP address.</p>
 <ul class="lista">
-<li><strong>Weather:</strong> the city you type or, without one, your Windows location (if you allowed it) goes to <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, which returns the forecast.</li>
+<li><strong>Weather:</strong> the city you type or, without one, your Windows location (if you allowed it) goes to <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, which returns the forecast. If Open-Meteo can’t find the city, the name goes to OpenStreetMap (Nominatim); if Open-Meteo is down, the coordinates go to MET Norway. With no city typed and no Windows location, the app estimates where you are from your IP address, using GeoJS or ipwho.is. To avoid this, type a city.</li>
 <li><strong>Web search suggestions:</strong> what you type in the launcher's web search goes to Google or DuckDuckGo to suggest terms. You can turn this off in settings. When you search, the term opens in the search engine you chose.</li>
 <li><strong>Translator (Win+T):</strong> the text you type or paste in the translator goes to Google Translate, which returns the translation and the detected language. Text is sent only while the translator is open and you are typing in it; Dockelo does not keep it after the panel closes. You can turn the translator off in Settings, "Launcher", "Translator". See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
 <li><strong>Claude and Codex usage:</strong> the app uses the sign-in those programs already stored on the PC to read your plan limits from <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> or <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. Your conversations and files are not sent.</li>
@@ -94,7 +94,9 @@
 <li><strong>Stocks widget:</strong> the ticker symbols and names you follow or search for go to Yahoo Finance.</li>
 <li><strong>Music, Podcasts and TV widget:</strong> the country set in Windows goes to Apple, which returns the popular lists.</li>
 <li><strong>Song lyrics in the dynamic island:</strong> while Spotify or YouTube Music is playing, the track title, artist and length go to <a href="https://lrclib.net">LRCLIB</a>, which returns the lyrics. You can turn this off in Settings, "Dynamic Island", "With lyrics".</li>
-<li><strong>Games widget:</strong> the IDs of the games shown go to the Steam store, which returns art, price and description.</li>
+<li><strong>Video cover in the dynamic island:</strong> while YouTube is playing in the browser, the app reads the tab’s address to find the video ID and downloads the thumbnail from YouTube itself.</li>
+<li><strong>Games widget:</strong> the IDs of the games shown go to the Steam store, which returns art, price and description. The list of console games comes from Wikidata and Wikipedia.</li>
+<li><strong>What's new in Dockelo widget:</strong> the app downloads the list of blog posts from dockelo.app, hosted on GitHub Pages.</li>
 <li><strong>Updates:</strong> the app checks the Microsoft Store or GitHub for a new version. The program updates module uses Windows winget.</li>
 </ul>
   </div>

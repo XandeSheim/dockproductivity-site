@@ -48,7 +48,7 @@
 <main>
 
 <section class="hero hero-priv" id="resumo">
-  <p class="selo"><span class="ponto"></span><span>隱私權政策 · 更新於 2026 年 12 月 21 日</span></p>
+  <p class="selo"><span class="ponto"></span><span>隱私權政策 · 更新於 2026 年 12 月 31 日</span></p>
   <h1>你的資料<br><span class="cinza">留在你的電腦上。</span></h1>
   <p class="lead"><strong>Dockelo</strong> 沒有自己的伺服器，不收集使用統計，不顯示廣告，也不販售你的資料。應用程式只會為了本頁說明的功能使用網路，並直接與各項服務連線。</p>
   <p class="miudo">Dockelo 由 Alexandre Bett Solutions（以下稱「我們」）發行。本政策適用於 Windows 應用程式和本網站 dockelo.app。</p>
@@ -70,7 +70,7 @@
 <li>設定、釘選的應用程式、資料夾和自訂圖示；</li>
 <li>工作、筆記、看板卡片、在應用程式中建立的活動，以及番茄鐘時間；</li>
 <li>剪貼簿記錄（複製的文字、檔案和圖片），前提是你開啟了這項功能。密碼管理工具標示為「不要儲存」的內容不會被記錄；</li>
-<li>應用程式使用時間，前提是你加入了「螢幕使用時間」小工具（最多 30 天）。</li>
+<li>應用程式和瀏覽器中開啟網站的使用時間（只記錄網域，不記錄無痕視窗），前提是你加入了「螢幕使用時間」小工具（最多 30 天）。</li>
 </ul>
 <p>為了在畫面上顯示，應用程式也會從 Windows 讀取你的通知、正在播放的媒體、行事曆約會、「圖片」資料夾中的照片、系統匣圖示和電腦狀態（電池、處理器、記憶體、網路）。「遊戲」小工具會從電腦上安裝的 Steam 讀取你最近玩過的遊戲。</p>
   </div>
@@ -84,7 +84,7 @@
   <div class="prosa revela">
 <p>每項服務都會收到請求，並且和任何網路存取一樣，收到你電腦的 IP 位址。</p>
 <ul class="lista">
-<li><strong>天氣：</strong>你輸入的城市，或在沒有輸入時使用 Windows 的位置（如果你允許），會傳送到 <a href="https://open-meteo.com/en/terms">Open-Meteo</a>，由它傳回天氣預報。</li>
+<li><strong>天氣：</strong>你輸入的城市，或在沒有輸入時使用 Windows 的位置（如果你允許），會傳送到 <a href="https://open-meteo.com/en/terms">Open-Meteo</a>，由它傳回天氣預報。如果 Open-Meteo 找不到該城市，城市名稱會傳送到 OpenStreetMap（Nominatim）；如果 Open-Meteo 無法使用，座標會傳送到 MET Norway。如果沒有輸入城市，也無法取得 Windows 的位置，應用程式會使用 GeoJS 或 ipwho.is，依 IP 位址估計你的所在地。若不想這樣，請輸入城市。</li>
 <li><strong>網頁搜尋建議：</strong>你在啟動器的網頁搜尋中輸入的內容會傳送到 Google 或 DuckDuckGo，用來建議搜尋字詞。你可以在設定中關閉這項功能。搜尋時，字詞會在你選擇的搜尋引擎中開啟。</li>
 <li><strong>翻譯（Win+T）：</strong>你在翻譯面板中輸入或貼上的文字會傳送到 Google 翻譯，由它傳回譯文與偵測到的語言。只有在翻譯面板開啟且你正在輸入時才會傳送文字；面板關閉後 Dockelo 不會保留這些文字。你可以在「設定」、「啟動器」、「翻譯」中關閉翻譯功能。請參閱 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>。</li>
 <li><strong>Claude 和 Codex 用量：</strong>應用程式會使用這些程式已儲存在電腦上的登入資訊，從 <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> 或 <a href="https://openai.com/policies/privacy-policy">OpenAI</a> 讀取你方案的使用上限。你的對話和檔案不會被傳送。</li>
@@ -94,7 +94,9 @@
 <li><strong>「股市」小工具：</strong>你追蹤或搜尋的股票代號和名稱會傳送到 Yahoo Finance。</li>
 <li><strong>「音樂、Podcast 與 TV」小工具：</strong>Windows 中設定的國家或地區會傳送到 Apple，由它傳回熱門排行榜。</li>
 <li><strong>動態島中的歌詞：</strong>播放 Spotify 或 YouTube Music 時，歌曲名稱、演出者和長度會傳送到 <a href="https://lrclib.net">LRCLIB</a>，由它傳回歌詞。你可以在「設定」、「動態島」、「顯示歌詞」中關閉這項功能。</li>
-<li><strong>「遊戲」小工具：</strong>顯示的遊戲 ID 會傳送到 Steam 商店，由它傳回圖片、價格和說明。</li>
+<li><strong>動態島中的影片封面：</strong>在瀏覽器中播放 YouTube 時，應用程式會讀取分頁的網址來找出影片代碼，並從 YouTube 下載縮圖。</li>
+<li><strong>「遊戲」小工具：</strong>顯示的遊戲 ID 會傳送到 Steam 商店，由它傳回圖片、價格和說明。主機遊戲清單來自 Wikidata 和維基百科。</li>
+<li><strong>「Dockelo 新消息」小工具：</strong>應用程式會從 dockelo.app 下載部落格文章清單，該網站託管於 GitHub Pages。</li>
 <li><strong>更新：</strong>應用程式會向 Microsoft Store 或 GitHub 查詢是否有新版本。程式更新模組使用 Windows 的 winget。</li>
 </ul>
   </div>

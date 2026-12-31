@@ -454,3 +454,7 @@ kbd{display:inline-block;min-width:1.9em;padding:2px 8px;border:1px solid var(--
 .mat::after{content:"";display:inline-block;width:.38em;height:.38em;margin-left:.42em;border:solid var(--dim2);border-width:.1em .1em 0 0;transform:translateY(-.12em) rotate(45deg);transition:transform .2s,border-color .2s}
 .mat:hover::after,.mat:focus-visible::after{border-color:var(--ink);transform:translate(.14em,-.12em) rotate(45deg)}
 @media (prefers-reduced-motion:reduce){.mat::after{transition:none}}
+
+/* Privacidade e segurança */
+.nota-seg{max-width:760px;margin:26px auto 0;text-align:center;line-height:1.6}
+.nota-seg strong{color:var(--ink)}
